@@ -6,7 +6,7 @@ A curated list of **1633** command-line tools, automatically discovered and upda
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[Submit a tool](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml) · [Browse on CLIHUB](https://clihub.dev)
+[Submit a tool](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml)
 
 </div>
 
@@ -1904,6 +1904,6 @@ Found a great CLI tool that's missing? [Submit it here](https://github.com/hidde
 
 ## About
 
-This list is auto-generated and updated daily by [CLIHUB](https://clihub.dev). Tools are discovered via the GitHub Search API, filtered for quality (100+ stars, actively maintained), and auto-categorized.
+This list is auto-generated and updated daily. Tools are discovered via the GitHub Search API, filtered for quality (100+ stars, actively maintained), and auto-categorized.
 
 Last updated: 2026-03-04
