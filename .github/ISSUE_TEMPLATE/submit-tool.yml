@@ -1,0 +1,20 @@
+name: Submit a CLI Tool
+description: Suggest a command-line tool to add to the list
+title: "[Tool] "
+labels: ["submission"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      description: The full URL of the CLI tool's GitHub repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should this tool be included?
+      description: Optional — a sentence or two about what makes this tool great
+    validations:
+      required: false

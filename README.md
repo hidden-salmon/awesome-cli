@@ -1,0 +1,1909 @@
+<div align="center">
+
+# Awesome CLI Tools
+
+A curated list of **1633** command-line tools, automatically discovered and updated daily.
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+[Submit a tool](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml) · [Browse on CLIHUB](https://clihub.dev)
+
+</div>
+
+---
+
+## Legend
+
+🦀 Rust · 🐹 Go · 🐍 Python · 📇 TypeScript · ⚡ C · ⚡ Zig · 🐚 Shell · 💎 Ruby · ☕ Java
+
+## Contents
+
+- [🔧 Developer Tools](#developer-tools) (1299)
+- [💻 Shell & Terminal](#shell-terminal) (196)
+- [📁 File Management](#file-management) (13)
+- [🔀 Git & Version Control](#git-version-control) (30)
+- [📝 Text Processing](#text-processing) (46)
+- [🌐 Networking](#networking) (25)
+- [📊 System Monitoring](#system-monitoring) (13)
+- [🗄️ Data & Databases](#data-databases) (21)
+- [☁️ Cloud & DevOps](#cloud-devops) (33)
+- [🤖 AI & LLM](#ai-llm) (47)
+- [🔒 Security](#security) (11)
+- [⚡ Productivity](#productivity) (21)
+- [🎨 Media & Images](#media-images) (15)
+- [📦 Package Managers](#package-managers) (11)
+- [📚 Documentation](#documentation) (6)
+
+## 🔧 Developer Tools
+
+> Build tools, compilers, linters, and dev utilities
+
+- [**thefuck**](https://github.com/nvbn/thefuck) 🐍 — Magnificent app which corrects your previous console command. ⭐ 96k
+- [**nvm**](https://github.com/nvm-sh/nvm) 🐚 — Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. ⭐ 92k
+- [**neovim**](https://github.com/neovim/neovim) ⚡ — Hyperextensible Vim-based text editor — the future of Vim. ⭐ 85k
+- [**sherlock**](https://github.com/sherlock-project/sherlock) 🐍 — Hunt down social media accounts by username across social networks. ⭐ 73k
+- [**tabby**](https://github.com/Eugeny/tabby) 📇 — A terminal for a more modern age. ⭐ 69k
+- [**OpenHands**](https://github.com/OpenHands/OpenHands) 🐍 — 🙌 OpenHands: AI-Driven Development. ⭐ 69k
+- [**alacritty**](https://github.com/alacritty/alacritty) 🦀 — A cross-platform, OpenGL terminal emulator. ⭐ 63k
+- [**nerd-fonts**](https://github.com/ryanoasis/nerd-fonts)  — Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph…. ⭐ 62k
+- [**git**](https://github.com/git/git) ⚡ — Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing…. ⭐ 59k
+- [**cline**](https://github.com/cline/cline) 📇 — Autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser,…. ⭐ 59k
+- [**pi-hole**](https://github.com/pi-hole/pi-hole) 🐚 — A black hole for Internet advertisements. ⭐ 56k
+- [**rich**](https://github.com/Textualize/rich) 🐍 — Rich is a Python library for rich text and beautiful formatting in the terminal. ⭐ 56k
+- [**termux-app**](https://github.com/termux/termux-app) ☕ — Termux - a terminal emulator application for Android OS extendible by variety of packages. ⭐ 51k
+- [**acme.sh**](https://github.com/acmesh-official/acme.sh) 🐚 — A pure Unix shell script ACME client for SSL / TLS certificate automation. ⭐ 46k
+- [**hyper**](https://github.com/vercel/hyper) 📇 — A terminal built on web technologies. ⭐ 45k
+- [**pyenv**](https://github.com/pyenv/pyenv) 🐚 — Simple Python version management. ⭐ 44k
+- [**cobra**](https://github.com/spf13/cobra) 🐹 — A Commander for modern Go CLI interactions. ⭐ 43k
+- [**Win11Debloat**](https://github.com/Raphire/Win11Debloat)  — A simple, lightweight PowerShell script to remove pre-installed apps, disable telemetry, as well as perform various…. ⭐ 41k
+- [**bubbletea**](https://github.com/charmbracelet/bubbletea) 🐹 — A powerful little TUI framework 🏗. ⭐ 40k
+- [**shellcheck**](https://github.com/koalaman/shellcheck) λ — ShellCheck, a static analysis tool for shell scripts. ⭐ 39k
+- [**nushell**](https://github.com/nushell/nushell) 🦀 — A new type of shell. ⭐ 39k
+- [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🐍 — An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms. ⭐ 37k
+- [**oh-my-opencode**](https://github.com/code-yeongyu/oh-my-opencode) 📇 — the best agent harness. ⭐ 37k
+- [**tmux**](https://github.com/tmux/tmux) ⚡ — Terminal multiplexer — split panes, detach sessions, pair program. ⭐ 36k
+- [**ink**](https://github.com/vadimdemedes/ink) 📇 — 🌈 React for interactive command-line apps. ⭐ 35k
+- [**zsh-autosuggestions**](https://github.com/zsh-users/zsh-autosuggestions) 🐚 — Fish-like autosuggestions for zsh. ⭐ 35k
+- [**fish-shell**](https://github.com/fish-shell/fish-shell) 🦀 — The user-friendly command line shell. ⭐ 33k
+- [**glances**](https://github.com/nicolargo/glances) 🐍 — Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. ⭐ 32k
+- [**continue**](https://github.com/continuedev/continue) 📇 — ⏩ Source-controlled AI checks, enforceable in CI. Powered by the open-source Continue CLI. ⭐ 32k
+- [**kitty**](https://github.com/kovidgoyal/kitty) 🐍 — If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based. ⭐ 32k
+- [**jumpserver**](https://github.com/jumpserver/jumpserver) 🐍 — JumpServer is an open-source Privileged Access Management (PAM) platform that provides DevOps and IT teams with…. ⭐ 30k
+- [**WindTerm**](https://github.com/kingToolbox/WindTerm) ⚡ — A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal. ⭐ 30k
+- [**zellij**](https://github.com/zellij-org/zellij) 🦀 — A terminal workspace with batteries included. ⭐ 30k
+- [**wttr.in**](https://github.com/chubin/wttr.in) 🐍 — :partly_sunny: The right way to check the weather. ⭐ 29k
+- [**create-t3-app**](https://github.com/t3-oss/create-t3-app) 📇 — The best way to start a full-stack, typesafe Next.js app. ⭐ 29k
+- [**atuin**](https://github.com/atuinsh/atuin) 🦀 — ✨ Magical shell history. ⭐ 29k
+- [**nx**](https://github.com/nrwl/nx) 📇 — The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and…. ⭐ 28k
+- [**python-fire**](https://github.com/google/python-fire) 🐍 — Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. ⭐ 28k
+- [**the_silver_searcher**](https://github.com/ggreer/the_silver_searcher) ⚡ — A code-searching tool similar to ack, but faster. ⭐ 27k
+- [**angular-cli**](https://github.com/angular/angular-cli) 📇 — CLI tool for Angular. ⭐ 27k
+- [**iTerm2-Color-Schemes**](https://github.com/mbadolato/iTerm2-Color-Schemes) 🐚 — Over 450 terminal color schemes/themes for iTerm/iTerm2. Includes ports to Terminal, Konsole, PuTTY, Xresources, XRDB,…. ⭐ 27k
+- [**Warp**](https://github.com/warpdotdev/Warp)  — Warp is the agentic development environment, built for coding with multiple AI agents. ⭐ 26k
+- [**cool-retro-term**](https://github.com/Swordfish90/cool-retro-term)  — A good looking terminal emulator which mimics the old cathode display... ⭐ 25k
+- [**Awesome-Linux-Software**](https://github.com/luong-komorebi/Awesome-Linux-Software)  — 🐧 A list of awesome Linux softwares. ⭐ 25k
+- [**wezterm**](https://github.com/wezterm/wezterm) 🦀 — A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. ⭐ 25k
+- [**exa**](https://github.com/ogham/exa) 🦀 — A modern replacement for ‘ls’. ⭐ 24k
+- [**hyperfine**](https://github.com/sharkdp/hyperfine) 🦀 — A command-line benchmarking tool — measure execution times. ⭐ 23k
+- [**gum**](https://github.com/charmbracelet/gum) 🐹 — A tool for glamorous shell scripts 🎀. ⭐ 23k
+- [**coreutils**](https://github.com/uutils/coreutils) 🦀 — Cross-platform Rust rewrite of the GNU coreutils. ⭐ 23k
+- [**svgo**](https://github.com/svg/svgo) 📇 — ⚙️ Node.js tool for optimizing SVG files. ⭐ 22k
+- [**zsh-syntax-highlighting**](https://github.com/zsh-users/zsh-syntax-highlighting) 🐚 — Fish shell like syntax highlighting for Zsh. ⭐ 22k
+- [**cli**](https://github.com/spicetify/cli) 📇 — Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. ⭐ 22k
+- [**gitui**](https://github.com/gitui-org/gitui) 🦀 — Blazing 💥 fast terminal-ui for git written in rust 🦀. ⭐ 22k
+- [**nnn**](https://github.com/jarun/nnn) ⚡ — n³ The unorthodox terminal file manager. ⭐ 21k
+- [**ava**](https://github.com/avajs/ava) 📇 — Node.js test runner that lets you develop with confidence 🚀. ⭐ 21k
+- [**eruda**](https://github.com/liriliri/eruda) 📇 — Console for mobile browsers. ⭐ 21k
+- [**SingleFile**](https://github.com/gildas-lormeau/SingleFile) 📇 — Web Extension for saving a faithful copy of a complete web page in a single HTML file. ⭐ 20k
+- [**openvpn-install**](https://github.com/Nyr/openvpn-install) 🐚 — OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora. ⭐ 20k
+- [**spaceship-prompt**](https://github.com/spaceship-prompt/spaceship-prompt) 🐚 — 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt. ⭐ 20k
+- [**xterm.js**](https://github.com/xtermjs/xterm.js) 📇 — A terminal for the web. ⭐ 20k
+- [**apollo-client**](https://github.com/apollographql/apollo-client) 📇 — The industry-leading GraphQL client for TypeScript, JavaScript, React, Vue, Angular, and more. Apollo Client delivers…. ⭐ 20k
+- [**ignite**](https://github.com/infinitered/ignite) 📇 — Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more!…. ⭐ 20k
+- [**gotty**](https://github.com/yudai/gotty) 🐹 — Share your terminal as a web application. ⭐ 19k
+- [**PEASS-ng**](https://github.com/peass-ng/PEASS-ng) #️⃣ — PEASS - Privilege Escalation Awesome Scripts SUITE (with colors). ⭐ 19k
+- [**qinglong**](https://github.com/whyour/qinglong) 📇 — 支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell,…. ⭐ 19k
+- [**v2ray-agent**](https://github.com/mack-a/v2ray-agent) 🐚 — Xray、Tuic、hysteria2、sing-box 八合一一键脚本. ⭐ 19k
+- [**maigret**](https://github.com/soxoj/maigret) 🐍 — 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites. ⭐ 19k
+- [**awesome-cli-apps**](https://github.com/agarrharr/awesome-cli-apps) 🐚 — 🖥 📊 🕹 🛠 A curated list of command line apps. ⭐ 19k
+- [**waveterm**](https://github.com/wavetermdev/waveterm) 🐹 — An open-source, cross-platform terminal for seamless workflows. ⭐ 18k
+- [**vConsole**](https://github.com/Tencent/vConsole) 📇 — A lightweight, extendable front-end developer tool for mobile web page. ⭐ 17k
+- [**click**](https://github.com/pallets/click) 🐍 — Python composable command line interface toolkit. ⭐ 17k
+- [**ranger**](https://github.com/ranger/ranger) 🐍 — A VIM-inspired filemanager for the console. ⭐ 17k
+- [**autojump**](https://github.com/wting/autojump) 🐍 — A cd command that learns - easily navigate directories from the command line. ⭐ 17k
+- [**aws-cli**](https://github.com/aws/aws-cli) 🐍 — Universal Command Line Interface for Amazon Web Services. ⭐ 17k
+- [**wtf**](https://github.com/wtfutil/wtf) 🐹 — The personal information dashboard for your terminal. ⭐ 17k
+- [**rbenv**](https://github.com/rbenv/rbenv) 🐚 — Manage your app's Ruby environment. ⭐ 17k
+- [**clap**](https://github.com/clap-rs/clap) 🦀 — A full featured, fast Command Line Argument Parser for Rust. ⭐ 16k
+- [**carbonyl**](https://github.com/fathyb/carbonyl) 🦀 — Chromium running inside your terminal. ⭐ 16k
+- [**katana**](https://github.com/projectdiscovery/katana) 🐹 — A next-generation crawling and spidering framework. ⭐ 16k
+- [**lynis**](https://github.com/CISOfy/lynis) 🐚 — Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing…. ⭐ 15k
+- [**kaldi**](https://github.com/kaldi-asr/kaldi) 🐚 — kaldi-asr/kaldi is the official location of the Kaldi project. ⭐ 15k
+- [**plandex**](https://github.com/plandex-ai/plandex) 🐹 — Open source AI coding agent. Designed for large projects and real world tasks. ⭐ 15k
+- [**bash-it**](https://github.com/Bash-it/bash-it) 🐚 — A community Bash framework. ⭐ 15k
+- [**beets**](https://github.com/beetbox/beets) 🐍 — music library manager and MusicBrainz tagger. ⭐ 15k
+- [**direnv**](https://github.com/direnv/direnv) 🐹 — unclutter your .profile. ⭐ 15k
+- [**shelljs**](https://github.com/shelljs/shelljs) 📇 — :shell: Portable Unix shell commands for Node.js. ⭐ 14k
+- [**webpack-dashboard**](https://github.com/FormidableLabs/webpack-dashboard) 📇 — A CLI dashboard for webpack dev server. ⭐ 14k
+- [**pure**](https://github.com/sindresorhus/pure) 🐚 — Pretty, minimal and fast ZSH prompt. ⭐ 14k
+- [**dockerfiles**](https://github.com/jessfraz/dockerfiles)  — Various Dockerfiles I use on the desktop and on servers. ⭐ 14k
+- [**electerm**](https://github.com/electerm/electerm) 📇 — 📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(linux, mac, win). ⭐ 14k
+- [**edit**](https://github.com/microsoft/edit) 🦀 — We all edit. ⭐ 14k
+- [**nexe**](https://github.com/nexe/nexe) 📇 — 🎉 create a single executable out of your node.js apps. ⭐ 14k
+- [**open_clip**](https://github.com/mlfoundations/open_clip) 🐍 — An open source implementation of CLIP. ⭐ 13k
+- [**effect**](https://github.com/Effect-TS/effect) 📇 — Build production-ready applications in TypeScript. ⭐ 13k
+- [**CLIProxyAPI**](https://github.com/router-for-me/CLIProxyAPI) 🐹 — Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible…. ⭐ 13k
+- [**ArchiSteamFarm**](https://github.com/JustArchiNET/ArchiSteamFarm) #️⃣ — C# application with primary purpose of farming Steam cards from multiple accounts simultaneously. ⭐ 13k
+- [**tig**](https://github.com/jonas/tig) ⚡ — Text-mode interface for git. ⭐ 13k
+- [**rust-clippy**](https://github.com/rust-lang/rust-clippy) 🦀 — A bunch of lints to catch common mistakes and improve your Rust code. Book: https://doc.rust-lang.org/clippy/. ⭐ 13k
+- [**terminals-are-sexy**](https://github.com/k4m4/terminals-are-sexy) 🐚 — 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers. ⭐ 13k
+- [**volta**](https://github.com/volta-cli/volta) 🦀 — Volta: JS Toolchains as Code. ⚡. ⭐ 13k
+- [**ast-grep**](https://github.com/ast-grep/ast-grep) 🦀 — ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust. ⭐ 13k
+- [**pipx**](https://github.com/pypa/pipx) 🐍 — Install and Run Python Applications in Isolated Environments. ⭐ 13k
+- [**clients**](https://github.com/bitwarden/clients) 📇 — Bitwarden client apps (web, browser extension, desktop, and cli). ⭐ 12k
+- [**gdb-dashboard**](https://github.com/cyrus-and/gdb-dashboard) 🐍 — Modular visual interface for GDB in Python. ⭐ 12k
+- [**google-api-nodejs-client**](https://github.com/googleapis/google-api-nodejs-client) 📇 — Google's officially supported Node.js client library for accessing Google APIs. Support for authorization and…. ⭐ 12k
+- [**genact**](https://github.com/svenstaro/genact) 🦀 — 🌀 A nonsense activity generator. ⭐ 12k
+- [**tsx**](https://github.com/privatenumber/tsx) 📇 — ⚡️ TypeScript Execute | The easiest way to run TypeScript in Node.js. ⭐ 12k
+- [**webhook**](https://github.com/adnanh/webhook) 🐹 — webhook is a lightweight incoming webhook server to run shell commands. ⭐ 12k
+- [**tokei**](https://github.com/XAMPPRocky/tokei) 🦀 — Count lines of code quickly — supports 150+ languages. ⭐ 12k
+- [**posting**](https://github.com/darrenburns/posting) 🐍 — The modern API client that lives in your terminal. ⭐ 11k
+- [**git-cliff**](https://github.com/orhun/git-cliff) 🦀 — A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️. ⭐ 11k
+- [**shiori**](https://github.com/go-shiori/shiori) 🐹 — Simple bookmark manager built with Go. ⭐ 11k
+- [**streamlink**](https://github.com/streamlink/streamlink) 🐍 — Streamlink is a CLI utility which pipes video streams from various services into a video player. ⭐ 11k
+- [**slides**](https://github.com/maaslalani/slides) 🐹 — Terminal based presentation tool. ⭐ 11k
+- [**spectre.console**](https://github.com/spectreconsole/spectre.console) #️⃣ — A .NET library that makes it easier to create beautiful console applications. ⭐ 11k
+- [**oh-my-fish**](https://github.com/oh-my-fish/oh-my-fish) 🐚 — The Fish Shell Framework. ⭐ 11k
+- [**ttyd**](https://github.com/tsl0922/ttyd) ⚡ — Share your terminal over the web. ⭐ 11k
+- [**Terminal.Gui**](https://github.com/gui-cs/Terminal.Gui) #️⃣ — Cross Platform Terminal UI toolkit for .NET. ⭐ 11k
+- [**PHP_CodeSniffer**](https://github.com/squizlabs/PHP_CodeSniffer) 🐘 — PHP_CodeSniffer tokenizes PHP files and detects violations of a defined set of coding standards. ⭐ 11k
+- [**lipgloss**](https://github.com/charmbracelet/lipgloss) 🐹 — Style definitions for nice terminal layouts 👄. ⭐ 11k
+- [**Bash-Oneliner**](https://github.com/onceupon/Bash-Oneliner)  — A collection of handy Bash One-Liners and terminal tricks for data processing and Linux system maintenance. ⭐ 11k
+- [**qrcp**](https://github.com/claudiodangelis/qrcp) 🐹 — :zap: Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the…. ⭐ 10k
+- [**awesome-dotfiles**](https://github.com/webpro/awesome-dotfiles)  — A curated list of dotfiles resources. ⭐ 10k
+- [**gh-dash**](https://github.com/dlvhdr/gh-dash) 🐹 — A rich terminal UI for GitHub that doesn't break your flow. ⭐ 10k
+- [**nvtop**](https://github.com/Syllo/nvtop) ⚡ — GPU & Accelerator process monitoring for AMD, Apple, Huawei, Intel, NVIDIA and Qualcomm. ⭐ 10k
+- [**Gogh**](https://github.com/Gogh-Co/Gogh) 🐚 — Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal,…. ⭐ 10k
+- [**ESP32Marauder**](https://github.com/justcallmekoko/ESP32Marauder) ⚡ — A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32. ⭐ 10k
+- [**hexyl**](https://github.com/sharkdp/hexyl) 🦀 — A command-line hex viewer. ⭐ 10.0k
+- [**termshark**](https://github.com/gcla/termshark) 🐹 — A terminal UI for tshark, inspired by Wireshark. ⭐ 9.8k
+- [**psysh**](https://github.com/bobthecow/psysh) 🐘 — A REPL for PHP. ⭐ 9.8k
+- [**client-go**](https://github.com/kubernetes/client-go) 🐹 — Go client for Kubernetes. ⭐ 9.8k
+- [**inshellisense**](https://github.com/microsoft/inshellisense) 📇 — IDE style command line auto complete. ⭐ 9.8k
+- [**dufs**](https://github.com/sigoden/dufs) 🦀 — A file server that supports static serving, uploading, searching, accessing control, webdav... ⭐ 9.8k
+- [**FTXUI**](https://github.com/ArthurSonzogni/FTXUI) ⚡ — :computer: C++ Functional Terminal User Interface. :heart. ⭐ 9.7k
+- [**lnav**](https://github.com/tstack/lnav) ⚡ — Log file navigator. ⭐ 9.7k
+- [**aichat**](https://github.com/sigoden/aichat) 🦀 — All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude,…. ⭐ 9.5k
+- [**xonsh**](https://github.com/xonsh/xonsh) 🐍 — 🐚 Python-powered shell. Full-featured, cross-platform and AI-friendly. ⭐ 9.2k
+- [**client**](https://github.com/keybase/client) 🐹 — Keybase Go Library, Client, Service, OS X, iOS, Android, Electron. ⭐ 9.2k
+- [**signale**](https://github.com/klaudiosinani/signale) 📇 — Highly configurable logging library. ⭐ 9.2k
+- [**http-prompt**](https://github.com/httpie/http-prompt) 🐍 — An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax…. ⭐ 9.1k
+- [**lf**](https://github.com/gokcehan/lf) 🐹 — Terminal file manager. ⭐ 9.1k
+- [**npkill**](https://github.com/voidcosmos/npkill) 📇 — List any node_modules 📦 dir in your system and how heavy they are. You can then select which ones you want to erase…. ⭐ 9.1k
+- [**Mac-CLI**](https://github.com/guarinogabriel/Mac-CLI) 🐚 —  macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command…. ⭐ 9.0k
+- [**mapscii**](https://github.com/rastapasta/mapscii) 📇 — 🗺 MapSCII is a Braille & ASCII world map renderer for your console - enter => telnet mapscii.me <= on Mac (brew…. ⭐ 9.0k
+- [**checkstyle**](https://github.com/checkstyle/checkstyle) ☕ — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it…. ⭐ 8.9k
+- [**visidata**](https://github.com/saulpw/visidata) 🐍 — A terminal spreadsheet multitool for discovering and arranging data. ⭐ 8.9k
+- [**up**](https://github.com/akavel/up) 🐹 — Ultimate Plumber is a tool for writing Linux pipes with instant live preview. ⭐ 8.8k
+- [**google-api-python-client**](https://github.com/googleapis/google-api-python-client) 🐍 — 🐍 The official Python client library for Google's discovery based APIs. ⭐ 8.7k
+- [**hyprdots**](https://github.com/prasanthrangan/hyprdots) 🐚 — // Aesthetic, dynamic and minimal dots for Arch hyprland. ⭐ 8.6k
+- [**sh**](https://github.com/mvdan/sh) 🐹 — A shell parser, formatter, and interpreter with bash support; includes shfmt. ⭐ 8.5k
+- [**wego**](https://github.com/schachmat/wego) 🐹 — weather app for the terminal. ⭐ 8.4k
+- [**grex**](https://github.com/pemistahl/grex) 🦀 — A command-line tool and Rust library with Python bindings for generating regular expressions from user-provided test…. ⭐ 8.1k
+- [**presenterm**](https://github.com/mfontanini/presenterm) 🦀 — A markdown terminal slideshow tool. ⭐ 7.9k
+- [**bubbles**](https://github.com/charmbracelet/bubbles) 🐹 — TUI components for Bubble Tea 🫧. ⭐ 7.9k
+- [**term.everything**](https://github.com/mmulet/term.everything) 🐹 — Run any GUI app in the terminal❗. ⭐ 7.8k
+- [**no-more-secrets**](https://github.com/bartobri/no-more-secrets) ⚡ — A command line tool that recreates the famous data decryption effect seen in the 1992 movie Sneakers. ⭐ 7.8k
+- [**concurrently**](https://github.com/open-cli-tools/concurrently) 📇 — Run commands concurrently. Like `npm run watch-js & npm run watch-less` but better. ⭐ 7.7k
+- [**np**](https://github.com/sindresorhus/np) 📇 — A better `npm publish`. ⭐ 7.7k
+- [**dotfiles**](https://github.com/holman/dotfiles) 🐚 — @holman does dotfiles. ⭐ 7.7k
+- [**zsh-completions**](https://github.com/zsh-users/zsh-completions) 🐚 — Additional completion definitions for Zsh. ⭐ 7.7k
+- [**xh**](https://github.com/ducaale/xh) 🦀 — Friendly and fast tool for sending HTTP requests. ⭐ 7.6k
+- [**mcfly**](https://github.com/cantino/mcfly) 🦀 — Fly through your shell history. Great Scott!. ⭐ 7.6k
+- [**useful-scripts**](https://github.com/oldratlee/useful-scripts) 🐚 — 🐌 useful scripts for making developer's everyday life easier and happier, involved java, shell etc. ⭐ 7.5k
+- [**execa**](https://github.com/sindresorhus/execa) 📇 — Process execution for humans. ⭐ 7.4k
+- [**miniserve**](https://github.com/svenstaro/miniserve) 🦀 — 🌟 For when you really just want to serve some files over HTTP right now!. ⭐ 7.4k
+- [**sshx**](https://github.com/ekzhang/sshx) 🦀 — Fast, collaborative live terminal sharing over the web. ⭐ 7.3k
+- [**oh-my-bash**](https://github.com/ohmybash/oh-my-bash) 🐚 — A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it…. ⭐ 7.3k
+- [**consola**](https://github.com/unjs/consola) 📇 — 🐨 Elegant Console Logger for Node.js and Browser. ⭐ 7.2k
+- [**kaggle-cli**](https://github.com/Kaggle/kaggle-cli) 🐍 — Official Kaggle CLI. ⭐ 7.2k
+- [**jrnl**](https://github.com/jrnl-org/jrnl) 🐍 — Collect your thoughts and notes without leaving the command line. ⭐ 7.2k
+- [**buku**](https://github.com/jarun/buku) 🐍 — :bookmark: Personal mini-web in text. ⭐ 7.1k
+- [**ly**](https://github.com/fairyglade/ly) ⚡ — A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly). ⭐ 7.1k
+- [**terminal-notifier**](https://github.com/julienXX/terminal-notifier)  — Send User Notifications on macOS from the command-line. ⭐ 7.0k
+- [**fkill-cli**](https://github.com/sindresorhus/fkill-cli) 📇 — Fabulously kill processes. Cross-platform. ⭐ 7.0k
+- [**kimi-cli**](https://github.com/MoonshotAI/kimi-cli) 🐍 — Kimi Code CLI is your next CLI agent. ⭐ 7.0k
+- [**sd**](https://github.com/chmln/sd) 🦀 — Intuitive find & replace CLI (sed alternative). ⭐ 7.0k
+- [**git-quick-stats**](https://github.com/git-quick-stats/git-quick-stats) 🐚 — ▁▅▆▃▅ Git quick statistics is a simple and efficient way to access various statistics in git repository. ⭐ 6.9k
+- [**script**](https://github.com/bitfield/script) 🐹 — Making it easy to write shell-like scripts in Go. ⭐ 6.9k
+- [**pry**](https://github.com/pry/pry) 💎 — A runtime developer console and IRB alternative with powerful introspection capabilities. ⭐ 6.8k
+- [**watchexec**](https://github.com/watchexec/watchexec) 🦀 — Executes commands in response to file modifications. ⭐ 6.8k
+- [**aws-sam-cli**](https://github.com/aws/aws-sam-cli) 🐍 — CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM. ⭐ 6.7k
+- [**web-clipper**](https://github.com/webclipper/web-clipper) 📇 — For Notion,OneNote,Bear,Yuque,Joplin。Clip anything to anywhere. ⭐ 6.7k
+- [**sysbench**](https://github.com/akopytov/sysbench) ⚡ — Scriptable database and system performance benchmark. ⭐ 6.7k
+- [**trippy**](https://github.com/fujiapple852/trippy) 🦀 — A network diagnostic tool. ⭐ 6.7k
+- [**blink**](https://github.com/blinksh/blink) 🍎 — Blink Mobile Shell for iOS (Mosh based). ⭐ 6.6k
+- [**linux-tutorial**](https://github.com/dunwu/linux-tutorial) 🐚 — :penguin: Linux教程，主要内容：Linux 命令、Linux 系统运维、软件运维、精选常用Shell脚本. ⭐ 6.6k
+- [**nvitop**](https://github.com/XuehaiPan/nvitop) 🐍 — An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for GPU process management. ⭐ 6.6k
+- [**slack-term**](https://github.com/jpbruinsslot/slack-term) 🐹 — Slack client for your terminal. ⭐ 6.6k
+- [**promptui**](https://github.com/manifoldco/promptui) 🐹 — Interactive prompt for command-line applications. ⭐ 6.4k
+- [**powerline-shell**](https://github.com/b-ryan/powerline-shell) 🐍 — A beautiful and useful prompt for your shell. ⭐ 6.3k
+- [**spotify-player**](https://github.com/aome510/spotify-player) 🦀 — A Spotify player in the terminal with full feature parity. ⭐ 6.3k
+- [**elvish**](https://github.com/elves/elvish) 🐹 — Powerful scripting language & versatile interactive shell. ⭐ 6.3k
+- [**so-novel**](https://github.com/freeok/so-novel) ☕ — 小说下载｜网文下载 | 网络小说. ⭐ 6.2k
+- [**dehydrated**](https://github.com/dehydrated-io/dehydrated) 🐚 — letsencrypt/acme client implemented as a shell-script – just add water. ⭐ 6.2k
+- [**pueue**](https://github.com/Nukesor/pueue) 🦀 — :stars: Manage your shell commands. ⭐ 6.1k
+- [**todo.txt-cli**](https://github.com/todotxt/todo.txt-cli) 🐚 — ☑️ A simple and extensible shell script for managing your todo.txt file. ⭐ 6.0k
+- [**autoenv**](https://github.com/hyperupcall/autoenv) 🐚 — Directory-based environments. ⭐ 6.0k
+- [**carbon-now-cli**](https://github.com/mixn/carbon-now-cli) 📇 — 🎨 Beautiful images of your code — from right inside your terminal. ⭐ 6.0k
+- [**ticker**](https://github.com/achannarasappa/ticker) 🐹 — Track stocks, crypto, and derivatives prices and positions in real time from your terminal. ⭐ 6.0k
+- [**xxh**](https://github.com/xxh/xxh) 🐍 — 🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on. ⭐ 5.9k
+- [**client_golang**](https://github.com/prometheus/client_golang) 🐹 — Prometheus instrumentation library for Go applications. ⭐ 5.9k
+- [**DietPi**](https://github.com/MichaIng/DietPi) 🐚 — Lightweight justice for your single-board computer!. ⭐ 5.9k
+- [**ledger**](https://github.com/ledger/ledger) ⚡ — Double-entry accounting system with a command-line reporting interface. ⭐ 5.9k
+- [**bats-core**](https://github.com/bats-core/bats-core) 🐚 — Bash Automated Testing System. ⭐ 5.9k
+- [**dua-cli**](https://github.com/Byron/dua-cli) 🦀 — View disk space usage and delete unwanted data, fast. ⭐ 5.7k
+- [**phpinsights**](https://github.com/nunomaduro/phpinsights) 🐘 — 🔰 Instant PHP quality checks from your console. ⭐ 5.6k
+- [**page-spy-web**](https://github.com/HuolalaTech/page-spy-web) 📇 — A remote debugging platform you'll definitely find useful. Lightweight, cross-platform, out-of-box debugging tool. ⭐ 5.6k
+- [**git-ftp**](https://github.com/git-ftp/git-ftp) 🐚 — Uses Git to upload only changed files to FTP servers. ⭐ 5.6k
+- [**cli**](https://github.com/snyk/cli) 📇 — Snyk CLI scans and monitors your projects for security vulnerabilities. ⭐ 5.4k
+- [**sc-im**](https://github.com/andmarti1424/sc-im) ⚡ — sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal. ⭐ 5.4k
+- [**try**](https://github.com/binpash/try) 🐚 — Inspect a command's effects before modifying your live system. ⭐ 5.4k
+- [**FunClip**](https://github.com/modelscope/FunClip) 🐍 — Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated. ⭐ 5.4k
+- [**pterm**](https://github.com/pterm/pterm) 🐹 — ✨ #PTerm is a modern Go module to easily beautify console output. Featuring charts, progressbars, tables, trees, text…. ⭐ 5.4k
+- [**across**](https://github.com/teddysun/across) 🐚 — Across the Great Wall we can reach every corner in the world. ⭐ 5.3k
+- [**discordo**](https://github.com/ayn2op/discordo) 🐹 — A lightweight, secure, and feature-rich Discord terminal (TUI) client. ⭐ 5.3k
+- [**viddy**](https://github.com/sachaos/viddy) 🦀 — 👀 A modern watch command. Time machine and pager etc. ⭐ 5.3k
+- [**WebClients**](https://github.com/ProtonMail/WebClients) 📇 — Monorepo hosting the proton web clients. ⭐ 5.3k
+- [**jira-cli**](https://github.com/ankitpokhrel/jira-cli) 🐹 — 🔥 Feature-rich interactive Jira command line. ⭐ 5.2k
+- [**glslViewer**](https://github.com/patriciogonzalezvivo/glslViewer) ⚡ — Console-based GLSL Sandbox for 2D/3D shaders. ⭐ 5.2k
+- [**mdp**](https://github.com/visit1985/mdp) ⚡ — A command-line based markdown presentation tool. ⭐ 5.2k
+- [**create-dmg**](https://github.com/sindresorhus/create-dmg) 📇 — Create a good-looking DMG for your macOS app in seconds. ⭐ 5.2k
+- [**clib**](https://github.com/clibs/clib) ⚡ — Package manager for the C programming language. ⭐ 5.1k
+- [**pet**](https://github.com/knqyf263/pet) 🐹 — Simple command-line snippet manager. ⭐ 5.1k
+- [**mirrord**](https://github.com/metalbear-co/mirrord) 🦀 — Connect your local process and your cloud environment, and run local code in cloud conditions. ⭐ 5.0k
+- [**inngest**](https://github.com/inngest/inngest) 🐹 — The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or…. ⭐ 5.0k
+- [**imessage-exporter**](https://github.com/ReagentX/imessage-exporter) 🦀 — Export iMessage data + run iMessage Diagnostics. ⭐ 4.9k
+- [**apk-mitm**](https://github.com/niklashigi/apk-mitm) 📇 — 🤖 A CLI application that automatically prepares Android APK files for HTTPS inspection. ⭐ 4.9k
+- [**devspace**](https://github.com/devspace-sh/devspace) 🐹 — DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop…. ⭐ 4.9k
+- [**extension.js**](https://github.com/extension-js/extension.js) 📇 — 🧩 The cross-browser extension framework. ⭐ 4.9k
+- [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) 🐍 — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili,…. ⭐ 4.9k
+- [**rainfrog**](https://github.com/achristmascarl/rainfrog) 🦀 — 🐸 a database tool for the terminal. ⭐ 4.9k
+- [**prism**](https://github.com/stoplightio/prism) 📇 — Turn any OpenAPI2/3 and Postman Collection file into an API server with mocking, transformations and validations. ⭐ 4.9k
+- [**s3cmd**](https://github.com/s3tools/s3cmd) 🐍 — Official s3cmd repo -- Command line tool for managing S3 compatible storage services (including Amazon S3 and…. ⭐ 4.9k
+- [**chroma**](https://github.com/alecthomas/chroma) 🐹 — A general purpose syntax highlighter in pure Go. ⭐ 4.9k
+- [**MQTTX**](https://github.com/emqx/MQTTX) 📇 — A Powerful and All-in-One MQTT 5.0 client toolbox for Desktop, CLI and WebSocket. ⭐ 4.8k
+- [**arduino-cli**](https://github.com/arduino/arduino-cli) 🐹 — Arduino command line tool. ⭐ 4.8k
+- [**wireguard-install**](https://github.com/Nyr/wireguard-install) 🐚 — WireGuard road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora. ⭐ 4.8k
+- [**LinuxGSM**](https://github.com/GameServerManagers/LinuxGSM) 🐚 — The command-line tool for quick, simple deployment and management of Linux dedicated game servers. ⭐ 4.8k
+- [**cursive**](https://github.com/gyscos/cursive) 🦀 — A Text User Interface library for the Rust programming language. ⭐ 4.8k
+- [**Pokemon-Terminal**](https://github.com/LazoVelko/Pokemon-Terminal) 🐍 — Pokemon terminal themes. ⭐ 4.8k
+- [**playwright-cli**](https://github.com/microsoft/playwright-cli) 📇 — CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots. ⭐ 4.7k
+- [**xplr**](https://github.com/sayanarijit/xplr) 🦀 — A hackable, minimal, fast TUI file explorer. ⭐ 4.7k
+- [**musikcube**](https://github.com/clangen/musikcube) ⚡ — a cross-platform, terminal-based music player, audio engine, metadata indexer, and server in c++. ⭐ 4.7k
+- [**preact-cli**](https://github.com/preactjs/preact-cli) 📇 — 😺 Your next Preact PWA starts in 30 seconds. ⭐ 4.7k
+- [**superset**](https://github.com/superset-sh/superset) 📇 — IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine. ⭐ 4.6k
+- [**collision**](https://github.com/nunomaduro/collision) 🐘 — 💥 Collision is a beautiful error reporting tool for command-line applications. ⭐ 4.6k
+- [**guake**](https://github.com/Guake/guake) 🐍 — Drop-down terminal for GNOME. ⭐ 4.6k
+- [**percollate**](https://github.com/danburzo/percollate) 📇 — A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs. ⭐ 4.6k
+- [**fzf-tab**](https://github.com/Aloxaf/fzf-tab) 🐚 — Replace zsh's default completion selection menu with fzf!. ⭐ 4.5k
+- [**exiftool**](https://github.com/exiftool/exiftool) 🐪 — ExifTool meta information reader/writer. ⭐ 4.5k
+- [**go-recipes**](https://github.com/nikolaydubina/go-recipes) 🐹 — 🦩 Tools for Go projects. ⭐ 4.5k
+- [**azure-cli**](https://github.com/Azure/azure-cli) 🐍 — Azure Command-Line Interface. ⭐ 4.5k
+- [**natpass**](https://github.com/lwch/natpass) 🐹 — 🔥居家办公，远程开发神器. ⭐ 4.5k
+- [**console**](https://github.com/tokio-rs/console) 🦀 — a debugger for async rust!. ⭐ 4.4k
+- [**google-api-go-client**](https://github.com/googleapis/google-api-go-client) 🐹 — Auto-generated Google APIs for Go. ⭐ 4.4k
+- [**best-of-python**](https://github.com/lukasmasuch/best-of-python)  — 🏆 A ranked list of awesome Python open-source libraries and tools. Updated weekly. ⭐ 4.4k
+- [**ccstatusline**](https://github.com/sirmalloc/ccstatusline) 📇 — 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. ⭐ 4.4k
+- [**client_python**](https://github.com/prometheus/client_python) 🐍 — Prometheus instrumentation library for Python applications. ⭐ 4.3k
+- [**gitlogue**](https://github.com/unhappychoice/gitlogue) 🦀 — A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. ⭐ 4.3k
+- [**trash-cli**](https://github.com/andreafrancia/trash-cli) 🐍 — Command line interface to the freedesktop.org trashcan. ⭐ 4.3k
+- [**hledger**](https://github.com/simonmichael/hledger) λ — Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. ⭐ 4.2k
+- [**mermaid-cli**](https://github.com/mermaid-js/mermaid-cli) 📇 — Command line tool for the Mermaid library. ⭐ 4.2k
+- [**cml**](https://github.com/iterative/cml) 📇 — ♾️ CML - Continuous Machine Learning | CI/CD for ML. ⭐ 4.2k
+- [**f3d**](https://github.com/f3d-app/f3d) ⚡ — Fast and minimalist 3D viewer. ⭐ 4.2k
+- [**CLI11**](https://github.com/CLIUtils/CLI11) ⚡ — CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive…. ⭐ 4.2k
+- [**cli**](https://github.com/smallstep/cli) 🐹 — 🧰 A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc. ⭐ 4.1k
+- [**taze**](https://github.com/antfu-collective/taze) 📇 — 🥦 A modern cli tool that keeps your deps fresh. ⭐ 4.1k
+- [**nali**](https://github.com/zu1k/nali) 🐹 — An offline tool for querying IP geographic information and CDN provider. 一个查询IP地理信息和CDN服务提供商的离线终端工具. ⭐ 4.1k
+- [**awesome-ricing**](https://github.com/fosslife/awesome-ricing)  — A curated list of awesome tools and technology to help you out with ricing on linux. ⭐ 4.1k
+- [**claude-code-tips**](https://github.com/ykdojo/claude-code-tips) 📇 — 45 tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script,…. ⭐ 4.1k
+- [**screenFetch**](https://github.com/KittyKatt/screenFetch) 🐚 — Fetches system/theme information in terminal for Linux desktop screenshots. ⭐ 4.0k
+- [**nodejs-cli-apps-best-practices**](https://github.com/lirantal/nodejs-cli-apps-best-practices)  — The largest Node.js CLI Apps best practices list ✨. ⭐ 3.9k
+- [**ali**](https://github.com/nakabonne/ali) 🐹 — Generate HTTP load and plot the results in real-time. ⭐ 3.9k
+- [**s2client-proto**](https://github.com/Blizzard/s2client-proto) 🐍 — StarCraft II Client - protocol definitions used to communicate with StarCraft II. ⭐ 3.9k
+- [**tox**](https://github.com/tox-dev/tox) 🐍 — Command line driven CI frontend and development task automation tool. ⭐ 3.9k
+- [**KoboldAI-Client**](https://github.com/KoboldAI/KoboldAI-Client) 🐍 — For GGUF support, see KoboldCPP: https://github.com/LostRuins/koboldcpp. ⭐ 3.9k
+- [**workers-sdk**](https://github.com/cloudflare/workers-sdk) 📇 — ⛅️ Home to Wrangler, the CLI for Cloudflare Workers®. ⭐ 3.9k
+- [**typos**](https://github.com/crate-ci/typos) 🦀 — Source code spell checker. ⭐ 3.8k
+- [**ExplorerBlurMica**](https://github.com/Maplespe/ExplorerBlurMica) ⚡ — Add background Blur effect or Acrylic (Mica for win11) effect to explorer for win10 and win11. ⭐ 3.8k
+- [**flow-typed**](https://github.com/flow-typed/flow-typed) 📇 — A central repository for Flow library definitions. ⭐ 3.8k
+- [**copilot-cli**](https://github.com/aws/copilot-cli) 🐹 — The AWS Copilot CLI is a tool for developers to build, release and operate production ready containerized applications…. ⭐ 3.7k
+- [**shimmy**](https://github.com/Michael-A-Kuykendall/shimmy) 🦀 — ⚡ Python-free Rust inference server — OpenAI-API compatible. GGUF + SafeTensors, hot model swap, auto-discovery,…. ⭐ 3.7k
+- [**tmux-powerline**](https://github.com/erikw/tmux-powerline) 🐚 — ⚡️ A tmux plugin giving you a hackable status bar consisting of dynamic & beautiful looking powerline segments,…. ⭐ 3.7k
+- [**pants**](https://github.com/pantsbuild/pants) 🐍 — The Pants Build System. ⭐ 3.7k
+- [**angle-grinder**](https://github.com/rcoh/angle-grinder) 🦀 — Slice and dice logs on the command line. ⭐ 3.7k
+- [**websocket-client**](https://github.com/websocket-client/websocket-client) 🐍 — WebSocket client for Python. ⭐ 3.7k
+- [**meow**](https://github.com/sindresorhus/meow) 📇 — 🐈 CLI app helper. ⭐ 3.7k
+- [**joshuto**](https://github.com/kamiyaa/joshuto) 🦀 — ranger-like terminal file manager written in Rust. ⭐ 3.7k
+- [**swift-argument-parser**](https://github.com/apple/swift-argument-parser) 🍎 — Straightforward, type-safe argument parsing for Swift. ⭐ 3.7k
+- [**neomutt**](https://github.com/neomutt/neomutt) ⚡ — ✉️ Teaching an Old Dog New Tricks -- IRC: #neomutt on irc.libera.chat. ⭐ 3.7k
+- [**curlie**](https://github.com/rs/curlie) 🐹 — The power of curl, the ease of use of httpie. ⭐ 3.6k
+- [**rsync-time-backup**](https://github.com/laurent22/rsync-time-backup) 🐚 — Time Machine style backup with rsync. ⭐ 3.6k
+- [**kingpin**](https://github.com/alecthomas/kingpin) 🐹 — CONTRIBUTIONS ONLY: A Go (golang) command line and flag parser. ⭐ 3.6k
+- [**defuddle**](https://github.com/kepano/defuddle) 📇 — Extract the main content from web pages. ⭐ 3.6k
+- [**restate**](https://github.com/restatedev/restate) 🦀 — Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a…. ⭐ 3.6k
+- [**FengNiao**](https://github.com/onevcat/FengNiao) 🍎 — A command line tool for cleaning unused resources in Xcode. ⭐ 3.6k
+- [**LanguageClient-neovim**](https://github.com/autozimu/LanguageClient-neovim) 🦀 — Language Server Protocol (LSP) support for vim and neovim. ⭐ 3.6k
+- [**dotfiles**](https://github.com/jessfraz/dotfiles) 🐚 — My dotfiles. Buyer beware ;). ⭐ 3.5k
+- [**imtui**](https://github.com/ggerganov/imtui) ⚡ — ImTui: Immediate Mode Text-based User Interface C++ Library. ⭐ 3.5k
+- [**ImageOptim-CLI**](https://github.com/JamieMason/ImageOptim-CLI) 📇 — Make optimisation of images part of your automated build process. ⭐ 3.5k
+- [**frps-onekey**](https://github.com/mvscode/frps-onekey) 🐚 — Frp server one-click configuration script. The script obtains the latest Frp version by default. ⭐ 3.5k
+- [**ATAC**](https://github.com/Julien-cpsn/ATAC) 🦀 — A simple API client (postman like) in your terminal. ⭐ 3.5k
+- [**html-to-markdown**](https://github.com/JohannesKaufmann/html-to-markdown) 🐹 — ⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules. ⭐ 3.5k
+- [**git-open**](https://github.com/paulirish/git-open) 🐚 — Type `git open` to open the GitHub page or website for a repository in your browser. ⭐ 3.4k
+- [**Learning-Bitcoin-from-the-Command-Line**](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line)  — A complete course for learning Bitcoin programming and usage from the command. ⭐ 3.4k
+- [**ouch**](https://github.com/ouch-org/ouch) 🦀 — Painless compression and decompression in the terminal. ⭐ 3.4k
+- [**cargo-edit**](https://github.com/killercup/cargo-edit) 🦀 — A utility for managing cargo dependencies from the command line. ⭐ 3.4k
+- [**winetricks**](https://github.com/Winetricks/winetricks) 🐚 — Winetricks is an easy way to work around problems in Wine. ⭐ 3.4k
+- [**bash-completion**](https://github.com/scop/bash-completion) 🐚 — Programmable completion functions for bash. ⭐ 3.4k
+- [**cli**](https://github.com/entireio/cli) 🐹 — Entire is a new developer platform that hooks into your git workflow to capture AI agent sessions on every push,…. ⭐ 3.3k
+- [**trurl**](https://github.com/curl/trurl) 🐪 — a command line tool for URL parsing and manipulation. ⭐ 3.3k
+- [**clink**](https://github.com/mridgers/clink) ⚡ — Bash's powerful command line editing in cmd.exe. ⭐ 3.3k
+- [**glamour**](https://github.com/charmbracelet/glamour) 🐹 — Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️. ⭐ 3.3k
+- [**github-markdown-toc**](https://github.com/ekalinin/github-markdown-toc) 🐚 — Easy TOC creation for GitHub README.md. ⭐ 3.3k
+- [**CSharpRepl**](https://github.com/waf/CSharpRepl) #️⃣ — A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively. ⭐ 3.3k
+- [**clickhouse-go**](https://github.com/ClickHouse/clickhouse-go) 🐹 — Golang driver for ClickHouse. ⭐ 3.3k
+- [**cairoshell**](https://github.com/cairoshell/cairoshell) #️⃣ — Cairo is a customizable, intuitive desktop environment for Windows. ⭐ 3.3k
+- [**marp-cli**](https://github.com/marp-team/marp-cli) 📇 — A CLI interface for Marp and Marpit based converters. ⭐ 3.2k
+- [**lazyssh**](https://github.com/Adembc/lazyssh) 🐹 — A terminal-based SSH manager inspired by lazydocker and k9s - Written in go. ⭐ 3.2k
+- [**z.lua**](https://github.com/skywind3000/z.lua) 🌙 — :zap: A new cd command that helps you navigate faster by learning your habits. ⭐ 3.1k
+- [**config-rs**](https://github.com/rust-cli/config-rs) 🦀 — ⚙️ Layered configuration system for Rust applications (with strong support for 12-factor applications). ⭐ 3.1k
+- [**obsidian-clipper**](https://github.com/obsidianmd/obsidian-clipper) 📇 — Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian. ⭐ 3.1k
+- [**dblab**](https://github.com/danvergara/dblab) 🐹 — The database client every command line junkie deserves. ⭐ 3.1k
+- [**frogmouth**](https://github.com/Textualize/frogmouth) 🐍 — A Markdown browser for your terminal. ⭐ 3.1k
+- [**ugrep**](https://github.com/Genivia/ugrep) ⚡ — 🔍 ugrep 7.5 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Includes a TUI,…. ⭐ 3.1k
+- [**breeze-shell**](https://github.com/std-microblock/breeze-shell) ⚡ — An alternative Windows context menu, and more. ⭐ 3.1k
+- [**PowerShell**](https://github.com/fleschutz/PowerShell)  — 600+ free PowerShell scripts (.ps1) for Linux, macOS, and Windows. ⭐ 3.1k
+- [**tmux-yank**](https://github.com/tmux-plugins/tmux-yank) 🐚 — Tmux plugin for copying to system clipboard. Works on OSX, Linux and Cygwin. ⭐ 3.0k
+- [**hishtory**](https://github.com/ddworken/hishtory) 🐹 — Your shell history: synced, queryable, and in context. ⭐ 3.0k
+- [**geph4-client**](https://github.com/geph-official/geph4-client) 🦀 — Geph (迷霧通) is a modular Internet censorship circumvention system designed specifically to deal with national filtering. ⭐ 3.0k
+- [**dnote**](https://github.com/dnote/dnote) 🐹 — A simple command line notebook. ⭐ 3.0k
+- [**kong**](https://github.com/alecthomas/kong) 🐹 — Kong is a command-line parser for Go. ⭐ 3.0k
+- [**cac**](https://github.com/cacjs/cac) 📇 — Simple yet powerful framework for building command-line apps. ⭐ 3.0k
+- [**zenith**](https://github.com/bvaisvil/zenith) 🦀 — Zenith - sort of like top or htop but with zoom-able charts, CPU, GPU, network, and disk usage. ⭐ 3.0k
+- [**organize**](https://github.com/tfeldmann/organize) 🐍 — The file management automation tool. ⭐ 3.0k
+- [**clip-interrogator**](https://github.com/pharmapsychotic/clip-interrogator) 🐍 — Image to prompt with BLIP and CLIP. ⭐ 2.9k
+- [**dotfiles**](https://github.com/nicknisi/dotfiles)  — vim, zsh, git, homebrew, neovim - my whole world. ⭐ 2.9k
+- [**lamp**](https://github.com/teddysun/lamp) 🐚 — Install LAMP (Linux + Apache + MariaDB + PHP) for AlmaLinux/RockyLinux/CentOS/Debian/Ubuntu. ⭐ 2.9k
+- [**clikt**](https://github.com/ajalt/clikt) ☕ — Multiplatform command line interface parsing for Kotlin. ⭐ 2.9k
+- [**dijo**](https://github.com/oppiliappan/dijo) 🦀 — scriptable, curses-based, digital habit tracker. ⭐ 2.9k
+- [**lastpass-cli**](https://github.com/lastpass/lastpass-cli) ⚡ — LastPass command line interface tool. ⭐ 2.9k
+- [**powerline-go**](https://github.com/justjanne/powerline-go) 🐹 — A beautiful and useful low-latency prompt for your shell, written in go. ⭐ 2.9k
+- [**amplify-cli**](https://github.com/aws-amplify/amplify-cli) 📇 — The AWS Amplify CLI is a toolchain for simplifying serverless web and mobile development. ⭐ 2.9k
+- [**kmon**](https://github.com/orhun/kmon) 🦀 — Linux Kernel Manager and Activity Monitor 🐧💻. ⭐ 2.9k
+- [**cli**](https://github.com/react-native-community/cli) 📇 — The React Native Community CLI - command line tools to help you build RN apps. ⭐ 2.9k
+- [**dooit**](https://github.com/dooit-org/dooit) 🐍 — An awesome TUI todo manager. ⭐ 2.8k
+- [**vscode-database-client**](https://github.com/cweijan/vscode-database-client) 📇 — Database Client For Visual Studio Code. ⭐ 2.8k
+- [**sandbox**](https://github.com/agent-infra/sandbox) 🐍 — All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container. ⭐ 2.8k
+- [**fast-cli**](https://github.com/sindresorhus/fast-cli) 📇 — Test your download and upload speed using fast.com. ⭐ 2.8k
+- [**jqp**](https://github.com/noahgorstein/jqp) 🐹 — A TUI playground to experiment with jq. ⭐ 2.8k
+- [**opencode.nvim**](https://github.com/nickjvandyke/opencode.nvim) 🌙 — Integrate the opencode AI assistant with Neovim — streamline editor-aware research, reviews, and requests. ⭐ 2.8k
+- [**cli**](https://github.com/create-go-app/cli) 🐹 — ✨ A complete and self-contained solution for developers of any qualification to create a production-ready project with…. ⭐ 2.7k
+- [**wrkflw**](https://github.com/bahdotsh/wrkflw) 🦀 — Validate and Run GitHub Actions locally. ⭐ 2.7k
+- [**dotfiles**](https://github.com/driesvints/dotfiles) 🐚 — Get started with your own dotfiles. ⭐ 2.7k
+- [**tach**](https://github.com/tach-org/tach) 🦀 — A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧…. ⭐ 2.7k
+- [**bunster**](https://github.com/yassinebenaid/bunster) 🐹 — Compile shell scripts to static binaries. ⭐ 2.6k
+- [**gitu**](https://github.com/altsem/gitu) 🦀 — A TUI Git client inspired by Magit. ⭐ 2.6k
+- [**gitalias**](https://github.com/GitAlias/gitalias) 🐚 — Git alias commands for faster easier version control. ⭐ 2.6k
+- [**polybar-scripts**](https://github.com/polybar/polybar-scripts) 🐚 — This is a community project. We write and collect scripts for polybar!. ⭐ 2.6k
+- [**piston**](https://github.com/engineer-man/piston) 📇 — A high performance general purpose code execution engine. ⭐ 2.6k
+- [**App-Store-Connect-CLI**](https://github.com/rudrankriyam/App-Store-Connect-CLI) 🐹 — Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics,…. ⭐ 2.6k
+- [**bluetui**](https://github.com/pythops/bluetui) 🦀 — 🛜 TUI for managing bluetooth on Linux. ⭐ 2.6k
+- [**erdtree**](https://github.com/solidiquis/erdtree) 🦀 — A modern, cross-platform, multi-threaded, and general purpose filesystem and disk-usage utility that is aware of…. ⭐ 2.6k
+- [**makeself**](https://github.com/megastep/makeself) 🐚 — A self-extracting archiving tool for Unix systems, in 100% shell script. ⭐ 2.6k
+- [**toad**](https://github.com/batrachianai/toad) 🐍 — A unified interface for AI in your terminal. ⭐ 2.5k
+- [**WoeUSB**](https://github.com/WoeUSB/WoeUSB) 🐚 — A Microsoft Windows® USB installation media preparer for GNU+Linux. ⭐ 2.5k
+- [**terminator**](https://github.com/gnome-terminator/terminator) 🐍 — multiple GNOME terminals in one window. ⭐ 2.5k
+- [**cli**](https://github.com/devcontainers/cli) 📇 — A reference implementation for the specification that can create and configure a dev container from a devcontainer.json. ⭐ 2.5k
+- [**spinner**](https://github.com/briandowns/spinner) 🐹 — Go (golang) package with 90 configurable terminal spinner/progress indicators. ⭐ 2.5k
+- [**gonzo**](https://github.com/control-theory/gonzo) 🐹 — Gonzo! The Go based TUI log analysis tool. ⭐ 2.5k
+- [**mpb**](https://github.com/vbauerster/mpb) 🐹 — multi progress bar for Go cli applications. ⭐ 2.5k
+- [**termwind**](https://github.com/nunomaduro/termwind) 🐘 — 🍃 In short, it's like Tailwind CSS, but for the PHP command-line applications. ⭐ 2.5k
+- [**tuios**](https://github.com/Gaurav-Gosain/tuios) 🐹 — Terminal UI OS (Terminal Multiplexer). ⭐ 2.5k
+- [**Chaterm**](https://github.com/chaterm/Chaterm) 📇 — Open source AI terminal and SSH Client for EC2, Database and Kubernetes. ⭐ 2.5k
+- [**euporie**](https://github.com/joouha/euporie) 🐍 — Jupyter notebooks in the terminal. ⭐ 2.5k
+- [**asciinema-server**](https://github.com/asciinema/asciinema-server) 💧 — Platform for hosting and sharing terminal session recordings. ⭐ 2.5k
+- [**mprocs**](https://github.com/pvolok/mprocs) 🦀 — Run multiple commands in parallel. ⭐ 2.4k
+- [**kdash**](https://github.com/kdash-rs/kdash) 🦀 — A simple and fast dashboard for Kubernetes. ⭐ 2.4k
+- [**clickhouse-operator**](https://github.com/Altinity/clickhouse-operator) 🐹 — Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes. ⭐ 2.4k
+- [**impala**](https://github.com/pythops/impala) 🦀 — 🛜 TUI for managing wifi on Linux. ⭐ 2.4k
+- [**Kaku**](https://github.com/tw93/Kaku) 🦀 — 🎃 A fast, out-of-the-box terminal built for AI coding. ⭐ 2.4k
+- [**elia**](https://github.com/darrenburns/elia) 🐍 — A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT,…. ⭐ 2.4k
+- [**signal-cli-rest-api**](https://github.com/bbernhard/signal-cli-rest-api) 🐹 — Dockerized Signal Messenger REST API. ⭐ 2.4k
+- [**weathr**](https://github.com/Veirt/weathr) 🦀 — a terminal weather app with ascii animation. ⭐ 2.4k
+- [**rhubarb-lip-sync**](https://github.com/DanielSWolf/rhubarb-lip-sync) ⚡ — Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can…. ⭐ 2.4k
+- [**oryx**](https://github.com/pythops/oryx) 🦀 — 🕵️‍♂️ TUI for sniffing network traffic using eBPF on Linux. ⭐ 2.4k
+- [**grok-cli**](https://github.com/superagent-ai/grok-cli) 📇 — An open-source AI agent that brings the power of Grok directly into your terminal. ⭐ 2.4k
+- [**rmpc**](https://github.com/mierak/rmpc) 🦀 — A modern, configurable, terminal based MPD Client with album art support via various terminal image protocols. ⭐ 2.4k
+- [**sh**](https://github.com/kejilion/sh) 🐚 — KEJILION.SH 一款全功能的Linux管理脚本！An all-in-one Linux management script!. ⭐ 2.4k
+- [**firefox_decrypt**](https://github.com/unode/firefox_decrypt) 🐍 — Firefox Decrypt is a tool to extract passwords from Mozilla (Firefox™, Waterfox™, Thunderbird®, SeaMonkey®) profiles. ⭐ 2.4k
+- [**rtk**](https://github.com/rtk-ai/rtk) 🦀 — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies. ⭐ 2.4k
+- [**nodenv**](https://github.com/nodenv/nodenv) 🐚 — Manage your app's Node.js environment. ⭐ 2.4k
+- [**awesome-cli-apps-in-a-csv**](https://github.com/toolleeo/awesome-cli-apps-in-a-csv) 🐍 — The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files. ⭐ 2.4k
+- [**pastel**](https://github.com/vadimdemedes/pastel) 📇 — 🎨 Next.js-like framework for CLIs made with Ink. ⭐ 2.4k
+- [**CodeMachine-CLI**](https://github.com/moazbuilds/CodeMachine-CLI) 📇 — CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️. ⭐ 2.3k
+- [**Spark**](https://github.com/XZB-1248/Spark) 🐹 — ✨Spark is a web-based, cross-platform and full-featured Remote Administration Tool (RAT) written in Go that allows you…. ⭐ 2.3k
+- [**autodoc**](https://github.com/context-labs/autodoc) 📇 — Experimental toolkit for auto-generating codebase documentation using LLMs. ⭐ 2.3k
+- [**openid-client**](https://github.com/panva/openid-client) 📇 — OAuth 2 / OpenID Connect Client API for JavaScript Runtimes. ⭐ 2.3k
+- [**one_gadget**](https://github.com/david942j/one_gadget) 💎 — The best tool for finding one gadget RCE in libc.so.6. ⭐ 2.3k
+- [**CommandLineUtils**](https://github.com/natemcmaster/CommandLineUtils) #️⃣ — Command line parsing and utilities for .NET. ⭐ 2.3k
+- [**LS_COLORS**](https://github.com/trapd00r/LS_COLORS) 🐚 — A collection of LS_COLORS definitions; needs your contribution!. ⭐ 2.3k
+- [**radian**](https://github.com/randy3k/radian) 🐍 — A 21 century R console. ⭐ 2.3k
+- [**vcsh**](https://github.com/RichiH/vcsh) 🐚 — config manager based on Git. ⭐ 2.3k
+- [**kubebox**](https://github.com/astefanutti/kubebox) 📇 — ⎈❏ Terminal and Web console for Kubernetes. ⭐ 2.2k
+- [**shc**](https://github.com/neurobin/shc) ⚡ — Shell script compiler. ⭐ 2.2k
+- [**agent-client-protocol**](https://github.com/agentclientprotocol/agent-client-protocol) 🦀 — A protocol for connecting any editor to any agent. ⭐ 2.2k
+- [**calcure**](https://github.com/anufrievroman/calcure) 🐍 — Modern TUI calendar and task manager with minimal and customizable UI. ⭐ 2.2k
+- [**TMSU**](https://github.com/oniony/TMSU) 🐹 — TMSU lets you tags your files and then access them through a nifty virtual filesystem from any other application. ⭐ 2.2k
+- [**wl-clipboard**](https://github.com/bugaevc/wl-clipboard) ⚡ — Command-line copy/paste utilities for Wayland. ⭐ 2.2k
+- [**kondo**](https://github.com/tbillington/kondo) 🦀 — Cleans dependencies and build artifacts from your projects. ⭐ 2.2k
+- [**junest**](https://github.com/fsquillace/junest) 🐚 — The lightweight Arch Linux based distro that runs, without root privileges, on top of any other Linux distro. ⭐ 2.2k
+- [**dotfiles**](https://github.com/xero/dotfiles) 🐚 — rice 🍚 custom linux config files. as seen on r/unixporn #noricenolife neovim cultist. dotfiles are perpetual wip. ⭐ 2.2k
+- [**HyprPanel**](https://github.com/Jas-SinghFSU/HyprPanel) 📇 — A Bar/Panel for Hyprland with extensive customizability. ⭐ 2.2k
+- [**process-compose**](https://github.com/F1bonacc1/process-compose) 🐹 — Process Compose is a simple and flexible scheduler and orchestrator to manage non-containerized applications. ⭐ 2.2k
+- [**vivid**](https://github.com/sharkdp/vivid) 🦀 — A themeable LS_COLORS generator with a rich filetype datebase. ⭐ 2.2k
+- [**termion**](https://github.com/redox-os/termion) 🦀 — Mirror of https://gitlab.redox-os.org/redox-os/termion. ⭐ 2.2k
+- [**nest-cli**](https://github.com/nestjs/nest-cli) 📇 — CLI tool for Nest applications 🍹. ⭐ 2.1k
+- [**learning**](https://github.com/anzhihe/learning) 🐍 — Learning Shell，Python，Golang，System，Network. ⭐ 2.1k
+- [**cli53**](https://github.com/barnybug/cli53) 🐹 — Command line tool for Amazon Route 53. ⭐ 2.1k
+- [**f8x**](https://github.com/ffffffff0x/f8x) 🐚 — 红/蓝队环境自动化部署工具 | Red/Blue team environment automation deployment tool. ⭐ 2.1k
+- [**gibo**](https://github.com/simonwhitaker/gibo) 🐹 — Easy access to gitignore boilerplates. ⭐ 2.1k
+- [**asciichart**](https://github.com/kroitor/asciichart) 🐍 — Nice-looking lightweight console ASCII line charts ╭┈╯ for NodeJS, browsers and terminal, no dependencies. ⭐ 2.1k
+- [**isd**](https://github.com/kainctl/isd) 🐍 — isd (interactive systemd) – a better way to work with systemd units. ⭐ 2.1k
+- [**qoa**](https://github.com/klaudiosinani/qoa) 📇 — Minimal interactive command-line prompts library. ⭐ 2.0k
+- [**Vanara**](https://github.com/dahall/Vanara) #️⃣ — A set of .NET libraries for Windows implementing PInvoke calls to many native Windows APIs with supporting wrappers. ⭐ 2.0k
+- [**whosthere**](https://github.com/ramonvermeulen/whosthere) 🐹 — Local Area Network discovery tool with an interactive Terminal User Interface (TUI) written in Go. Discover, explore,…. ⭐ 2.0k
+- [**data-client**](https://github.com/reactive/data-client) 📇 — Async State Management without the Management. REST, GraphQL, SSE, Websockets. ⭐ 2.0k
+- [**graphql-cli**](https://github.com/Urigo/graphql-cli) 📇 — 📟 Command line tool for common GraphQL development workflows. ⭐ 2.0k
+- [**torrent-client**](https://github.com/veggiedefender/torrent-client) 🐹 — Tiny BitTorrent client written in Go. ⭐ 2.0k
+- [**bob**](https://github.com/MordechaiHadad/bob) 🦀 — A version manager for neovim. ⭐ 2.0k
+- [**ionic-cli**](https://github.com/ionic-team/ionic-cli) 📇 — The Ionic command-line interface. ⭐ 2.0k
+- [**cloudcmd**](https://github.com/coderaiser/cloudcmd) 📇 — ✨☁️📁✨ Cloud Commander file manager for the web with console and editor. ⭐ 2.0k
+- [**cli**](https://github.com/ipinfo/cli) 🐹 — Official Command Line Interface for the IPinfo API (IP geolocation and other types of IP data). ⭐ 2.0k
+- [**Surge**](https://github.com/surge-downloader/Surge) 🐹 — Blazing fast TUI download manager built in Go for power users. ⭐ 2.0k
+- [**termenv**](https://github.com/muesli/termenv) 🐹 — Advanced ANSI style & color support for your terminal applications. ⭐ 2.0k
+- [**bpkg**](https://github.com/bpkg/bpkg) 🐚 — Lightweight bash package manager. ⭐ 2.0k
+- [**X-osint**](https://github.com/TermuxHackz/X-osint) 🐍 — This is an Open source intelligent framework ie an osint tool which gathers valid information about a phone number,…. ⭐ 2.0k
+- [**command-line-rust**](https://github.com/kyclark/command-line-rust) 🦀 — Code for Command-Line Rust (O'Reilly, 2024, ISBN 9781098109417). ⭐ 2.0k
+- [**tirith**](https://github.com/sheeki03/tirith) 🦀 — Your browser catches homograph attacks. Your terminal doesn't. Tirith guards the gate and intercepts suspicious URLs,…. ⭐ 2.0k
+- [**taskwarrior-tui**](https://github.com/kdheepak/taskwarrior-tui) 🦀 — `taskwarrior-tui`: A terminal user interface for taskwarrior. ⭐ 1.9k
+- [**ink-ui**](https://github.com/vadimdemedes/ink-ui) 📇 — 💄 Ink-redible command-line interfaces made easy. ⭐ 1.9k
+- [**Rainbow**](https://github.com/onevcat/Rainbow) 🍎 — Delightful console output for Swift developers. ⭐ 1.9k
+- [**hblock**](https://github.com/hectorm/hblock) 🐚 — Improve your security and privacy by blocking ads, tracking and malware domains. ⭐ 1.9k
+- [**update-golang**](https://github.com/udhos/update-golang) 🐚 — update-golang is a script to easily fetch and install new Golang releases with minimum system intrusion. ⭐ 1.9k
+- [**openapi-python-client**](https://github.com/openapi-generators/openapi-python-client) 🐍 — Generate modern Python clients from OpenAPI. ⭐ 1.9k
+- [**eget**](https://github.com/zyedidia/eget) 🐹 — Easily install prebuilt binaries from GitHub. ⭐ 1.9k
+- [**amazon-q-developer-cli**](https://github.com/aws/amazon-q-developer-cli) 🦀 — ✨ Agentic chat experience in your terminal. Build applications using natural language. ⭐ 1.9k
+- [**cli**](https://github.com/cloudfoundry/cli) 🐹 — The official command line client for Cloud Foundry. ⭐ 1.9k
+- [**openapi-generator-cli**](https://github.com/OpenAPITools/openapi-generator-cli) 📇 — A node package wrapper for https://github.com/OpenAPITools/openapi-generator. ⭐ 1.9k
+- [**smassh**](https://github.com/kraanzu/smassh) 🐍 — Smassh your Keyboard, TUI Edition. ⭐ 1.9k
+- [**kibi**](https://github.com/ilai-deutel/kibi) 🦀 — A text editor in ≤1024 lines of code, written in Rust. ⭐ 1.9k
+- [**twitter-api-client**](https://github.com/trevorhobenshield/twitter-api-client) 🐍 — Implementation of X/Twitter v1, v2, and GraphQL APIs. ⭐ 1.9k
+- [**macchina**](https://github.com/Macchina-CLI/macchina) 🦀 — A system information frontend with an emphasis on performance. ⭐ 1.9k
+- [**stripe-cli**](https://github.com/stripe/stripe-cli) 🐹 — A command-line tool for Stripe. ⭐ 1.9k
+- [**oidc-client-ts**](https://github.com/authts/oidc-client-ts) 📇 — OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications. ⭐ 1.9k
+- [**demo-magic**](https://github.com/paxtonhare/demo-magic) 🐚 — A handy shell script that enables you to write repeatable demos in a bash environment. ⭐ 1.9k
+- [**Splash**](https://github.com/JohnSundell/Splash) 🍎 — A fast, lightweight and flexible Swift syntax highlighter for blogs, tools and fun!. ⭐ 1.9k
+- [**vps-audit**](https://github.com/vernu/vps-audit) 🐚 — lightweight, dependency-free bash script for security, performance auditing and infrastructure monitoring of Linux…. ⭐ 1.9k
+- [**murex**](https://github.com/lmorg/murex) 🐹 — A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg…. ⭐ 1.9k
+- [**caligula**](https://github.com/ifd3f/caligula) 🦀 — A user-friendly, lightweight TUI for disk imaging. ⭐ 1.8k
+- [**tmux-config**](https://github.com/tony/tmux-config) 🐚 — :green_book: Example tmux configuration - screen + vim key-bindings, system stat, cpu load bar. ⭐ 1.8k
+- [**sysz**](https://github.com/joehillen/sysz) 🐚 — An fzf terminal UI for systemctl. ⭐ 1.8k
+- [**dronesploit**](https://github.com/dronesploit/dronesploit) 🐍 — Drone pentesting framework console. ⭐ 1.8k
+- [**python-client**](https://github.com/appium/python-client) 🐍 — Python language bindings for Appium. ⭐ 1.8k
+- [**gita**](https://github.com/nosarthur/gita) 🐍 — Manage many git repos with sanity 从容管理多个git库. ⭐ 1.8k
+- [**rime-auto-deploy**](https://github.com/Mark24Code/rime-auto-deploy) 💎 — Rime输入法安装脚本，让一切更轻松。Make using Rime easy. ⭐ 1.8k
+- [**cfonts**](https://github.com/dominikwilkowski/cfonts) 🦀 — Sexy fonts for the console. ⭐ 1.8k
+- [**human-panic**](https://github.com/rust-cli/human-panic) 🦀 — Panic messages for humans. ⭐ 1.8k
+- [**sandmap**](https://github.com/trimstray/sandmap) 🐚 — Nmap on steroids. Simple CLI with the ability to run pure Nmap engine, 31 modules with 459 scan profiles. ⭐ 1.8k
+- [**run-gemini-cli**](https://github.com/google-github-actions/run-gemini-cli) 📇 — A GitHub Action invoking the Gemini CLI. ⭐ 1.8k
+- [**MetaCLIP**](https://github.com/facebookresearch/MetaCLIP) 🐍 — NeurIPS 2025 Spotlight; ICLR2024 Spotlight; CVPR 2024; EMNLP 2024. ⭐ 1.8k
+- [**env-cmd**](https://github.com/toddbluhm/env-cmd) 📇 — Setting environment variables from a file. ⭐ 1.8k
+- [**video-to-ascii**](https://github.com/joelibaceta/video-to-ascii) 🐍 — It is a simple python package to play videos in the terminal using characters as pixels. ⭐ 1.8k
+- [**tunnelmole-client**](https://github.com/robbie-cahill/tunnelmole-client) 📇 — Tunnelmole - Connect to local servers from anywhere. ⭐ 1.8k
+- [**cli**](https://github.com/netlify/cli) 📇 — Netlify Command Line Interface. ⭐ 1.8k
+- [**tere**](https://github.com/mgunyho/tere) 🦀 — Terminal file explorer. ⭐ 1.8k
+- [**musicn**](https://github.com/zonemeen/musicn) 📇 — 🎵 一个可播放及下载音乐的 Node.js 命令行工具. ⭐ 1.8k
+- [**pianobar**](https://github.com/PromyLOPh/pianobar) ⚡ — Console-based pandora.com player. ⭐ 1.8k
+- [**serie**](https://github.com/lusingander/serie) 🦀 — A rich git commit graph in your terminal, like magic 📚. ⭐ 1.8k
+- [**winfetch**](https://github.com/lptstr/winfetch)  — 🛠 A command-line system information utility written in PowerShell. Like Neofetch, but for Windows. ⭐ 1.7k
+- [**nvme-cli**](https://github.com/linux-nvme/nvme-cli) ⚡ — NVMe management command line interface. ⭐ 1.7k
+- [**jbang**](https://github.com/jbangdev/jbang) ☕ — Unleash the power of Java - JBang Lets Students, Educators and Professional Developers create, edit and run…. ⭐ 1.7k
+- [**RecoverPy**](https://github.com/PabloLec/RecoverPy) 🐍 — Interactively find and recover deleted or :point_right: overwritten :point_left: files from your terminal. ⭐ 1.7k
+- [**jline3**](https://github.com/jline/jline3) ☕ — JLine is a Java library for handling console input. ⭐ 1.7k
+- [**flow**](https://github.com/neurocyte/flow) ⚡ — Flow Control: a programmer's text editor. ⭐ 1.7k
+- [**wireguard-install**](https://github.com/hwdsl2/wireguard-install) 🐚 — WireGuard VPN server installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS, Fedora, openSUSE and Raspberry Pi OS. ⭐ 1.7k
+- [**carapace-bin**](https://github.com/carapace-sh/carapace-bin) 🐹 — A multi-shell completion binary. ⭐ 1.7k
+- [**brick**](https://github.com/jtdaugherty/brick) λ — A declarative Unix terminal UI library written in Haskell. ⭐ 1.7k
+- [**AndroidViewClient**](https://github.com/dtmilano/AndroidViewClient) 🐍 — Android ViewServer and ADB client. ⭐ 1.7k
+- [**gollama**](https://github.com/sammcj/gollama) 🐹 — Go manage your Ollama models. ⭐ 1.7k
+- [**hardening**](https://github.com/konstruktoid/hardening) 🐚 — Hardening Ubuntu. Systemd edition. ⭐ 1.7k
+- [**dots**](https://github.com/1amSimp1e/dots)  — Nothing here but Dotfiles & Customization 💫. ⭐ 1.7k
+- [**graudit**](https://github.com/wireghoul/graudit) 🐚 — grep rough audit - source code auditing tool. ⭐ 1.7k
+- [**jjui**](https://github.com/idursun/jjui) 🐹 — jjui is a TUI designed for interacting with the Jujutsu version control system. ⭐ 1.7k
+- [**rpg-cli**](https://github.com/facundoolano/rpg-cli) 🦀 — Your filesystem as a dungeon!. ⭐ 1.7k
+- [**picocolors**](https://github.com/alexeyraspopov/picocolors) 📇 — The tiniest and the fastest library for terminal output formatting with ANSI colors. ⭐ 1.7k
+- [**gpg-tui**](https://github.com/orhun/gpg-tui) 🦀 — Manage your GnuPG keys with ease! 🔐. ⭐ 1.7k
+- [**office365-rest-python-client**](https://github.com/vgrem/office365-rest-python-client) 🐍 — Microsoft 365 & Microsoft Graph Library for Python. ⭐ 1.7k
+- [**telegram-phone-number-checker**](https://github.com/bellingcat/telegram-phone-number-checker) 🐍 — Check if phone numbers are connected to Telegram accounts. ⭐ 1.7k
+- [**oh-my-pi**](https://github.com/can1357/oh-my-pi) 📇 — ⌥ AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and…. ⭐ 1.7k
+- [**minimal**](https://github.com/ivandavidov/minimal)  — Minimal Linux Live (MLL) is a tiny educational Linux distribution, which is designed to be built from scratch by using…. ⭐ 1.7k
+- [**kerl**](https://github.com/kerl/kerl) 🐚 — Easy building and installing of Erlang/OTP instances. ⭐ 1.7k
+- [**libvaxis**](https://github.com/rockorager/libvaxis) ⚡ — a modern tui library written in zig. ⭐ 1.7k
+- [**papis**](https://github.com/papis/papis)  — Powerful and highly extensible command-line based document and bibliography manager. ⭐ 1.6k
+- [**clickvisual**](https://github.com/clickvisual/clickvisual) 🐹 — A lightweight log analytic and data visualize platform built on clickhouse. ⭐ 1.6k
+- [**clipsketch-ai**](https://github.com/RanFeng/clipsketch-ai) 📇 — 将视频瞬间转化为手绘故事 Turn Video Moments into Hand-Drawn Stories. ⭐ 1.6k
+- [**transcrypt**](https://github.com/elasticdog/transcrypt) 🐚 — transparently encrypt files within a git repository. ⭐ 1.6k
+- [**aShellYou**](https://github.com/DP-Hridayan/aShellYou) ☕ — A material you designed app for your ADB needs. ⭐ 1.6k
+- [**nave**](https://github.com/isaacs/nave) 🐚 — Virtual Environments for Node. ⭐ 1.6k
+- [**openvpn-install**](https://github.com/hwdsl2/openvpn-install) 🐚 — OpenVPN server installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS, Fedora, openSUSE, Amazon Linux 2 and…. ⭐ 1.6k
+- [**colorette**](https://github.com/jorgebucaran/colorette) 📇 — 🌈Easily set your terminal text color & styles. ⭐ 1.6k
+- [**clifm**](https://github.com/leo-arch/clifm) ⚡ — 💾 The shell-like, command line terminal file manager. ⭐ 1.6k
+- [**nchat**](https://github.com/d99kris/nchat) ⚡ — Terminal-based messaging client for Linux and macOS with Telegram, WhatsApp and Signal support. ⭐ 1.6k
+- [**cli**](https://github.com/supabase/cli) 🐹 — Supabase CLI. Manage postgres migrations, run Supabase locally, deploy edge functions. Postgres backups. Generating…. ⭐ 1.6k
+- [**gomuks**](https://github.com/gomuks/gomuks) 🐹 — A Matrix client written in Go. ⭐ 1.6k
+- [**ares**](https://github.com/ares-emulator/ares) ⚡ — ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation. ⭐ 1.6k
+- [**clickhouse-backup**](https://github.com/Altinity/clickhouse-backup) 🐹 — Tool for easy backup and restore for ClickHouse® using object storage for backup files. ⭐ 1.6k
+- [**oxker**](https://github.com/mrjackwills/oxker) 🦀 — A simple tui to view & control docker containers. ⭐ 1.5k
+- [**tickrs**](https://github.com/tarkah/tickrs) 🦀 — Realtime ticker data in your terminal 📈. ⭐ 1.5k
+- [**tuigreet**](https://github.com/apognu/tuigreet) 🦀 — Graphical console greeter for greetd. ⭐ 1.5k
+- [**durdraw**](https://github.com/cmang/durdraw) 🐍 — Versatile ASCII and ANSI Art text editor for drawing in the Linux/Unix/macOS terminal, with animation, 256 and 16…. ⭐ 1.5k
+- [**cli**](https://github.com/hetznercloud/cli) 🐹 — A command-line interface for Hetzner Cloud. ⭐ 1.5k
+- [**fanyi**](https://github.com/afc163/fanyi) 📇 — A 🇨🇳 and 🇺🇸 translator in your command line. ⭐ 1.5k
+- [**apollo-client-devtools**](https://github.com/apollographql/apollo-client-devtools) 📇 — Apollo Client browser developer tools. ⭐ 1.5k
+- [**click**](https://github.com/databricks/click) 🦀 — The "Command Line Interactive Controller for Kubernetes". ⭐ 1.5k
+- [**ore-cli**](https://github.com/regolith-labs/ore-cli) 🦀 — Command line interface for ORE cryptocurrency mining. ⭐ 1.5k
+- [**AdGuardian-Term**](https://github.com/Lissy93/AdGuardian-Term) 🦀 — 🛡️ Terminal-based, real-time traffic monitoring and statistics for your AdGuard Home instance. ⭐ 1.5k
+- [**lstr**](https://github.com/bgreenwell/lstr) 🦀 — A fast, minimalist directory tree viewer, written in Rust. ⭐ 1.5k
+- [**ttyper**](https://github.com/max-niederman/ttyper) 🦀 — Terminal-based typing test. ⭐ 1.5k
+- [**tls-client**](https://github.com/bogdanfinn/tls-client) 🐹 — net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. ⭐ 1.5k
+- [**jvm-mon**](https://github.com/ajermakovics/jvm-mon) 🐹 — Console-based JVM monitoring tool. ⭐ 1.5k
+- [**Lucky-client**](https://github.com/LucklySpace/Lucky-client) 📇 — A cross-platform instant messaging client application built with Tauri and Vue 3, featuring one-to-one chat, group…. ⭐ 1.5k
+- [**org-formation-cli**](https://github.com/org-formation/org-formation-cli) 📇 — Better than landingzones!. ⭐ 1.5k
+- [**zig-clap**](https://github.com/Hejsil/zig-clap) ⚡ — Command line argument parsing library. ⭐ 1.5k
+- [**figlet-fonts**](https://github.com/xero/figlet-fonts) 🐘 — my collection of figlet / toilet ascii art fonts. ⭐ 1.5k
+- [**jiratui**](https://github.com/whyisdifficult/jiratui) 🐍 — A Textual User Interface for interacting with Atlassian Jira from your shell. ⭐ 1.5k
+- [**ClipCascade**](https://github.com/Sathvik-Rao/ClipCascade) 🐍 — ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required. ⭐ 1.5k
+- [**elodie**](https://github.com/jmathai/elodie) 🐍 — An EXIF-based photo assistant, organizer and workflow automation tool. ⭐ 1.5k
+- [**hawtio**](https://github.com/hawtio/hawtio) ☕ — Hawtio web console helps you manage your JVM stuff and stay cool!. ⭐ 1.5k
+- [**sshs**](https://github.com/quantumsheep/sshs) 🦀 — Terminal user interface for SSH. ⭐ 1.5k
+- [**electron-log**](https://github.com/megahertz/electron-log) 📇 — Simple logging module Electron/Node.js/NW.js application. No dependencies. No complicated configuration. ⭐ 1.5k
+- [**cli**](https://github.com/terraform-compliance/cli) 🐍 — a lightweight, security focused, BDD test framework against terraform. ⭐ 1.4k
+- [**n98-magerun**](https://github.com/netz98/n98-magerun) 🐘 — The swiss army knife for Magento developers, sysadmins and devops. The tool provides a huge set of well tested command…. ⭐ 1.4k
+- [**Terminus**](https://github.com/randy3k/Terminus) 🐍 — Bring a real terminal to Sublime Text. ⭐ 1.4k
+- [**cli**](https://github.com/exercism/cli) 🐹 — A Go based command line tool for exercism.org. ⭐ 1.4k
+- [**rocketmq-client-go**](https://github.com/apache/rocketmq-client-go) 🐹 — Apache RocketMQ go client. ⭐ 1.4k
+- [**pritunl-client**](https://github.com/pritunl/pritunl-client) 🐹 — Pritunl OpenVPN client. ⭐ 1.4k
+- [**redocly-cli**](https://github.com/Redocly/redocly-cli) 📇 — ⚒️ Redocly CLI makes OpenAPI easy. Lint/validate to any standard, generate beautiful docs, and more. ⭐ 1.4k
+- [**algoliasearch-client-javascript**](https://github.com/algolia/algoliasearch-client-javascript) 📇 — ⚡️ A fully-featured and blazing-fast JavaScript API client to interact with Algolia. ⭐ 1.4k
+- [**feflow**](https://github.com/Tencent/feflow) 📇 — 🚀 A command line tool aims to improve front-end engineer workflow and standard, powered by TypeScript. ⭐ 1.4k
+- [**localias**](https://github.com/peterldowns/localias) 🐹 — custom local domain aliases for local dev servers. ⭐ 1.4k
+- [**cliphist**](https://github.com/sentriz/cliphist) 🐹 — Wayland clipboard manager with support for multimedia. ⭐ 1.4k
+- [**gorilla-cli**](https://github.com/gorilla-llm/gorilla-cli) 🐍 — LLMs for your CLI. ⭐ 1.4k
+- [**SadConsole**](https://github.com/Thraka/SadConsole) #️⃣ — A .NET ascii/ansi console engine written in C# for MonoGame and SFML. Create your own text roguelike (or other) games!. ⭐ 1.4k
+- [**cli**](https://github.com/ignite/cli) 🐹 — Ignite is a CLI tool and hub designed for constructing Proof of Stake Blockchains rooted in Cosmos-SDK. ⭐ 1.3k
+- [**TUI-ConsoleLauncher**](https://github.com/fandreuz/TUI-ConsoleLauncher) ☕ — Linux CLI Launcher for Android. ⭐ 1.3k
+- [**ttyplot**](https://github.com/tenox7/ttyplot) ⚡ — a realtime plotting utility for terminal/console with data input from stdin. ⭐ 1.3k
+- [**client-python**](https://github.com/massive-com/client-python) 🐍 — The official Python client library for the Massive.com REST and WebSocket API. ⭐ 1.3k
+- [**moffee**](https://github.com/wbopan/moffee) 🐍 — moffee: Make Markdown Ready to Present. ⭐ 1.3k
+- [**bashhub-client**](https://github.com/rcaloras/bashhub-client) 🐍 — :cloud: Bash history in the cloud. Indexed and searchable. ⭐ 1.3k
+- [**clickhouse-driver**](https://github.com/mymarilyn/clickhouse-driver) 🐍 — ClickHouse Python Driver with native interface support. ⭐ 1.3k
+- [**DiscordBotClient**](https://github.com/aiko-chan-ai/DiscordBotClient) 📇 — A patched version of discord, with bot login & Vencord support. ⭐ 1.3k
+- [**sttr**](https://github.com/abhimanyu003/sttr) 🐹 — cross-platform, cli app to perform various operations on string. ⭐ 1.3k
+- [**guardian-cli**](https://github.com/zakirkun/guardian-cli) 🐍 — Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and…. ⭐ 1.3k
+- [**arttime**](https://github.com/poetaman/arttime) 🐚 — arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer /…. ⭐ 1.3k
+- [**vt-cli**](https://github.com/VirusTotal/vt-cli) 🐹 — VirusTotal Command Line Interface. ⭐ 1.3k
+- [**easy-llm-cli**](https://github.com/ConardLi/easy-llm-cli) 📇 — An open-source AI agent that is compatible with multiple LLM models. ⭐ 1.3k
+- [**AXe**](https://github.com/cameroncooke/AXe) 🍎 — AXe is a CLI tool for interacting with Simulators using Apple's Private Accessibility APIs. ⭐ 1.3k
+- [**graphql-client**](https://github.com/graphql-rust/graphql-client) 🦀 — Typed, correct GraphQL requests and responses in Rust. ⭐ 1.2k
+- [**emma-cli**](https://github.com/maticzav/emma-cli) 📇 — 📦 Terminal assistant to find and install node packages. ⭐ 1.2k
+- [**clipmenu**](https://github.com/cdown/clipmenu) ⚡ — Clipboard management using dmenu. ⭐ 1.2k
+- [**qdrant-client**](https://github.com/qdrant/qdrant-client) 🐍 — Python client for Qdrant vector search engine. ⭐ 1.2k
+- [**k2tf**](https://github.com/sl1pm4t/k2tf) 🐹 — Kubernetes YAML to Terraform HCL converter. ⭐ 1.2k
+- [**angular-auth-oidc-client**](https://github.com/damienbod/angular-auth-oidc-client) 📇 — npm package for OpenID Connect, OAuth Code Flow with PKCE, Refresh tokens, Implicit Flow. ⭐ 1.2k
+- [**clipanion**](https://github.com/arcanis/clipanion) 📇 — Type-safe CLI library / framework with no runtime dependencies. ⭐ 1.2k
+- [**eas-cli**](https://github.com/expo/eas-cli) 📇 — Fastest way to build, submit, and update iOS and Android apps. ⭐ 1.2k
+- [**object-browser**](https://github.com/minio/object-browser) 📇 — Simple UI for MinIO Object Storage :abacus. ⭐ 1.2k
+- [**qBittorrent-ClientBlocker**](https://github.com/Simple-Tracker/qBittorrent-ClientBlocker) 🐹 — 一款适用于 qBittorrent/Transmission (Beta)/BitComet (Beta, Partial) 的客户端屏蔽器, 默认屏蔽包括但不限于迅雷等客户端. A client blocker compatible…. ⭐ 1.2k
+- [**t-rec-rs**](https://github.com/sassman/t-rec-rs) 🦀 — Blazingly fast terminal recorder that generates animated gif images for the web written in rust. ⭐ 1.2k
+- [**Cougar-CLI**](https://github.com/dulikaifazr/Cougar-CLI) 📇 — Cougar CLI - An AI programming agent for the command line. ⭐ 1.2k
+- [**cli**](https://github.com/TanStack/cli) 📇 — The official TanStack CLI - Project Scaffolding, MCP Server, Agent Skills Installation, etc. ⭐ 1.2k
+- [**droidcam-linux-client**](https://github.com/dev47apps/droidcam-linux-client) ⚡ — GNU/Linux/nix client for DroidCam. ⭐ 1.2k
+- [**tcping**](https://github.com/pouriyajamshidi/tcping) 🐹 — Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go. ⭐ 1.2k
+- [**clippy**](https://github.com/felixrieseberg/clippy) 📇 — 📎 Clippy, now with some AI. ⭐ 1.2k
+- [**gradient-string**](https://github.com/bokub/gradient-string) 📇 — :rainbow: Beautiful color gradients in terminal output. ⭐ 1.2k
+- [**venom**](https://github.com/ovh/venom) 🐹 — 🐍 Manage and run your integration tests with efficiency - Venom run executors (script, HTTP Request, web, imap,…. ⭐ 1.2k
+- [**stronghold**](https://github.com/alichtman/stronghold) 🐍 — Easily configure macOS security settings from the terminal. ⭐ 1.2k
+- [**mordant**](https://github.com/ajalt/mordant) ☕ — Multiplatform text styling for Kotlin command-line applications. ⭐ 1.2k
+- [**colout**](https://github.com/nojhan/colout) 🐍 — Color text streams with a polished command line interface. ⭐ 1.2k
+- [**progressbar**](https://github.com/ctongfei/progressbar) ☕ — Terminal-based progress bar for Java / JVM. ⭐ 1.2k
+- [**digler**](https://github.com/ostafen/digler) 🐹 — Digler is a tool for forensic disk analysis and file recovery. It's designed to help you unearth lost or deleted data…. ⭐ 1.2k
+- [**finalcut**](https://github.com/gansm/finalcut) ⚡ — A Modern C++ Text-Based Widget Toolkit (TUI). ⭐ 1.2k
+- [**notesmd-cli**](https://github.com/Yakitrak/notesmd-cli) 🐹 — Obsidian CLI (Community) - Interact with Obsidian in the terminal!. ⭐ 1.2k
+- [**vlc-pause-click-plugin**](https://github.com/nurupo/vlc-pause-click-plugin) ⚡ — Plugin for VLC that pauses/plays video on mouse click. ⭐ 1.1k
+- [**exoframe**](https://github.com/exoframejs/exoframe) 📇 — Exoframe is a self-hosted tool that allows simple one-command deployments using Docker. ⭐ 1.1k
+- [**openapi-zod-client**](https://github.com/astahmer/openapi-zod-client) 📇 — Generate a zodios (typescript http client with zod validation) from an OpenAPI spec (json/yaml). ⭐ 1.1k
+- [**tiny**](https://github.com/osa1/tiny) 🦀 — A terminal IRC client. ⭐ 1.1k
+- [**rango-client**](https://github.com/rango-exchange/rango-client) 📇 — Rango Exchange Widget & Wallets Library. ⭐ 1.1k
+- [**OpenSCA-cli**](https://github.com/XmirrorSecurity/OpenSCA-cli) 🐹 — OpenSCA is an open source software supply chain security solution that supports the detection of open source…. ⭐ 1.1k
+- [**xtd**](https://github.com/gammasoft71/xtd) ⚡ — Free open-source modern C++20 framework to create console (CLI), forms (GUI like WinForms) and unit test (xUnit)…. ⭐ 1.1k
+- [**cli-microsoft365**](https://github.com/pnp/cli-microsoft365) 📇 — Manage Microsoft 365 and SharePoint Framework projects on any platform. ⭐ 1.1k
+- [**lurk**](https://github.com/JakWai01/lurk) 🦀 — A pretty (simple) alternative to strace. ⭐ 1.1k
+- [**cliffy**](https://github.com/c4spar/cliffy) 📇 — A TypeScript-first, runtime-agnostic command-line toolkit for building complex CLIs — featuring a command framework,…. ⭐ 1.1k
+- [**argc**](https://github.com/sigoden/argc) 🦀 — A Bash CLI framework, also a Bash command runner. ⭐ 1.1k
+- [**socli**](https://github.com/gautamkrishnar/socli) 🐍 — Stack overflow command line client. Search and browse stack overflow without leaving the terminal :computer. ⭐ 1.1k
+- [**client-go-examples**](https://github.com/iximiuz/client-go-examples) 🐹 — Collection of mini-programs demonstrating Kubernetes client-go usage. ⭐ 1.1k
+- [**nexus-cli**](https://github.com/nexus-xyz/nexus-cli) 🦀 — Command line interface for supplying proofs to the Nexus network. ⭐ 1.1k
+- [**C-sharp-console-gui-framework**](https://github.com/TomaszRewak/C-sharp-console-gui-framework) #️⃣ — A GUI framework for C# console applications. ⭐ 1.1k
+- [**mason**](https://github.com/felangel/mason) 🎯 — Tools which allow developers to create and consume reusable templates called bricks. ⭐ 1.1k
+- [**mov-cli**](https://github.com/mov-cli/mov-cli) 🐍 — Watch everything from your terminal. ⭐ 1.1k
+- [**exorde-client**](https://github.com/exorde-labs/exorde-client) 🐍 — Exorde participation module (Testnet 2022-2023) - CLI. ⭐ 1.1k
+- [**imgp**](https://github.com/jarun/imgp) 🐍 — :camera_flash: Fast batch image resizer and rotator. ⭐ 1.1k
+- [**composer-git-hooks**](https://github.com/BrainMaestro/composer-git-hooks) 🐘 — Easily manage git hooks in your composer config. ⭐ 1.1k
+- [**sade**](https://github.com/lukeed/sade) 📇 — Smooth (CLI) Operator 🎶. ⭐ 1.1k
+- [**dune**](https://github.com/adam-mcdaniel/dune) 🦀 — A shell🐚 by the beach🏖️!. ⭐ 1.1k
+- [**obsidian-agent-client**](https://github.com/RAIT-09/obsidian-agent-client) 📇 — Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI. ⭐ 1.1k
+- [**cocogitto**](https://github.com/cocogitto/cocogitto) 🦀 — The Conventional Commits toolbox. ⭐ 1.0k
+- [**env_logger**](https://github.com/rust-cli/env_logger) 🦀 — A logging implementation for `log` which is configured via an environment variable. ⭐ 1.0k
+- [**confy**](https://github.com/rust-cli/confy) 🦀 — 🛋 Zero-boilerplate configuration management in Rust. ⭐ 1.0k
+- [**Architecture-of-consoles**](https://github.com/flipacholas/Architecture-of-consoles)  — Technical articles about console architecture. ⭐ 1.0k
+- [**CLIP4Clip**](https://github.com/ArrowLuo/CLIP4Clip) 🐍 — An official implementation for "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval". ⭐ 1.0k
+- [**WBOT**](https://github.com/vasani-arpit/WBOT) 📇 — A simple Web based BOT for WhatsApp™ in NodeJS 😜. Working as of 📅 Feb 4th, 2024. ⭐ 1.0k
+- [**qr-filetransfer**](https://github.com/sdushantha/qr-filetransfer) 🐍 — Transfer files over WiFi between your computer and your smartphone from the terminal. ⭐ 1.0k
+- [**book**](https://github.com/rust-cli/book) 🦀 — Documentation on how to use the Rust Programming Language to develop commandline applications. ⭐ 999
+- [**moor**](https://github.com/walles/moor) 🐹 — Moor is a pager. It's designed to just do the right thing without any configuration. ⭐ 993
+- [**rust-command-line-utilities**](https://github.com/sts10/rust-command-line-utilities)  — A curated list of command-line utilities written in Rust. ⭐ 984
+- [**sentry-cli**](https://github.com/getsentry/sentry-cli) 🦀 — A command line utility to work with Sentry. ⭐ 984
+- [**angular-cli-ghpages**](https://github.com/angular-schule/angular-cli-ghpages) 📇 — 🚀 Deploy your 🅰️Angular app to GitHub pages, Cloudflare Pages or any other Git repo directly from the Angular CLI!…. ⭐ 980
+- [**invoice_printer**](https://github.com/strzibny/invoice_printer) 💎 — Super simple PDF invoicing. ⭐ 973
+- [**git-fame-rb**](https://github.com/oleander/git-fame-rb) 💎 — A command-line tool that helps you summarize and pretty-print collaborators based on contributions. ⭐ 963
+- [**kaf-cli**](https://github.com/ystyle/kaf-cli) 🐹 — 把txt文本转成epub和mobi电子书的命令行工具(原TmdTextEpub). ⭐ 960
+- [**scaleway-cli**](https://github.com/scaleway/scaleway-cli) 🐹 — Command Line Interface for Scaleway. ⭐ 958
+- [**theme.sh**](https://github.com/lemnos/theme.sh) 🐚 — A script which lets you set your $terminal theme. ⭐ 952
+- [**termcolor**](https://github.com/ikalnytskyi/termcolor) ⚡ — Termcolor is a header-only C++ library for printing colored messages to the terminal. Written just for fun with a help…. ⭐ 948
+- [**drupal-console**](https://github.com/hechoendrupal/drupal-console) 🐘 — The Drupal CLI. A tool to generate boilerplate code, interact with and debug Drupal. ⭐ 936
+- [**amber**](https://github.com/dalance/amber) 🦀 — A code search / replace tool. ⭐ 931
+- [**mcp-cli**](https://github.com/philschmid/mcp-cli) 📇 — Lighweight CLI to interact with MCP servers. ⭐ 930
+- [**clipse**](https://github.com/savedra1/clipse) 🐹 — Configurable TUI clipboard manager for Unix. ⭐ 929
+- [**registry-cli**](https://github.com/andrey-pohilko/registry-cli) 🐍 — Scripts for easy manipulation of docker-registry from command line (and from scripts). ⭐ 929
+- [**clipboard-polyfill**](https://github.com/lgarron/clipboard-polyfill) 📇 — :clipboard: Simple copying on the web, with maximum browser compatibility. (You probably don't need this anymore!). ⭐ 928
+- [**n98-magerun2**](https://github.com/netz98/n98-magerun2) 🐘 — The swiss army knife for Magento developers, sysadmins and devops. The tool provides a huge set of well tested command…. ⭐ 923
+- [**mle**](https://github.com/adsr/mle) ⚡ — flexible terminal-based text editor (C). ⭐ 923
+- [**steamguard-cli**](https://github.com/dyc3/steamguard-cli) 🦀 — A linux utility for generating 2FA codes for Steam and managing Steam trade, market, and other confirmations. ⭐ 922
+- [**aliyun-cli**](https://github.com/aliyun/aliyun-cli) 🐹 — Alibaba Cloud CLI. ⭐ 917
+- [**FollowYourClick**](https://github.com/mayuelala/FollowYourClick) 🐍 — [AAAI 2025] Follow-Your-Click: This repo is the official implementation of "Follow-Your-Click: Open-domain Regional…. ⭐ 912
+- [**git-delete-merged-branches**](https://github.com/hartwork/git-delete-merged-branches) 🐍 — :fire: Command-line tool to delete merged Git branches. ⭐ 907
+- [**clog-cli**](https://github.com/clog-tool/clog-cli) 🦀 — Generate beautiful changelogs from your Git commit history. ⭐ 904
+- [**aws-sdk-client-mock**](https://github.com/m-radzikowski/aws-sdk-client-mock) 📇 — AWS JavaScript SDK v3 mocks for easy unit testing. 🖋️ Typed 🔬 Tested 📄 Documented 🛠️ Maintained. ⭐ 904
+- [**yaspin**](https://github.com/pavdmyt/yaspin) 🐍 — A lightweight terminal spinner for Python 🎁. ⭐ 902
+- [**HacxGPT-CLI**](https://github.com/HacxGPT-Official/HacxGPT-CLI) 🐍 — Open-source CLI for unrestricted AI - Access powerful models without censorship. ⭐ 900
+- [**cobra-cli**](https://github.com/spf13/cobra-cli) 🐹 — Cobra CLI tool to generate applications and commands. ⭐ 898
+- [**tui-realm**](https://github.com/veeso/tui-realm) 🦀 — 👑 A ratatui framework to build stateful applications with a React/Elm inspired approach. ⭐ 895
+- [**client-side-databases**](https://github.com/pubkey/client-side-databases) 📇 — An implementation of the exact same app in Firestore, AWS Datastore, PouchDB, RxDB and WatermelonDB. ⭐ 894
+- [**Long-CLIP**](https://github.com/beichenzbc/Long-CLIP) 🐍 — [ECCV 2024] official code for "Long-CLIP: Unlocking the Long-Text Capability of CLIP". ⭐ 893
+- [**chatgpt-cli**](https://github.com/kardolus/chatgpt-cli) 🐹 — ChatGPT CLI is a powerful, multi-provider command-line interface for working with modern LLMs. It supports OpenAI,…. ⭐ 892
+- [**cli-continues**](https://github.com/yigitkonur/cli-continues) 📇 — resume any AI coding session in another tool — Claude Code, Copilot, Gemini, Codex, Cursor. ⭐ 892
+- [**webkubectl**](https://github.com/1Panel-dev/webkubectl) 🐹 — Run kubectl command in Web Browser. ⭐ 884
+- [**gradle-test-logger-plugin**](https://github.com/radarsh/gradle-test-logger-plugin)  — A Gradle plugin for printing beautiful logs on the console while running tests. ⭐ 883
+- [**mow.cli**](https://github.com/jawher/mow.cli) 🐹 — A versatile library for building CLI applications in Go. ⭐ 883
+- [**python-progressbar**](https://github.com/wolph/python-progressbar) 🐍 — Progressbar 2 - A progress bar for Python 2 and Python 3 - "pip install progressbar2". ⭐ 880
+- [**cli**](https://github.com/heroku/cli) 📇 — Heroku CLI. ⭐ 876
+- [**OneClick-macOS-Simple-KVM**](https://github.com/notAperson535/OneClick-macOS-Simple-KVM) 🐍 — Tools to set up a easy, quick macOS VM in QEMU, accelerated by KVM. Works on Linux AND Windows. ⭐ 875
+- [**neo**](https://github.com/st3w/neo) ⚡ — Simulates the digital rain from "The Matrix" (CMatrix clone with 32-bit color and Unicode support). ⭐ 874
+- [**git-graph**](https://github.com/git-bahn/git-graph) 🦀 — Command line tool to show clear git graphs arranged for your branching model. ⭐ 871
+- [**sqlitebiter**](https://github.com/thombashi/sqlitebiter) 🐍 — A CLI tool to convert CSV / Excel / HTML / JSON / Jupyter Notebook / LDJSON / LTSV / Markdown / SQLite / SSV / TSV /…. ⭐ 870
+- [**dotnet-serve**](https://github.com/natemcmaster/dotnet-serve) #️⃣ — Simple command-line HTTPS server for the .NET Core CLI. ⭐ 865
+- [**cs**](https://github.com/boyter/cs) 🐹 — codespelunker - CLI code search tool that understands code structure and ranks results by relevance. No indexing…. ⭐ 864
+- [**richgo**](https://github.com/kyoh86/richgo) 🐹 — Enrich `go test` outputs with text decorations. ⭐ 863
+- [**yai**](https://github.com/ekkinox/yai) 🐹 — Your AI powered terminal assistant. ⭐ 857
+- [**yoctocolors**](https://github.com/sindresorhus/yoctocolors) 📇 — The smallest and fastest command-line coloring package on the internet. ⭐ 855
+- [**gemini-cli-openai**](https://github.com/GewoonJaap/gemini-cli-openai) 📇 — Expose Gemini CLI endpoints as OpenAI API with Cloudflare Workers. ⭐ 853
+- [**clifford**](https://github.com/pygae/clifford) 🐍 — Geometric Algebra for Python. ⭐ 850
+- [**tcconfig**](https://github.com/thombashi/tcconfig) 🐍 — A tc command wrapper. Make it easy to set up traffic control of network…. ⭐ 849
+- [**alis**](https://github.com/picodotdev/alis) 🐚 — Arch Linux Install Script (or alis, also known as the Arch Linux executable installation guide and wiki) installs an…. ⭐ 847
+- [**capture-website-cli**](https://github.com/sindresorhus/capture-website-cli) 📇 — Capture screenshots of websites from the command-line. ⭐ 843
+- [**fcp**](https://github.com/Svetlitski/fcp) 🦀 — A significantly faster alternative to the classic Unix cp(1) command, copying large files and directories in a…. ⭐ 837
+- [**py-clob-client**](https://github.com/Polymarket/py-clob-client) 🐍 — Python client for the Polymarket CLOB. ⭐ 834
+- [**manga-tui**](https://github.com/josueBarretogit/manga-tui) 🦀 — Terminal-based manga reader and downloader with image rendering support. ⭐ 828
+- [**chaos-client**](https://github.com/projectdiscovery/chaos-client) 🐹 — Go client to communicate with Chaos DB API. ⭐ 828
+- [**client-side-rendering**](https://github.com/theninthsky/client-side-rendering) 📇 — A case study of CSR. ⭐ 827
+- [**kepubify**](https://github.com/pgaskin/kepubify) 🐹 — Fast, standalone EPUB to Kobo EPUB conversion tool. ⭐ 821
+- [**datacontract-cli**](https://github.com/datacontract/datacontract-cli) 🐍 — Enforce Data Contracts. ⭐ 821
+- [**joinmarket-clientserver**](https://github.com/JoinMarket-Org/joinmarket-clientserver) 🐍 — Bitcoin CoinJoin implementation with incentive structure to convince people to take part. ⭐ 820
+- [**SendMIDI**](https://github.com/gbevin/SendMIDI) ⚡ — Multi-platform command-line tool to send out MIDI messages. ⭐ 818
+- [**bartib**](https://github.com/nikolassv/bartib) 🦀 — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you…. ⭐ 817
+- [**doom-ascii**](https://github.com/wojciech-graj/doom-ascii) ⚡ — DooM in the terminal!. ⭐ 815
+- [**Python-Tls-Client**](https://github.com/FlorianREGAZ/Python-Tls-Client) 🐍 — Advanced HTTP Library. ⭐ 815
+- [**faas-cli**](https://github.com/openfaas/faas-cli) 🐹 — Official CLI for OpenFaaS. ⭐ 810
+- [**RegionCLIP**](https://github.com/microsoft/RegionCLIP) 🐍 — [CVPR 2022] Official code for "RegionCLIP: Region-based Language-Image Pretraining". ⭐ 807
+- [**mangadesk**](https://github.com/darylhjd/mangadesk) 🐹 — Terminal client for MangaDex 📖. ⭐ 805
+- [**sling-cli**](https://github.com/slingdata-io/sling-cli) 🐹 — Sling is a CLI tool that extracts data from a source storage/database and loads it in a target storage/database. ⭐ 805
+- [**CLIP_benchmark**](https://github.com/LAION-AI/CLIP_benchmark) 🐍 — CLIP-like model evaluation. ⭐ 804
+- [**pulsemixer**](https://github.com/GeorgeFilipkin/pulsemixer) 🐍 — CLI and curses mixer for PulseAudio. ⭐ 795
+- [**rich-click**](https://github.com/ewels/rich-click) 🐍 — Format click help output nicely with rich. ⭐ 793
+- [**webdav-client**](https://github.com/perry-mitchell/webdav-client) 📇 — WebDAV client written in Typescript for NodeJS and the browser. ⭐ 793
+- [**influxdb-client-python**](https://github.com/influxdata/influxdb-client-python) 🐍 — InfluxDB 2.0 python client. ⭐ 788
+- [**june**](https://github.com/mezbaul-h/june) 🐍 — Local voice chatbot for engaging conversations, powered by Ollama, Hugging Face Transformers, and Coqui TTS Toolkit. ⭐ 783
+- [**Clight**](https://github.com/FedeDP/Clight) ⚡ — A C daemon that turns your webcam into a light sensor. It will adjust screen backlight based on ambient brightness. ⭐ 783
+- [**scrapyd-client**](https://github.com/scrapy/scrapyd-client) 🐍 — Command line client for Scrapyd server. ⭐ 778
+- [**clickhouse-grafana**](https://github.com/Altinity/clickhouse-grafana) 📇 — Altinity Grafana datasource plugin for ClickHouse®. ⭐ 771
+- [**clipboard**](https://github.com/golang-design/clipboard) 🐹 — 📋 cross-platform clipboard package that supports accessing text and image in Go (macOS/Linux/Windows/Android/iOS). ⭐ 768
+- [**click-to-deploy**](https://github.com/GoogleCloudPlatform/click-to-deploy) 🐍 — Source for Google Click to Deploy solutions listed on Google Cloud Marketplace. ⭐ 768
+- [**skia4delphi**](https://github.com/skia4delphi/skia4delphi)  — Skia4Delphi is a cross-platform 2D graphics API for Delphi platforms based on Google's Skia Graphics Library. It…. ⭐ 767
+- [**cc-switch-cli**](https://github.com/SaladDay/cc-switch-cli) 🦀 — ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI. ⭐ 766
+- [**Cline-Recursive-Chain-of-Thought-System-CRCT-**](https://github.com/RPG-fan/Cline-Recursive-Chain-of-Thought-System-CRCT-) 🐍 — A framework designed to manage context, dependencies, and tasks in large-scale Cline projects within VS Code. ⭐ 760
+- [**speedtest-cli**](https://github.com/librespeed/speedtest-cli) 🐹 — Command line client for LibreSpeed. ⭐ 749
+- [**viral-clips-crew**](https://github.com/alexfazio/viral-clips-crew) 🐍 — Your CrewAI Powered Video Editing Assistant. ⭐ 747
+- [**mc**](https://github.com/MidnightCommander/mc) ⚡ — Midnight Commander's repository. ⭐ 746
+- [**gphotos-uploader-cli**](https://github.com/gphotosuploader/gphotos-uploader-cli) 🐹 — Command line tool to mass upload media folders to your google photos account(s) (Mac OS / Linux). ⭐ 745
+- [**cloudflare-speed-cli**](https://github.com/kavehtehrani/cloudflare-speed-cli) 🦀 — CLI for internet speed test via cloudflare. ⭐ 744
+- [**magic-cli**](https://github.com/guywaldman/magic-cli) 🦀 — Command line utility to make you a magician in the terminal. ⭐ 743
+- [**tml**](https://github.com/liamg/tml) 🐹 — :rainbow::computer::art: A tiny markup language for terminal output. Makes formatting output in CLI apps easier!. ⭐ 741
+- [**ronin**](https://github.com/ronin-rb/ronin) 💎 — Ronin is a Free and Open Source Ruby Toolkit for Security Research and Development. Ronin also allows for the rapid…. ⭐ 740
+- [**client**](https://github.com/logux/client) 📇 — Logux base components to build web client. ⭐ 736
+- [**st**](https://github.com/siduck/st) ⚡ — snazzy terminal (suckless + beautiful). ⭐ 735
+- [**pulsar-client-go**](https://github.com/apache/pulsar-client-go) 🐹 — Apache Pulsar Go Client Library. ⭐ 735
+- [**cli**](https://github.com/kubedb/cli) 🐹 — `kubectl` plugin for KubeDB. ⭐ 733
+- [**gpt-cli**](https://github.com/kharvd/gpt-cli) 🐍 — Command-line interface for ChatGPT, Claude and Bard. ⭐ 725
+- [**terminology**](https://github.com/borisfaure/terminology) ⚡ — The best terminal emulator based on the Enlightenment Foundation Libraries. ⭐ 723
+- [**tldr-python-client**](https://github.com/tldr-pages/tldr-python-client) 🐍 — :snake: Official Python command-line client for tldr pages 📚. ⭐ 722
+- [**next-email-client**](https://github.com/leerob/next-email-client) 📇 — An email client built with the Next.js App Router and Postgres. ⭐ 722
+- [**CodeWeaver**](https://github.com/tesserato/CodeWeaver) 🐹 — Weave your codebase into a single, navigable Markdown document. ⭐ 721
+- [**H.NotifyIcon**](https://github.com/HavenDV/H.NotifyIcon) #️⃣ — TrayIcon for WPF/WinUI/Uno/MAUI. ⭐ 718
+- [**meilisearch-ui**](https://github.com/eyeix/meilisearch-ui) 📇 — 😎 Open-source, pretty, simple and fast ⚡ Meilisearch admin dashboard UI for managing your meilisearch instances 🕹. ⭐ 714
+- [**bitwise**](https://github.com/mellowcandle/bitwise) ⚡ — Terminal based bit manipulator in ncurses. ⭐ 710
+- [**client-python**](https://github.com/mistralai/client-python) 🐍 — Python client library for Mistral AI platform. ⭐ 710
+- [**spotify-cli-linux**](https://github.com/pwittchen/spotify-cli-linux) 🐍 — A command line interface to Spotify on Linux. ⭐ 709
+- [**groq-code-cli**](https://github.com/build-with-groq/groq-code-cli) 📇 — A highly customizable, lightweight, and open-source coding CLI powered by Groq for instant iteration. ⭐ 708
+- [**LibRtmp-Client-for-Android**](https://github.com/ant-media/LibRtmp-Client-for-Android) ⚡ — It is probably the smallest(~60KB, fat version ~300KB) rtmp client for android. It calls librtmp functions over JNI…. ⭐ 706
+- [**awesome-cli**](https://github.com/umutphp/awesome-cli) 🐹 — A simple command line tool to give you a fancy command line interface to dive into Awesome lists. ⭐ 705
+- [**server-client-python**](https://github.com/tableau/server-client-python) 🐍 — A Python library for the Tableau Server REST API. ⭐ 704
+- [**laravel-crud-generator**](https://github.com/awais-vteams/laravel-crud-generator) 🐘 — Laravel CRUD Generator. ⭐ 702
+- [**mcp-clickhouse**](https://github.com/ClickHouse/mcp-clickhouse) 🐍 — Connect ClickHouse to your AI assistants. ⭐ 702
+- [**GeneralUpdate**](https://github.com/GeneralLibrary/GeneralUpdate) #️⃣ — Unlimited Updates, Boundless Upgrades. ⭐ 699
+- [**pytr**](https://github.com/pytr-org/pytr) 🐍 — Use TradeRepublic in terminal and mass download all documents. ⭐ 696
+- [**macos-wallpaper**](https://github.com/sindresorhus/macos-wallpaper) 🍎 — Manage the desktop wallpaper on macOS. ⭐ 696
+- [**NintendoClients**](https://github.com/kinnay/NintendoClients) 🐍 — Python package to communicate with Switch, Wii U and 3DS servers. ⭐ 696
+- [**QuickLib**](https://github.com/exilon/QuickLib)  — Quick development library (AutoMapper, LinQ, IOC Dependency Injection, MemoryCache, Scheduled tasks, Json and Yml…. ⭐ 695
+- [**tui-journal**](https://github.com/AmmarAbouZor/tui-journal) 🦀 — Your journal app if you live in a terminal. ⭐ 693
+- [**ClipIt**](https://github.com/CristianHenzel/ClipIt) ⚡ — ClipIt clipboard manager for GTK+. ⭐ 689
+- [**NeoTerm**](https://github.com/NeoTerrm/NeoTerm) ☕ — 👍 modern terminal emulator for Android. ⭐ 687
+- [**envy**](https://github.com/worksome/envy) 🐘 — Keep your .env.example file up to date. ⭐ 687
+- [**py-ipfs-http-client**](https://github.com/ipfs-shipyard/py-ipfs-http-client) 🐍 — A python client library for the IPFS API. ⭐ 687
+- [**InstagramPrivSniffer**](https://github.com/obitouka/InstagramPrivSniffer) 🐍 — FIRST ever tool to view and downlaod "Instagram private posts" anonymously. ⭐ 686
+- [**vscode-smart-clicks**](https://github.com/antfu/vscode-smart-clicks) 📇 — Smart selection with double clicks for VS Code. ⭐ 685
+- [**bcal**](https://github.com/jarun/bcal) ⚡ — :1234: Bits, bytes and general-purpose calculator. ⭐ 684
+- [**comfy-cli**](https://github.com/Comfy-Org/comfy-cli) 🐍 — Command Line Interface for Managing ComfyUI. ⭐ 684
+- [**clipper**](https://github.com/wincent/clipper) 🐹 — ✂️ Clipboard access for local and remote tmux sessions. ⭐ 683
+- [**client**](https://github.com/triton-inference-server/client) 🐍 — Triton Python, C++ and Java client libraries, and GRPC-generated client examples for go, java and scala. ⭐ 683
+- [**typed-rest-client**](https://github.com/microsoft/typed-rest-client) 📇 — Node Rest and Http Clients with typings for use with TypeScript. ⭐ 682
+- [**dark-mode**](https://github.com/sindresorhus/dark-mode) 🍎 — Control the macOS dark mode from the command-line. ⭐ 679
+- [**portman**](https://github.com/apideck-libraries/portman) 📇 — Port OpenAPI Specs to Postman Collections, inject test suite and run via Newman 👨🏽‍🚀. ⭐ 677
+- [**client-py**](https://github.com/smart-on-fhir/client-py) 🐍 — Python SMART on FHIR client. ⭐ 677
+- [**otel-cli**](https://github.com/equinix-labs/otel-cli) 🐹 — OpenTelemetry command-line tool for sending events from shell scripts & similar environments. ⭐ 676
+- [**audible-cli**](https://github.com/mkb79/audible-cli) 🐍 — A command line interface for audible package. With the cli you can download your Audible books, cover, chapter files. ⭐ 675
+- [**CursorPool_Client**](https://github.com/Cloxl/CursorPool_Client) 📇 — CursorPool客户端，支持windows系统和mac，支持cursor一键换号、重置机器码、禁用Cursor自动更新. ⭐ 675
+- [**neonmodem**](https://github.com/mrusme/neonmodem) 🐹 — Neon Modem Overdrive (https://codeberg.org/mrus/neonmodem). ⭐ 671
+- [**azure-devops-cli-extension**](https://github.com/Azure/azure-devops-cli-extension) 🐍 — Azure DevOps Extension for Azure CLI. ⭐ 671
+- [**oidc-client**](https://github.com/AxaFrance/oidc-client) 📇 — Light, Secure, Pure Javascript OIDC (Open ID Connect) Client. We provide also a REACT wrapper (compatible NextJS, etc.). ⭐ 671
+- [**mcp-client-cli**](https://github.com/adhikasp/mcp-client-cli) 🐍 — A simple CLI to run LLM prompt and implement MCP client. ⭐ 668
+- [**eufy-security-client**](https://github.com/bropat/eufy-security-client) 📇 — This shared library allows to control Eufy security devices by connecting to the Eufy cloud servers and local/remote…. ⭐ 667
+- [**twitch-cli**](https://github.com/twitchdev/twitch-cli) 🐹 — The official Twitch CLI to make developing on Twitch easier. ⭐ 665
+- [**mediasoup-client**](https://github.com/versatica/mediasoup-client) 📇 — mediasoup client side JavaScript library. ⭐ 656
+- [**static-web-apps-cli**](https://github.com/Azure/static-web-apps-cli) 📇 — Azure Static Web Apps CLI ✨. ⭐ 656
+- [**pokemon-showdown-client**](https://github.com/smogon/pokemon-showdown-client) 📇 — The client for Pokémon Showdown. ⭐ 656
+- [**influxdb-client-go**](https://github.com/influxdata/influxdb-client-go) 🐹 — InfluxDB 2 Go Client. ⭐ 654
+- [**cli**](https://github.com/planetscale/cli) 🐹 — The CLI for PlanetScale Database. ⭐ 645
+- [**rcon-cli**](https://github.com/gorcon/rcon-cli) 🐹 — RCON client for executing queries on game server. ⭐ 644
+- [**react-native-app-clip**](https://github.com/bndkt/react-native-app-clip) 📇 — Easily add an App Clip for iOS apps built with React Native. ⭐ 643
+- [**solidarity**](https://github.com/infinitered/solidarity) 📇 — Solidarity is an environment checker for project dependencies across multiple machines. ⭐ 642
+- [**client**](https://github.com/spacebarchat/client) 📇 — Open source, themeable and extendable discord-compatible native Spacebar client. ⭐ 640
+- [**security**](https://github.com/gemini-cli-extensions/security) 📇 — Google's Security extension for the Gemini CLI that finds vulnerabilities in your code changes and pull requests. ⭐ 630
+- [**go-client**](https://github.com/neovim/go-client) 🐹 — Nvim Go client. ⭐ 626
+- [**clidle**](https://github.com/ajeetdsouza/clidle) 🐹 — Play Wordle over SSH. ⭐ 620
+- [**box-cli-maker**](https://github.com/box-cli-maker/box-cli-maker) 🐹 — Render highly customizable boxes in the terminal. ⭐ 618
+- [**cli**](https://github.com/Shopify/cli) 📇 — Build apps, themes, and hydrogen storefronts for Shopify. ⭐ 618
+- [**aws-sso-cli**](https://github.com/synfinatic/aws-sso-cli) 🐹 — A powerful tool for using AWS Identity Center for the CLI and web console. ⭐ 616
+- [**figurine**](https://github.com/arsham/figurine) 🐹 — Print your name in style. ⭐ 615
+- [**Cli-Proxy-API-Management-Center**](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) 📇 — This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status…. ⭐ 615
+- [**WhatsApp-Clone-Client-React**](https://github.com/Urigo/WhatsApp-Clone-Client-React) 📇 — https://www.tortilla.academy/Urigo/WhatsApp-Clone-Tutorial. ⭐ 613
+- [**openapi-client-axios**](https://github.com/openapistack/openapi-client-axios) 📇 — JavaScript client library for consuming OpenAPI-enabled APIs with axios. ⭐ 613
+- [**purrcrypt**](https://github.com/vxfemboy/purrcrypt) 🦀 — A fur-ociously secure encryption tool that encodes your secrets as adorable cat and dog sounds, using real elliptic…. ⭐ 606
+- [**clip-js**](https://github.com/mohyware/clip-js) 📇 — online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render. ⭐ 602
+- [**pier**](https://github.com/pier-cli/pier) 🦀 — A CLI to organize and run short Unix shell scripts. ⭐ 593
+- [**symfony-cli**](https://github.com/symfony-cli/symfony-cli) 🐹 — The Symfony CLI tool. ⭐ 589
+- [**appcenter-cli**](https://github.com/microsoft/appcenter-cli) 📇 — Command-line Interface (CLI) for Visual Studio App Center. ⭐ 589
+- [**client_rust**](https://github.com/prometheus/client_rust) 🦀 — Prometheus / OpenMetrics client library in Rust. ⭐ 586
+- [**ramadan-cli**](https://github.com/ahmadawais/ramadan-cli) 📇 — CLI to check Sehar and Iftar times in Ramadan anywhere in the world. ⭐ 586
+- [**pydoro**](https://github.com/JaDogg/pydoro) 🐍 — 🍅 pydoro - Terminal Pomodoro Timer. ⭐ 584
+- [**jfrog-cli**](https://github.com/jfrog/jfrog-cli) 🐹 — JFrog CLI is a client that provides a simple interface that automates access to the JFrog products. ⭐ 577
+- [**rtd**](https://github.com/cuppar/rtd) 🦀 — Learn Rust by 500 lines code. ⭐ 573
+- [**tenderly-cli**](https://github.com/Tenderly/tenderly-cli) 🐹 — CLI tool for Smart Contract error tracking, monitoring and alerting. ⭐ 573
+- [**splash-cli**](https://github.com/rawnly/splash-cli) 🐹 — A simple, CLI to download Unsplash wallpapers. Nothing fancy — it just works. ⭐ 568
+- [**mongo-seeding**](https://github.com/pkosiec/mongo-seeding) 📇 — 🌱 The ultimate solution for populating your MongoDB database. ⭐ 563
+- [**clipscreen**](https://github.com/splitbrain/clipscreen) ⚡ — Mirror a portion of your screen to a virtual monitor for easier screen sharing. ⭐ 562
+- [**rs-clob-client**](https://github.com/Polymarket/rs-clob-client) 🦀 — Polymarket Rust CLOB Client. ⭐ 557
+- [**OpenIntegrations**](https://github.com/Bayselonarrend/OpenIntegrations)  — Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI (Telegram,…. ⭐ 554
+- [**geek-life**](https://github.com/ajaxray/geek-life) 🐹 — The Todo List / Task Manager for Geeks in command line. ⭐ 553
+- [**cli**](https://github.com/gotify/cli) 🐹 — A command line interface for pushing messages to gotify/server. ⭐ 549
+- [**clipcat**](https://github.com/xrelkd/clipcat) 🦀 — A clipboard manager written in Rust Programming Language. ⭐ 547
+- [**gup**](https://github.com/nao1215/gup) 🐹 — gup - Update binaries installed by "go install" with goroutines. ⭐ 546
+- [**cliamp**](https://github.com/bjarneo/cliamp) 🐹 — Terminal Winamp. ⭐ 538
+- [**clickhouse_sinker**](https://github.com/housepower/clickhouse_sinker) 🐹 — Easily load data from kafka to ClickHouse. ⭐ 535
+- [**vultr-cli**](https://github.com/vultr/vultr-cli) 🐹 — Official command line tool for Vultr services. ⭐ 533
+- [**tomato-clock**](https://github.com/coolcode/tomato-clock) 🐍 — Tomato Clock is a straightforward command-line Pomodoro application. https://en.wikipedia.org/wiki/Pomodoro_Technique. ⭐ 529
+- [**KToolBox**](https://github.com/Ljzd-PRO/KToolBox) 🐍 — Downloader for Kemono.cr/.su/.party with High Customizability | 高度可自定义性的 Kemono 下载器. ⭐ 523
+- [**oauth**](https://github.com/cli/oauth) 🐹 — A library for performing OAuth Device flow and Web application flow in Go client apps. ⭐ 515
+- [**dash-mpd-cli**](https://github.com/emarsden/dash-mpd-cli) 🦀 — Download media content from a DASH-MPEG or DASH-WebM MPD manifest. ⭐ 513
+- [**clickhouse-bulk**](https://github.com/nikepan/clickhouse-bulk) 🐹 — Collects many small inserts to ClickHouse and send in big inserts. ⭐ 505
+- [**clickhouse-rs**](https://github.com/ClickHouse/clickhouse-rs) 🦀 — Official pure Rust typed client for ClickHouse DB. ⭐ 503
+- [**Rezi**](https://github.com/RtlZeroMemory/Rezi) 📇 — Rezi — TypeScript TUI, Near-Native Performance. Powered by deterministic C engine. ⭐ 499
+- [**config-file-validator**](https://github.com/Boeing/config-file-validator) 🐹 — Cross Platform tool to validate configuration files. ⭐ 498
+- [**pydoc-markdown**](https://github.com/NiklasRosenstein/pydoc-markdown) 🐍 — Create Python API documentation in Markdown format. ⭐ 497
+- [**Firebase-ESP-Client**](https://github.com/mobizt/Firebase-ESP-Client) ⚡ — [DEPRECATED]🔥Firebase Arduino Client Library for ESP8266, ESP32 and RP2040 Pico. The complete, fast, secured and…. ⭐ 497
+- [**HXP-Ducky**](https://github.com/hackerxphantom/HXP-Ducky) 🐚 — Most Powerfull 😈Crash any android device with virus from any link using termux or kali linux. ⭐ 496
+- [**rxfetch**](https://github.com/mngshm/rxfetch) 🐚 — A custom system info fetching tool. ⭐ 496
+- [**peepdb**](https://github.com/evangelosmeklis/peepdb) 🐍 — CLI tool and python library to inspect databases fast. ⭐ 495
+- [**orion-ops**](https://github.com/lijiahangmax/orion-ops) ☕ — 一站式自动化运维及自动化部署平台, 使用多环境的概念, 提供了机器管理、机器监控报警、Web终端、WebSftp、机器批量执行、机器批量上传、在线查看日志、定时调度任务、应用环境维护、应用构建及发布任务、操作流水线等功能,…. ⭐ 495
+- [**site**](https://github.com/wiscaksono/site)  — Minimal portfolio site. ⭐ 494
+- [**fancy-cat**](https://github.com/freref/fancy-cat) ⚡ — PDF reader for terminal emulators using the Kitty image protocol. ⭐ 493
+- [**innodb-java-reader**](https://github.com/alibaba/innodb-java-reader) ☕ — A library and command-line tool to access MySQL InnoDB data file directly in Java. ⭐ 493
+- [**pik**](https://github.com/jacek-kurlit/pik) 🦀 — Process Interactive Kill. ⭐ 491
+- [**Term.jl**](https://github.com/FedeClaudi/Term.jl)  — Julia library for stylized terminal output. ⭐ 490
+- [**jenkins-backup-script**](https://github.com/sue445/jenkins-backup-script) 💎 — archive jenkins setting and plugins. ⭐ 490
+- [**Windows-11-Clipboard-History-For-Linux**](https://github.com/gustavosett/Windows-11-Clipboard-History-For-Linux) 🦀 — A beautiful, Windows 11-style Clipboard History Manager for Linux 💅. ⭐ 490
+- [**Ghost-CLI**](https://github.com/TryGhost/Ghost-CLI) 📇 — CLI Tool for installing & updating Ghost. ⭐ 489
+- [**spring-boot-migrator**](https://github.com/spring-projects-experimental/spring-boot-migrator) ☕ — Spring Boot Migrator (SBM) is a tool for automated code migrations to upgrade or migrate to Spring Boot. ⭐ 489
+- [**ffs**](https://github.com/mgree/ffs) 🦀 — the file filesystem: mount semi-structured data (like JSON) as a Unix filesystem. ⭐ 488
+- [**pi_agent_rust**](https://github.com/Dicklesworthstone/pi_agent_rust) 🦀 — High-performance AI coding agent CLI written in Rust with zero unsafe code. ⭐ 487
+- [**tui-textarea**](https://github.com/rhysd/tui-textarea) 🦀 — Simple yet powerful multi-line text editor widget for ratatui and tui-rs. ⭐ 487
+- [**alacritty**](https://github.com/nordtheme/alacritty) 📇 — An arctic, north-bluish clean and elegant Alacritty color scheme. ⭐ 487
+- [**ArchEclipse**](https://github.com/AymanLyesri/ArchEclipse) 📇 — Highly polished, performance-focused Arch Linux + Hyprland dotfiles with dynamic theming, custom widgets, and a fast,…. ⭐ 487
+- [**ddh**](https://github.com/darakian/ddh) 🦀 — A fast duplicate file finder. ⭐ 484
+- [**portablemc**](https://github.com/mindstorm38/portablemc) 🦀 — Cross platform command line utility for launching Minecraft quickly and reliably with included support for Mojang…. ⭐ 484
+- [**rich-pixels**](https://github.com/darrenburns/rich-pixels) 🐍 — A Rich-compatible library for writing pixel images and ASCII art to the terminal. ⭐ 484
+- [**jiascheduler**](https://github.com/jiawesoft/jiascheduler) 🦀 — A high-performance, scalable, dynamically configured job scheduler developed with rust. ⭐ 484
+- [**goread**](https://github.com/TypicalAM/goread) 🐹 — Beautiful program to read your RSS/Atom feeds right in the terminal!. ⭐ 484
+- [**didder**](https://github.com/makew0rld/didder) 🐹 — An extensive, fast, and accurate command-line image dithering tool. ⭐ 482
+- [**sptlrx**](https://github.com/raitonoberu/sptlrx) 🐹 — Synchronized lyrics in your terminal. ⭐ 481
+- [**zapier-platform**](https://github.com/zapier/zapier-platform) 📇 — The SDK for you to build an integration on Zapier. ⭐ 479
+- [**crudini**](https://github.com/pixelb/crudini) 🐍 — A utility for manipulating ini files. ⭐ 479
+- [**molotov**](https://github.com/tarekziade/molotov) 🐍 — Load Testing Tool. ⭐ 479
+- [**cli**](https://github.com/railwayapp/cli) 🦀 — Railway CLI. ⭐ 478
+- [**nest-commander**](https://github.com/jmcdo29/nest-commander) 📇 — A module for using NestJS to build up CLI applications. ⭐ 477
+- [**rucola**](https://github.com/Linus-Mussmaecher/rucola) 🦀 — Terminal-based markdown note manager. ⭐ 477
+- [**Klipper-Backup**](https://github.com/Staubgeborener/Klipper-Backup) 🐚 — Klipper-Backup is a script for manual or automated Klipper GitHub backups. It's lightweight, pragmatic and comfortable. ⭐ 477
+- [**shmig**](https://github.com/mbucc/shmig) 🐚 — Database migration tool written in BASH. ⭐ 476
+- [**Upscaler**](https://github.com/hollowaykeanho/Upscaler) 🐚 — A consolidation of various compiled open-source AI image/video upscaling product for a working CLI friendly image and…. ⭐ 475
+- [**laravel-desktop-notifier**](https://github.com/nunomaduro/laravel-desktop-notifier) 🐘 — 💻 Send notifications to your desktop from your Laravel Artisan Commands. An JoliNotif wrapper for Laravel. ⭐ 475
+- [**NoteSH**](https://github.com/Cvaniak/NoteSH) 🐍 — NoteSH fully functional sticky notes App in your Terminal!. ⭐ 475
+- [**ReTerminal**](https://github.com/RohitKushvaha01/ReTerminal) ☕ — A Simple Android Terminal Emulator. ⭐ 475
+- [**wthrr-the-weathercrab**](https://github.com/ttytm/wthrr-the-weathercrab) 🦀 — 🌞 🦀 🌙 Weather companion for the terminal. Rust app. ⭐ 474
+- [**damon**](https://github.com/hashicorp/damon) 🐹 — A terminal UI (TUI) for HashiCorp Nomad. ⭐ 474
+- [**go-expect**](https://github.com/Netflix/go-expect) 🐹 — an expect-like golang library to automate control of terminal or console based programs. ⭐ 473
+- [**abc**](https://github.com/appbaseio/abc) 🐹 — Power of appbase.io via CLI, with nifty imports from your favorite data sources. ⭐ 472
+- [**gama**](https://github.com/termkit/gama) 🐹 — Manage your GitHub Actions from Terminal with great UI 🧪. ⭐ 472
+- [**claude-task-viewer**](https://github.com/L1AD/claude-task-viewer)  — A web-based Kanban board for viewing Claude Code tasks. ⭐ 471
+- [**go-http-file-server**](https://github.com/mjpclab/go-http-file-server) 🐹 — Simple command line based HTTP file server to share local file system. ⭐ 469
+- [**figma-use**](https://github.com/dannote/figma-use) 📇 — Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set…. ⭐ 469
+- [**wasabi**](https://github.com/explosion/wasabi) 🐍 — 🍣 A lightweight console printing and formatting toolkit. ⭐ 469
+- [**wander**](https://github.com/robinovitch61/wander) 🐹 — A terminal app/TUI for HashiCorp Nomad. ⭐ 466
+- [**dotfiles**](https://github.com/denysdovhan/dotfiles) 🐚 — My lovely dots ~/.💖. ⭐ 465
+- [**claude-code-ultimate-guide**](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) 📇 — A tremendous feat of documentation, this guide covers Claude Code from beginner to power user, with production-ready…. ⭐ 463
+- [**leetcode-cli**](https://github.com/clearloop/leetcode-cli) 🦀 — May the code be with you 👻. ⭐ 463
+- [**html-minifier-terser**](https://github.com/terser/html-minifier-terser) 📇 — actively maintained fork of html-minifier - minify HTML, CSS and JS code using terser - supports ES6 code. ⭐ 462
+- [**scrabble**](https://github.com/denny0223/scrabble) 🐚 — Simple tool to recover .git folder from remote server. ⭐ 460
+- [**handwrite**](https://github.com/yashlamba/handwrite) 🐍 — Handwrite generates a custom font based on your handwriting sample. ⭐ 459
+- [**emoji**](https://github.com/enescakir/emoji) 🐹 — A minimalistic emoji package for Go (golang). ⭐ 459
+- [**aerospike-client-go**](https://github.com/aerospike/aerospike-client-go) 🐹 — Aerospike Client Go. ⭐ 458
+- [**cli**](https://github.com/tektoncd/cli) 🐹 — A CLI for interacting with Tekton!. ⭐ 457
+- [**cli**](https://github.com/sveltejs/cli) 📇 — The Svelte CLI. ⭐ 457
+- [**froggit**](https://github.com/thewizardshell/froggit) 🐹 — Simplify your Git workflow with visual feedback, keyboard-driven controls, and a streamlined experience. ⭐ 457
+- [**shell-tutorial**](https://github.com/jaywcjlove/shell-tutorial) 🐚 — Shell入门教程（Shell tutorial book）. ⭐ 457
+- [**codemap**](https://github.com/JordanCoin/codemap) 🐹 — a project brain for your AI. Give LLMs instant architectural context without burning tokens. ⭐ 456
+- [**console**](https://github.com/anomalyco/console) 📇 — A web based dashboard for your SST apps. ⭐ 456
+- [**turm**](https://github.com/karimknaebel/turm) 🦀 — TUI for the Slurm Workload Manager. ⭐ 455
+- [**wl-clipboard-rs**](https://github.com/YaLTeR/wl-clipboard-rs) 🦀 — A safe Rust crate for working with the Wayland clipboard. ⭐ 455
+- [**js-fire**](https://github.com/craigmulligan/js-fire) 📇 — A javascript clone of google/python-fire 🔥. ⭐ 454
+- [**ytsurf**](https://github.com/Stan-breaks/ytsurf) 🐚 — YouTube in your terminal. Clean and distraction-free. ⭐ 454
+- [**terminal-snazzy**](https://github.com/sindresorhus/terminal-snazzy)  — Elegant Terminal theme with bright colors. ⭐ 454
+- [**nnn.nvim**](https://github.com/luukvbaal/nnn.nvim) 🌙 — File manager for Neovim powered by nnn. ⭐ 454
+- [**Cyjon**](https://github.com/CorruptedByCPU/Cyjon)  — A simple, clean code, multi-tasking kernel written in pure Assembly language for 64-bit processors from the AMD64…. ⭐ 453
+- [**fire-hpp**](https://github.com/kongaskristjan/fire-hpp) ⚡ — A C++ library that uses clever tricks to create super low-code, yet fully functional CLIs. ⭐ 452
+- [**nali-cli**](https://github.com/SukkaW/nali-cli) 📇 — :anchor: Parse geoinfo of IP Address without leaving your terminal. ⭐ 452
+- [**plugin-installation-manager-tool**](https://github.com/jenkinsci/plugin-installation-manager-tool) ☕ — Plugin Manager CLI tool for Jenkins. ⭐ 450
+- [**skhd.zig**](https://github.com/jackielii/skhd.zig) ⚡ — Simple Hotkey Daemon for macOS, ported from skhd by koekeishiya. ⭐ 450
+- [**display3d**](https://github.com/renpenguin/display3d) 🦀 — A command line interface for rendering and animating 3D objects. ⭐ 450
+- [**precomp-cpp**](https://github.com/schnaader/precomp-cpp) ⚡ — Precomp, C++ version - further compress already compressed files. ⭐ 450
+- [**nostr_console**](https://github.com/vishalxl/nostr_console) 🎯 — Nostr console is a RETIRED ( as of early 2026), open-source twitter-like social network, direct chat app and group…. ⭐ 449
+- [**emu2**](https://github.com/dmsc/emu2) ⚡ — Simple x86 and DOS emulator for the Linux terminal. ⭐ 449
+- [**croissant**](https://github.com/giann/croissant) 🌙 — 🥐 A Lua REPL and debugger. ⭐ 448
+- [**vite-bundle-visualizer**](https://github.com/KusStar/vite-bundle-visualizer) 📇 — CLI for visualizing your vite project bundle. ⭐ 447
+- [**windows-terminals**](https://github.com/rjcarneiro/windows-terminals)  — Repository with some awesome Windows Terminals themes. ⭐ 447
+- [**ytconverter**](https://github.com/kaifcodec/ytconverter) 🐍 — The ytconverter is a CLI tool for downloading YouTube videos in various format directly from the terminal. It…. ⭐ 446
+- [**gosuki**](https://github.com/blob42/gosuki) 🐹 — A lightweight, open-source, privacy-first bookmark manager that unifies your bookmarks across multiple browsers, syncs…. ⭐ 446
+- [**rapidgzip**](https://github.com/mxmlnkn/rapidgzip) 🐍 — Gzip Decompression and Random Access for Modern Multi-Core Machines. ⭐ 446
+- [**woof-CE**](https://github.com/puppylinux-woof-CE/woof-CE) 🐚 — woof - the Puppy builder. ⭐ 445
+- [**savvy-cli**](https://github.com/getsavvyinc/savvy-cli) 🐹 — Automatically capture and surface your team's tribal knowledge. ⭐ 444
+- [**uniplot**](https://github.com/olavolav/uniplot) 🐍 — Lightweight plotting to the terminal. 4x resolution via Unicode. ⭐ 443
+- [**janeway**](https://github.com/11ways/janeway) 📇 — 🌌 A Node.js console REPL with object inspection and many other features. ⭐ 442
+- [**blendr**](https://github.com/dmtrKovalenko/blendr) 🦀 — The hacker's BLE (bluetooth low energy) browser terminal app. ⭐ 442
+- [**tran**](https://github.com/abdfnx/tran) 🐹 — 🖥 Securely transfer and send anything between computers with TUI. ⭐ 442
+- [**astro-cli**](https://github.com/astronomer/astro-cli) 🐹 — CLI that makes it easy to create, test and deploy Airflow DAGs to Astronomer. ⭐ 442
+- [**illwill**](https://github.com/johnnovak/illwill) 👑 — A curses inspired simple cross-platform console library for Nim. ⭐ 440
+- [**echogarden**](https://github.com/echogarden-project/echogarden) 📇 — Cross-platform speech toolset, used from the command-line or as a Node.js library. Includes a variety of engines for…. ⭐ 438
+- [**rusty-rain**](https://github.com/cowboy8625/rusty-rain) 🦀 — A cross platform matrix rain made with Rust. ⭐ 438
+- [**tty-spinner**](https://github.com/piotrmurach/tty-spinner) 💎 — A terminal spinner for tasks that have non-deterministic time frame. ⭐ 438
+- [**ok.sh**](https://github.com/whiteinge/ok.sh) 🐚 — A Bourne shell GitHub API client library focused on interfacing with shell scripts. ⭐ 438
+- [**poudriere**](https://github.com/freebsd/poudriere) 🐚 — Port/Package build and test system. ⭐ 437
+- [**Hacking**](https://github.com/Ha3MrX/Hacking) 🐍 — Ha3Mrx Pentesting and Security Hacking. ⭐ 436
+- [**shell**](https://github.com/netkiller/shell) 🐚 — Infrastructure Management Shell - Linux. ⭐ 435
+- [**tty-progressbar**](https://github.com/piotrmurach/tty-progressbar) 💎 — Display a single or multiple progress bars in the terminal. ⭐ 434
+- [**pipe-rename**](https://github.com/marcusbuffett/pipe-rename) 🦀 — Rename your files using your favorite text editor. ⭐ 433
+- [**circleci-cli**](https://github.com/CircleCI-Public/circleci-cli) 🐹 — Use CircleCI from the command line. ⭐ 432
+- [**json-tui**](https://github.com/ArthurSonzogni/json-tui) ⚡ — A JSON terminal UI made in C++. ⭐ 432
+- [**shell-novice**](https://github.com/swcarpentry/shell-novice) 🐚 — The Unix Shell. ⭐ 432
+- [**QuickLogger**](https://github.com/exilon/QuickLogger)  — Powerful and flexible library for logging on files, console, memory, email, rest, eventlog, syslog, slack, telegram,…. ⭐ 432
+- [**argc-completions**](https://github.com/sigoden/argc-completions) 🐚 — {bash,zsh,fish,powershell,nushell}-completions for 1000+ commands. ⭐ 431
+- [**clamp**](https://github.com/mdub/clamp) 💎 — a Ruby command-line application framework. ⭐ 430
+- [**tracexec**](https://github.com/kxxt/tracexec) 🦀 — Tracer for execve{,at} and pre-exec behavior, launcher for debuggers. ⭐ 430
+- [**voici.js**](https://github.com/larswaechter/voici.js) 📇 — A Node.js library for pretty printing your data on the terminal🎨. ⭐ 430
+- [**clipboard-history**](https://github.com/SUPERCILEX/clipboard-history) 🦀 — Ringboard—the clipboard manager for Linux. ⭐ 430
+- [**pipes-rs**](https://github.com/lhvy/pipes-rs) 🦀 — An over-engineered rewrite of pipes.sh in Rust. ⭐ 429
+- [**spotatui**](https://github.com/LargeModGames/spotatui) 🦀 — A fully standalone Spotify client for the terminal. Native streaming included, no daemon required. ⭐ 429
+- [**cursor-setup-wizard**](https://github.com/jorcelinojunior/cursor-setup-wizard) 🐚 — 🧙 Automates the installation and updating of the Cursor .AppImage for Linux users, resolving common issues during…. ⭐ 428
+- [**xcparse**](https://github.com/ChargePoint/xcparse) 🍎 — Command line tool & Swift framework for parsing Xcode 11+ xcresult. ⭐ 427
+- [**rip**](https://github.com/cesarferreira/rip) 🦀 — Fuzzy find and kill processes from your terminal. ⭐ 427
+- [**parllama**](https://github.com/paulrobello/parllama) 🐍 — TUI for Ollama and other LLM providers. ⭐ 426
+- [**ansi**](https://github.com/mgutz/ansi) 🐹 — Small, fast library to create ANSI colored strings and codes. [go, golang]. ⭐ 426
+- [**compose-report-to-html**](https://github.com/PatilShreyas/compose-report-to-html) ☕ — A utility (Gradle Plugin + CLI) to convert Jetpack Compose compiler metrics and reports to beautified HTML page. ⭐ 425
+- [**oksh**](https://github.com/ibara/oksh) ⚡ — Portable OpenBSD ksh, based on the Public Domain Korn Shell (pdksh). ⭐ 425
+- [**HiSH**](https://github.com/harmoninux/HiSH) 📇 — 在鸿蒙上运行Linux Shell，支持手机、平板、2in1/PC、TV（Run Linux Shell on HarmonyOS, Phone/Pad/2in1/PC,TV are supported）. ⭐ 422
+- [**client-rust**](https://github.com/tikv/client-rust) 🦀 — Rust Client for TiKV. ⭐ 422
+- [**cli**](https://github.com/all-contributors/cli) 📇 — Tool to help automate adding contributor acknowledgements according to the all-contributors specification ✨. ⭐ 421
+- [**gnome-shell-extension-ddterm**](https://github.com/ddterm/gnome-shell-extension-ddterm) 📇 — Another drop down terminal extension for GNOME Shell. With tabs. Works on Wayland natively. ⭐ 421
+- [**jolt**](https://github.com/jordond/jolt) 🦀 — ⚡️A terminal-based battery and energy monitor for macOS and Linux. ⭐ 421
+- [**symfony-console-completion**](https://github.com/stecman/symfony-console-completion) 🐘 — Automatic tab-key completion for Symfony console application options, arguments and parameters. ⭐ 421
+- [**linode-cli**](https://github.com/linode/linode-cli) 🐍 — The official Linode command line interface. ⭐ 420
+- [**SourceDocs**](https://github.com/SourceDocs/SourceDocs) 🍎 — Generate Markdown documentation from source code. ⭐ 420
+- [**EasyDockerWeb**](https://github.com/qfdk/EasyDockerWeb)  — A simple Web Ui for Docker using xterm.js, Node.js, dockerode and Socket.io. ⭐ 419
+- [**arguably**](https://github.com/treykeown/arguably) 🐍 — The best Python CLI library, arguably. ⭐ 418
+- [**zgenom**](https://github.com/jandamm/zgenom) 🐚 — A lightweight and fast plugin manager for ZSH. ⭐ 418
+- [**sgpt**](https://github.com/tbckr/sgpt) 🐹 — SGPT is a command-line tool that provides a convenient way to interact with OpenAI models, enabling users to run…. ⭐ 418
+- [**lastversion**](https://github.com/dvershinin/lastversion) 🐍 — Find the latest release version of an arbitrary project. ⭐ 417
+- [**OpenWithPlusPlus**](https://github.com/stax76/OpenWithPlusPlus)  — Open with++ context menu shell extension. ⭐ 415
+- [**VTCode**](https://github.com/vinhnx/VTCode) 🦀 — VT Code - Semantic AI coding agent. ⭐ 415
+- [**konch**](https://github.com/sloria/konch) 🐍 — Configures your Python shell. ⭐ 413
+- [**terminui**](https://github.com/ahmadawais/terminui) 📇 — Super fast double buffered toolkit for building terminal UIs. ⭐ 412
+- [**ktea**](https://github.com/jonas-grgt/ktea) 🐹 — Kafka TUI client. ⭐ 412
+- [**grub2-theme-preview**](https://github.com/hartwork/grub2-theme-preview) 🐍 — :city_sunrise: Preview a full GRUB 2.x theme (or just a background image) using KVM / QEMU. ⭐ 412
+- [**mommy**](https://github.com/fwdekker/mommy) 🐚 — mommy's here to support you, in any shell, on any system~ ❤️. ⭐ 411
+- [**meteor**](https://github.com/stefanlogue/meteor) 🐹 — A highly configurable CLI tool for writing conventional commits. ⭐ 411
+- [**jagex-launcher-linux**](https://github.com/TormStorm/jagex-launcher-linux) 🐍 — Community projects to install the Jagex Launcher and use Jagex Accounts in Linux. ⭐ 410
+- [**gulp-cli**](https://github.com/gulpjs/gulp-cli) 📇 — Command Line Interface for gulp. ⭐ 408
+- [**kkTerminal**](https://github.com/zyyzyykk/kkTerminal)  — A terminal for Web SSH connection. ⭐ 408
+- [**wisdom-tree**](https://github.com/HACKER097/wisdom-tree) 🐍 — Wisdom Tree is a TUI concentration app, with features like pomodoro timer, YouTube music player, Lo-fi radio. ⭐ 407
+- [**geoip-shell**](https://github.com/friendly-bits/geoip-shell) 🐚 — User-friendly and versatile geoblocker for Linux. ⭐ 406
+- [**termite**](https://github.com/shobrook/termite) 🐍 — Generative UI in your terminal. ⭐ 405
+- [**tart**](https://github.com/jtdaugherty/tart) λ — Tart - draw ASCII art in the terminal with your mouse!. ⭐ 404
+- [**Tomato.C**](https://github.com/gabrielzschmitz/Tomato.C) ⚡ — A pomodoro timer written in pure C. ⭐ 403
+- [**qrc**](https://github.com/fumiyas/qrc) 🐹 — QR code generator for text terminals (ASCII art, Sixel). ⭐ 400
+- [**trueline**](https://github.com/petobens/trueline) 🐚 — Fast and extensible bash powerline prompt with true color and fancy icon support. ⭐ 397
+- [**lobash**](https://github.com/adoyle-h/lobash) 🐚 — A modern, safe, powerful utility/library for Bash script development. ⭐ 397
+- [**pyxtermjs**](https://github.com/cs01/pyxtermjs) 🐍 — A fully functional terminal in your browser. ⭐ 395
+- [**kerminal**](https://github.com/klpod221/kerminal) 🦀 — // Modern Terminal Emulator & SSH Manager. ⭐ 395
+- [**kali-ios**](https://github.com/finlandhl/kali-ios)  — Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in…. ⭐ 395
+- [**mobile-toolkit**](https://github.com/IGPenguin/mobile-toolkit) 🐚 — 📱 Terminal tool for Android & iOS device management. ⭐ 394
+- [**zpm**](https://github.com/zpm-zsh/zpm) 🐚 — Zpm— Zsh Plugin Manager. ⭐ 394
+- [**btop**](https://github.com/catppuccin/btop)  — 🧙‍♂️ Soothing pastel theme for btop. ⭐ 393
+- [**claude-forge**](https://github.com/sangrokjung/claude-forge) 🐚 — Supercharge Claude Code with 11 AI agents, 36 commands & 15 skills — the claude-code plugin framework inspired by…. ⭐ 392
+- [**vue-command**](https://github.com/ndabAP/vue-command)  — A fully working, most feature-rich Vue.js terminal emulator. ⭐ 391
+- [**rexi**](https://github.com/royreznik/rexi) 🐍 — Terminal UI for Regex Testing. ⭐ 391
+- [**rimage**](https://github.com/SalOne22/rimage) 🦀 — This is CLI tool inspired by squoosh!. ⭐ 391
+- [**client-toolkit**](https://github.com/Smithay/client-toolkit) 🦀 — Smithay's toolkit for writing wayland clients. ⭐ 391
+- [**bridle**](https://github.com/neiii/bridle) 🦀 — TUI / CLI config manager for agentic harnesses (Amp, Claude Code, Opencode, Goose, Copilot CLI, Crush, Droid). ⭐ 390
+- [**xfr**](https://github.com/lance0/xfr) 🦀 — A modern iperf3 alternative with a live TUI, multi-client server, and QUIC support. Built in Rust. ⭐ 389
+- [**sharness**](https://github.com/felipec/sharness) 🐚 — Shell library to test your tools like Git does. ⭐ 389
+- [**pdf-unstamper**](https://github.com/hwding/pdf-unstamper) ☕ — Remove textual watermark of any font, any encoding and any language with pdf-unstamper now!. ⭐ 388
+- [**route-list**](https://github.com/VladimirMikulic/route-list) 📇 — Beautifully shows Express/Koa/Hapi/Fastify routes in CLI. ⭐ 388
+- [**ManagedShell**](https://github.com/cairoshell/ManagedShell) #️⃣ — A library for creating Windows shell replacements using .NET. ⭐ 388
+- [**gh-s**](https://github.com/gennaro-tedesco/gh-s) 🐹 — 🔎 search github repositories interactively. ⭐ 387
+- [**rust-client**](https://github.com/qdrant/rust-client) 🦀 — Rust client for Qdrant vector search engine. ⭐ 387
+- [**terminal-doom**](https://github.com/cryptocode/terminal-doom) ⚡ — Play DOOM in modern terminals. ⭐ 386
+- [**fztea**](https://github.com/jon4hz/fztea) 🐹 — 🐬🧋 Remote control your flipper from the local terminal or over SSH. ⭐ 386
+- [**bash-dungeon**](https://github.com/wolandark/bash-dungeon) 🐚 — An educational dungeon crawler in the shell. ⭐ 386
+- [**define**](https://github.com/Rican7/define) 🐹 — A command-line dictionary (thesaurus) app, with access to multiple sources, written in Go. ⭐ 385
+- [**pounce-keys**](https://github.com/NullPounce/pounce-keys) ⚡ — PounceKey's is a Accessibility Service keylogger for Android 5 to 15! full launcher stealth. choose between receiving…. ⭐ 385
+- [**code-radio-cli**](https://github.com/JasonWei512/code-radio-cli) 🦀 — 🎵 A command line music radio client for https://coderadio.freecodecamp.org, written in Rust. ⭐ 384
+- [**templates**](https://github.com/ratatui/templates) 🦀 — Templates for bootstrapping a Rust TUI application with Ratatui. ⭐ 384
+- [**linux**](https://github.com/jinbooooom/linux) ⚡ — linux 编程环境学习笔记，含 linux 基本命令，linux 操作系统，linux 下 C++ 编程等. ⭐ 383
+- [**fccf**](https://github.com/p-ranav/fccf) ⚡ — fccf: A command-line tool that quickly searches through C/C++ source code in a directory based on a search string and…. ⭐ 383
+- [**terminaI**](https://github.com/Prof-Harita/terminaI) 📇 — Open-source, local-first alternative to Cowork-style computer assistants: real PTY terminal ops, explicit approvals,…. ⭐ 383
+- [**TermGL**](https://github.com/wojciech-graj/TermGL) ⚡ — 2D & 3D graphics engine in the terminal [C/C++]. ⭐ 383
+- [**golazo**](https://github.com/0xjuanma/golazo) 🐹 — The beautiful game in your terminal. Minimal TUI app to keep up with live & recent football/soccer matches written in…. ⭐ 383
+- [**kbt**](https://github.com/bloznelis/kbt) 🦀 — Keyboard tester in terminal. ⭐ 382
+- [**mongosh**](https://github.com/mongodb-js/mongosh) 📇 — The MongoDB Shell. ⭐ 382
+- [**stylesync**](https://github.com/dylanslewis/stylesync) 🍎 — A command line tool to extract shared styles from a Sketch document, and generate native code for any platform. ⭐ 381
+- [**ttop**](https://github.com/inv2004/ttop) 👑 — System monitoring tool with historical data service, triggers and top-like TUI. ⭐ 381
+- [**IT-Learning-Notes**](https://github.com/JiuBanA1/IT-Learning-Notes)  — 🚀 IT 学习笔记（推荐），Mysql，Git，Java，Linux，Shell，docker，Nginx，Maven ...... ⭐ 380
+- [**stickers**](https://github.com/76creates/stickers) 🐹 — Building blocks for charmbracelet/lipgloss 👾. ⭐ 378
+- [**dotfiles**](https://github.com/felipecrs/dotfiles) 🐚 — Bootstrap your Ubuntu in a single command!. ⭐ 378
+- [**hss**](https://github.com/six-ddc/hss) ⚡ — An interactive parallel ssh client featuring autocomplete and asynchronous execution. ⭐ 377
+- [**lexopt**](https://github.com/blyxxyz/lexopt) 🦀 — Minimalist pedantic command line parser. ⭐ 375
+- [**asus-fan-control**](https://github.com/dominiksalvet/asus-fan-control) 🐚 — Fan control for ASUS devices running Linux. ⭐ 375
+- [**rexpect**](https://github.com/rust-cli/rexpect) 🦀 — .github/workflows/ci.yml. ⭐ 375
+- [**claude-code-statusline**](https://github.com/rz1989s/claude-code-statusline) 🐚 — Transform your Claude Code terminal with atomic precision statusline. Features flexible layouts, real-time cost…. ⭐ 372
+- [**infinite**](https://github.com/fzdwx/infinite) 🐹 — Help you to create interactive command line applications in Go. ⭐ 372
+- [**volt**](https://github.com/nvzone/volt) 🌙 — Create blazing fast & beautiful reactive UI in Neovim. ⭐ 372
+- [**clinfo**](https://github.com/Oblomov/clinfo) ⚡ — Print all known information about all available OpenCL platforms and devices in the system. ⭐ 372
+- [**lit-bb-hack-tools**](https://github.com/edoardottt/lit-bb-hack-tools) 🐹 — Little Bug Bounty & Hacking Tools⚔️. ⭐ 371
+- [**fluttium**](https://github.com/wolfenrain/fluttium) 🎯 — Fluttium, the user flow testing tool for Flutter. ⭐ 371
+- [**tetro-tui**](https://github.com/Strophox/tetro-tui) 🦀 — A cross-platform terminal game where tetrominos fall and stack. ⭐ 371
+- [**tuicr**](https://github.com/agavra/tuicr) 🦀 — A human-in-the-loop code review TUI for AI-generated changes. ⭐ 371
+- [**repren**](https://github.com/jlevy/repren) 🐍 — Power rename/refactor tool (now with Claude Code skill support!). ⭐ 370
+- [**nyagos**](https://github.com/nyaosorg/nyagos) 🐹 — NYAGOS - The hybrid Commandline Shell. ⭐ 370
+- [**nym-vpn-client**](https://github.com/nymtech/nym-vpn-client) 🦀 — Cross-platform open source VPN client built in Rust, with mixnet anonymity and WireGuard speed. Protects metadata, not…. ⭐ 370
+- [**clac**](https://github.com/soveran/clac) ⚡ — Command-line, stack-based calculator with postfix notation. ⭐ 369
+- [**vortix**](https://github.com/Harry-kp/vortix) 🦀 — Terminal UI for WireGuard and OpenVPN with real-time telemetry and leak guarding. ⭐ 369
+- [**cliffy**](https://github.com/drew-y/cliffy) 📇 — NodeJS Framework for Interactive CLIs. ⭐ 367
+- [**heretek**](https://github.com/wcampbell0x2a/heretek) 🦀 — GDB TUI Dashboard for the understanding of vast knowledge. ⭐ 367
+- [**Kitty-Tools**](https://github.com/0u44/Kitty-Tools) 🐍 — Kitty-Tools is a Kahoot Cheating Client for all devices and interfaces that is EASY TO USE (Usable on; Windows, Linux,…. ⭐ 366
+- [**repeater**](https://github.com/shaankhosla/repeater) 🦀 — Spaced repetition, in your terminal. ⭐ 365
+- [**makesure**](https://github.com/xonixx/makesure) 🐚 — Simple task/command runner with declarative goals and dependencies. ⭐ 365
+- [**htmltest**](https://github.com/wjdp/htmltest)  — :white_check_mark: Test generated HTML for problems. ⭐ 365
+- [**wfc**](https://github.com/krychu/wfc) ⚡ — Wave Function Collapse library in C, plus a command-line tool. ⭐ 364
+- [**common**](https://github.com/jackharrisonsherlock/common) 🐚 — A simple, clean and minimal prompt. ⭐ 364
+- [**ReceiveMIDI**](https://github.com/gbevin/ReceiveMIDI) ⚡ — Multi-platform command-line tool to monitor and receive MIDI messages. ⭐ 363
+- [**ABRoot**](https://github.com/Vanilla-OS/ABRoot) 🐹 — ABRoot is a utility that provides full immutability and atomicity to a Linux system, by transacting between two root…. ⭐ 363
+- [**dgsh**](https://github.com/dspinellis/dgsh) ⚡ — Shell supporting pipelines to and from multiple processes. ⭐ 363
+- [**dotfiles**](https://github.com/davidosomething/dotfiles) 🌙 — mac OS, Arch Linux, and Debian/Ubuntu + Neovim. ⭐ 363
+- [**whatspup**](https://github.com/sarfraznawaz2005/whatspup) 📇 — :white_square_button: WhatsApp chat from commandline/console/cli using GoogleChrome puppeteer. ⭐ 362
+- [**minus**](https://github.com/AMythicDev/minus) 🦀 — An asynchronous, runtime data feedable terminal paging library for Rust. ⭐ 362
+- [**autoops**](https://github.com/hequan2017/autoops) 🐍 — linux资产管理,cmdb,django, webssh,运维管理平台，数据库操作平台 本项目已停止开发！因长时间未对代码进行维护，可能会造成项目在不同环境上无法部署、运行BUG等问题，请知晓！项目仅供参考！. ⭐ 362
+- [**docopt.net**](https://github.com/docopt/docopt.net) #️⃣ — Port of docopt to .net. ⭐ 361
+- [**mastering-Go-3rd**](https://github.com/mactsouk/mastering-Go-3rd) 🐹 — Source code for Mastering Go, 3rd edition. ⭐ 361
+- [**dotfiles**](https://github.com/rgomezcasas/dotfiles) 🐚 — :penguin: Simple, fast, productivity-increaser dotfiles. ⭐ 361
+- [**caps-log**](https://github.com/NikolaDucak/caps-log) ⚡ — A small TUI journaling tool. 📖. ⭐ 360
+- [**rallyup**](https://github.com/darwindarak/rallyup) 🦀 — rallyup is a lightweight Wake-On-LAN (WOL) scheduler and dependency manager designed for small businesses and homelabs. ⭐ 359
+- [**daylight**](https://github.com/jbreckmckye/daylight) 🐹 — a command-line program for tracking sunrise and sunset times. ⭐ 359
+- [**AppCUI-rs**](https://github.com/gdt050579/AppCUI-rs) 🦀 — AppCUI is a fast, cross-platform console and text-based user interface (CUI/TUI) framework for Rust. It combines a…. ⭐ 359
+- [**kubetui**](https://github.com/sarub0b0/kubetui) 🦀 — An intuitive Terminal User Interface (TUI) tool for real-time monitoring and exploration of Kubernetes resources. ⭐ 359
+- [**kosko**](https://github.com/tommy351/kosko) 📇 — Organize Kubernetes manifests in TypeScript. ⭐ 359
+- [**clickhouse-cpp**](https://github.com/ClickHouse/clickhouse-cpp) ⚡ — C++ client library for ClickHouse. ⭐ 359
+- [**BlaCk-Void-Zsh**](https://github.com/black7375/BlaCk-Void-Zsh) 🐚 — 🔮 Awesome, Customable Zsh Starter Kit 🌠🌠. ⭐ 358
+- [**keepass-diff**](https://github.com/Narigo/keepass-diff) 🦀 — A CLI-tool to diff Keepass (.kdbx) files. Useful, if syncing with Dropbox or NextCloud and getting multiple files due…. ⭐ 358
+- [**starfetch**](https://github.com/Haruno19/starfetch) ⚡ — command line tool that displays constellations. ⭐ 357
+- [**tiktok-hashtag-analysis**](https://github.com/bellingcat/tiktok-hashtag-analysis) 🐍 — Provides tools to analyze hashtags within posts scraped from TikTok. ⭐ 356
+- [**jq-zsh-plugin**](https://github.com/reegnz/jq-zsh-plugin) 🐚 — jq zsh plugin. ⭐ 356
+- [**tbmk**](https://github.com/linhx/tbmk) 🐹 — A commands bookmark for shells 🔖. ⭐ 355
+- [**go-qo**](https://github.com/kiki-ki/go-qo) 🐹 — qo is an interactive minimalist TUI to query JSON and CSV using SQL. ⭐ 355
+- [**asm-cli-rust**](https://github.com/cch123/asm-cli-rust) 🦀 — interative assembly shell written in rust. ⭐ 355
+- [**netshow**](https://github.com/taylorwilsdon/netshow) 🐍 — Lightweight, performant interactive network connection monitor with friendly service names. ⭐ 354
+- [**teensy_loader_cli**](https://github.com/PaulStoffregen/teensy_loader_cli) ⚡ — Command line Teensy Loader. ⭐ 354
+- [**dry-cli**](https://github.com/dry-rb/dry-cli) 💎 — General purpose Command Line Interface (CLI) framework for Ruby. ⭐ 353
+- [**marcel**](https://github.com/geophile/marcel) 🐍 — A modern shell. ⭐ 353
+- [**dns-benchmark-tool**](https://github.com/frankovo/dns-benchmark-tool) 🐍 — Fast, comprehensive DNS performance testing with DNSSEC validation, DoH/DoT support, and enterprise features. ⭐ 352
+- [**justpath**](https://github.com/epogrebnyak/justpath) 🐍 — Inspect and refine PATH environment variable on Windows, Linux and MacOS. ⭐ 352
+- [**bulletty**](https://github.com/crocidb/bulletty) 🦀 — bulletty is a pretty feed reader for the terminal that stores the articles as Markdown. ⭐ 352
+- [**embedded-cli**](https://github.com/funbiscuit/embedded-cli) ⚡ — Single-header CLI with history and autocompletion for embedded systems (like Arduino or STM32). ⭐ 351
+- [**pfetch-rs**](https://github.com/Gobidev/pfetch-rs) 🦀 — A rewrite of the pfetch system information tool in Rust. ⭐ 351
+- [**bevy_cli**](https://github.com/TheBevyFlock/bevy_cli) 🦀 — A Bevy CLI tool and linter. ⭐ 351
+- [**bit**](https://github.com/superstarryeyes/bit) 🐹 — CLI/TUI Logo Designer + ANSI Font Library with Gradients, Shadows, and Multi-Format Export. ⭐ 350
+- [**g**](https://github.com/equationzhao/g) 🐹 — powerful and cross-platform ls 🌈. ⭐ 349
+- [**php-cli**](https://github.com/adhocore/php-cli) 🐘 — PHP Console Application made easy- build great console apps with ease. Comes with Zero Dependency and Autocompletion…. ⭐ 349
+- [**rare**](https://github.com/zix99/rare) 🐹 — Create terminal-based histograms, bar graphs, tables, heatmaps and more in realtime using regex and expressions. ⭐ 348
+- [**php-console**](https://github.com/inhere/php-console) 🐘 — 🖥 PHP CLI application library, provide console options,arguments parse, console controller/command run, color style,…. ⭐ 347
+- [**pqiv**](https://github.com/phillipberndt/pqiv) ⚡ — Powerful image viewer with minimal UI. ⭐ 346
+- [**chief**](https://github.com/MiniCodeMonkey/chief) 🐹 — Build big projects with Claude. Chief breaks your work into tasks and runs Claude Code in a loop until they're done. ⭐ 345
+- [**netease-cloud-music**](https://github.com/chaunsin/netease-cloud-music) 🐹 — ✨ 网易云音乐 Golang 🎵. ⭐ 344
+- [**ConsoleTableExt**](https://github.com/minhhungit/ConsoleTableExt) #️⃣ — A fluent library to print out a nicely formatted table in a console application C#. ⭐ 343
+- [**awesome-cli**](https://github.com/Kikobeats/awesome-cli)  — A curated list of awesome resources for building immersive CLI experiences. ⭐ 342
+- [**lazycontainer**](https://github.com/andreybleme/lazycontainer) 🐹 — Fancy terminal UI for Apple Containers. ⭐ 342
+- [**clickhouse-rs**](https://github.com/suharev7/clickhouse-rs) 🦀 — Asynchronous ClickHouse client library for Rust programming language. ⭐ 342
+- [**Streamdown**](https://github.com/day50-dev/Streamdown) 🐚 — Streaming Markdown renderer for tui clis. ⭐ 341
+- [**kamu-cli**](https://github.com/kamu-data/kamu-cli) 🦀 — Next-generation decentralized data lakehouse and a multi-party stream processing network. ⭐ 341
+- [**vue-web-terminal**](https://github.com/tzfun/vue-web-terminal)  — A feature-rich terminal emulator plugin applicable to Vue2 and Vue3. ⭐ 340
+- [**hascard**](https://github.com/Yvee1/hascard) λ — flashcard TUI with markdown cards. ⭐ 340
+- [**chiko**](https://github.com/felangga/chiko) 🐹 — The ultimate beauty gRPC Client on your Terminal!. ⭐ 340
+- [**argonaut**](https://github.com/darksworm/argonaut) 🐹 — Keyboard-first terminal UI for Argo CD. Browse apps, scope by clusters/namespaces/projects, stream live resource…. ⭐ 337
+- [**kanban-python**](https://github.com/Zaloog/kanban-python) 🐍 — Kanban Terminal App written in Python. ⭐ 337
+- [**papeer**](https://github.com/lapwat/papeer) 🐹 — Scrape the web in the eink era. Convert websites into ebooks and markdown. ⭐ 333
+- [**zig-cli**](https://github.com/sam701/zig-cli) ⚡ — A simple package for building command line apps in Zig. ⭐ 333
+- [**adb_client**](https://github.com/cocool97/adb_client) 🦀 — Rust ADB (Android Debug Bridge) client library. ⭐ 332
+- [**toolbox**](https://github.com/vapor/toolbox) 🍎 — 🧰 A CLI tool to easily create new Vapor projects. ⭐ 331
+- [**jtbl**](https://github.com/kellyjonbrazil/jtbl) 🐍 — CLI tool to convert JSON and JSON Lines to terminal, CSV, HTTP, and markdown tables. ⭐ 331
+- [**kaitai_struct_visualizer**](https://github.com/kaitai-io/kaitai_struct_visualizer) 💎 — Kaitai Struct: visualizer and hex viewer tool. ⭐ 331
+- [**dev-cockpit**](https://github.com/caioricciuti/dev-cockpit) 🐹 — Get Under the Hood of Your Apple Silicon Dev cockpit was made for developers who want to see what's happening real-time. ⭐ 330
+- [**vty**](https://github.com/jtdaugherty/vty) λ — A high-level ncurses alternative written in Haskell. ⭐ 330
+- [**bk**](https://github.com/aeosynth/bk) 🦀 — Terminal Epub reader. ⭐ 330
+- [**xytz**](https://github.com/xdagiz/xytz) 🐹 — A Beautiful TUI YouTube Downloader/Player. ⭐ 328
+- [**Instrukt**](https://github.com/blob42/Instrukt) 🐍 — Integrated AI environment in the terminal. Build, test and instruct agents. ⭐ 327
+- [**artem**](https://github.com/FineFindus/artem)  — Convert images from multiple formats (jpg, png, webp, etc…) to ASCII art, written in Rust. ⭐ 325
+- [**blogr**](https://github.com/bahdotsh/blogr) 🦀 — Write, edit, and publish your blog without ever leaving your terminal!. ⭐ 325
+- [**toml-bombadil**](https://github.com/oknozor/toml-bombadil) 🦀 — A dotfile manager with templating. ⭐ 324
+- [**tty-markdown**](https://github.com/piotrmurach/tty-markdown) 💎 — Convert a markdown document or text into a terminal friendly output. ⭐ 324
+- [**ex_check**](https://github.com/karolsluszniak/ex_check) 💧 — One task to efficiently run all code analysis & testing tools in an Elixir project. Born out of 💜 to Elixir and…. ⭐ 323
+- [**kwaak**](https://github.com/bosun-ai/kwaak) 🦀 — Burn through tech debt with AI agents!. ⭐ 323
+- [**pomo**](https://github.com/Bahaaio/pomo) 🐹 — Customizable TUI Pomodoro timer with ASCII art, progress bar, desktop notifications, and productivity statistics. ⭐ 323
+- [**hours**](https://github.com/dhth/hours) 🐹 — A no-frills time tracking toolkit for command line nerds. ⭐ 323
+- [**gocheat**](https://github.com/Achno/gocheat) 🐹 — A beautiful customizable TUI Cheatsheet for keybindings,hotkeys and more in the terminal. ⭐ 323
+- [**contribution**](https://github.com/blaise-io/contribution) 🐹 — CLI tool to draw an image on your GitHub contribution graph. ⭐ 323
+- [**sdkman-cli-native**](https://github.com/sdkman/sdkman-cli-native) 🦀 — The next generation of SDKMAN! CLI commands, written in Rust. ⭐ 323
+- [**WallRizz**](https://github.com/5hubham5ingh/WallRizz) 📇 — A terminal-based wallpaper selector and system theme manager. It also enables browsing and downloading wallpapers from…. ⭐ 322
+- [**headlessmc**](https://github.com/headlesshq/headlessmc) ☕ — Minecraft on the command line. ⭐ 322
+- [**tmmpr**](https://github.com/tanciaku/tmmpr) 🦀 — terminal mind mapper. ⭐ 321
+- [**px**](https://github.com/walles/px) 🐍 — ps, top and pstree for human beings. ⭐ 320
+- [**piou**](https://github.com/Andarius/piou) 🐍 — A CLI tool to build beautiful rich text command-line interfaces with type validation. ⭐ 320
+- [**cliclack**](https://github.com/fadeevab/cliclack) 🦀 — Beautiful, minimal, opinionated CLI prompts inspired by the Clack NPM package. ⭐ 319
+- [**gaze**](https://github.com/wtetsu/gaze) 🐹 — 👁️Executes commands for you. ⭐ 317
+- [**tauri-plugin-clipboard**](https://github.com/CrossCopy/tauri-plugin-clipboard) 🦀 — A Tauri clipboard plugin with text, files, html, RTF, and image support. Clipboard content update monitoring is also…. ⭐ 317
+- [**tldr-c-client**](https://github.com/tldr-pages/tldr-c-client) ⚡ — C command-line client for tldr pages 📚. ⭐ 316
+- [**pycln**](https://github.com/hadialqattan/pycln) 🐍 — A formatter for finding and removing unused import statements. ⭐ 313
+- [**taskline**](https://github.com/perryrh0dan/taskline) 📇 — Tasks, boards & notes for the command-line habitat. ⭐ 312
+- [**ColorizeSwift**](https://github.com/mtynior/ColorizeSwift) 🍎 — Terminal string styling for Swift. ⭐ 311
+- [**tiledesk-dashboard**](https://github.com/Tiledesk/tiledesk-dashboard) 📇 — Tiledesk is the open source AI agent builder, written in Node.js and Angular. This repository is dedicated to the…. ⭐ 311
+- [**obscuravpn-client**](https://github.com/Sovereign-Engineering/obscuravpn-client) 🦀 — Obscura VPN Rust library and App (macOS only for now). ⭐ 311
+- [**IoT-Toolkit**](https://github.com/IoT-Technology/IoT-Toolkit) ☕ — Toolkit is a IoT protocol client CLI for IoT developer and learners. CoAP、MQTT And NB-IoT protocol are currently…. ⭐ 309
+- [**tinyfeed**](https://github.com/TheBigRoomXXL/tinyfeed) 🐹 — Generate a static HTML page from a collection of feeds wtih a simple CLI tool. ⭐ 306
+- [**deno_tui**](https://github.com/Im-Beast/deno_tui) 📇 — 🦕 Deno module for creating Terminal User Interfaces. ⭐ 305
+- [**trainer**](https://github.com/rusinikita/trainer) 🐹 — GoLang interview prep questions. Terminal app with Go challenges and learning links. ⭐ 302
+- [**hanime-hunter**](https://github.com/acgtools/hanime-hunter) 🐹 — A CLI app to download HAnime. 用于下载里番的 CLI 工具. ⭐ 302
+- [**awesome-linux-minimalism**](https://github.com/MindPatch/awesome-linux-minimalism)  — awesome linux minimalism suggestions. ⭐ 301
+- [**crowdin-cli**](https://github.com/crowdin/crowdin-cli) ☕ — A command-line client for the Crowdin API. ⭐ 297
+- [**go-find-duplicates**](https://github.com/m-manu/go-find-duplicates) 🐹 — Find duplicate files (photos, videos, music, documents) on your computer, portable hard drives etc. ⭐ 295
+- [**Comonicon.jl**](https://github.com/comonicon/Comonicon.jl)  — Your best CLI generator in JuliaLang. ⭐ 293
+- [**TYPO3-Console**](https://github.com/TYPO3-Console/TYPO3-Console) 🐘 — Console command for TYPO3 CMS. ⭐ 293
+- [**lssh**](https://github.com/blacknon/lssh) 🐹 — lssh: A list-based SSH/SCP/SFTP client supporting single and parallel connections, local bashrc usage on remote…. ⭐ 292
+- [**xonsh-cheatsheet**](https://github.com/anki-code/xonsh-cheatsheet) 🐍 — Cheat sheet for xonsh shell with copy-pastable examples. The best doc for the new users. ⭐ 291
+- [**mandown**](https://github.com/Titor8115/mandown) ⚡ — man-page inspired Markdown viewer. ⭐ 291
+- [**macism**](https://github.com/laishulu/macism) 🍎 — Reliable CLI MacOS Input Source Manager [MacOS上可靠切换输入法的命令行工具]. ⭐ 291
+- [**console**](https://github.com/whatwg/console)  — Console Standard. ⭐ 289
+- [**dbcppp**](https://github.com/xR3b0rn/dbcppp) ⚡ — C/C++ DBC file parser/tool. ⭐ 288
+- [**astro**](https://github.com/QwikDev/astro) 📇 — @QwikDev 💜 @withastro integration. ⭐ 285
+- [**create-uni**](https://github.com/uni-helper/create-uni) 📇 — 🛠️快速创建uni-app项目. ⭐ 283
+- [**ahoy**](https://github.com/ahoy-cli/ahoy) 🐹 — Create shareable, self-documenting command-line tools from simple YAML files. Easily wrap shell, npm, docker...…. ⭐ 283
+- [**clickhouse-odbc**](https://github.com/ClickHouse/clickhouse-odbc) ⚡ — ODBC driver for ClickHouse. ⭐ 283
+- [**bolter**](https://github.com/hasit/bolter) 🐹 — Command-line app for viewing BoltDB file in your terminal. ⭐ 279
+- [**survey**](https://github.com/Exahilosys/survey) 🐍 — A simple library for creating beautiful interactive prompts. ⭐ 279
+- [**FunKey-OS**](https://github.com/FunKey-Project/FunKey-OS) 🐚 — Buildroot-based embedded Linux OS for the FunKey S retro-gaming console. ⭐ 277
+- [**loggo**](https://github.com/aurc/loggo) 🐹 — A powerful terminal app for structured log streaming. ⭐ 276
+- [**cat-names**](https://github.com/sindresorhus/cat-names) 📇 — :cat2: Get popular cat names. ⭐ 275
+- [**terminal-image-cli**](https://github.com/sindresorhus/terminal-image-cli) 📇 — Display images in the terminal. ⭐ 275
+- [**sleek**](https://github.com/nrempel/sleek) 📇 — Sleek is a CLI tool for formatting SQL. It helps you maintain a consistent style across your SQL code, enhancing…. ⭐ 274
+- [**less-Windows**](https://github.com/jftuga/less-Windows) 🐍 — GNU less compiled for Windows 10 & 11. Stand-alone version with no dependencies. ⭐ 270
+- [**prettier-plugin-apex**](https://github.com/dangmai/prettier-plugin-apex)  — Code formatter for the Apex Programming Language. ⭐ 269
+- [**clipper**](https://github.com/lf-/clipper) 🦀 — TLS key escrow/interception for debugging. ⭐ 267
+- [**github-label-sync**](https://github.com/Financial-Times/github-label-sync) 📇 — Synchronise your GitHub labels with as few destructive operations as possible. ⭐ 266
+- [**tldr**](https://github.com/mstruebing/tldr) 🐹 — Golang command line client for tldr https://github.com/tldr-pages/tldr. ⭐ 266
+- [**substrate-api-client**](https://github.com/scs/substrate-api-client) 🦀 — Library for connecting to substrate API over WebSockets. ⭐ 266
+- [**ikea-availability-checker**](https://github.com/Ephigenia/ikea-availability-checker) 📇 — Command-Line-Script & Library for checking the availability of specific IKEA products in specific stores and/or…. ⭐ 264
+- [**active-directory-dotnetcore-daemon-v2**](https://github.com/Azure-Samples/active-directory-dotnetcore-daemon-v2)  — A .NET Core daemon console application calling Microsoft Graph or your own WebAPI with its own identity. ⭐ 264
+- [**DirectFB**](https://github.com/deniskropp/DirectFB) ⚡ — DirectFB 1.x repo. ⭐ 264
+- [**stratos**](https://github.com/cloudfoundry/stratos) 📇 — Stratos: Web-based Management UI for Cloud Foundry and Kubernetes. ⭐ 262
+- [**illa**](https://github.com/illacloud/illa) 🦀 — 🚀 Deploy a modern low-code platform in 5 Seconds!. ⭐ 261
+- [**github-keygen**](https://github.com/dolmen/github-keygen) 🐪 — Easy creation and upgrade of secure SSH configuration for your GitHub account(s). ⭐ 261
+- [**JS-Encoder**](https://github.com/JS-Encoder/JS-Encoder) 📇 — 一个前端在线编辑器，且致力于成为一个方便、快速的在线 Web 实例开发、调试工具。使用 Vue3 和 Codemirror6 构建。. ⭐ 261
+- [**zeekstd**](https://github.com/rorosen/zeekstd) 🦀 — Rust implementation of the Zstandard Seekable Format. ⭐ 259
+- [**treeify**](https://github.com/notatestuser/treeify) 📇 — Pretty-print a javascript object as a tree. ⭐ 259
+- [**git-worktree-switcher**](https://github.com/yankeexe/git-worktree-switcher) 🐚 — Switch between git worktrees with speed. :zap. ⭐ 258
+- [**KubeNodeUsage**](https://github.com/AKSarav/KubeNodeUsage) 🐹 — KubeNodeUsage is a Terminal App designed to provide insights into Kubernetes node and pod usage. It offers both…. ⭐ 258
+- [**graphql-rest-proxy**](https://github.com/acro5piano/graphql-rest-proxy) 📇 — Turn your REST API into GraphQL - A Proxy Server that pipes request from GraphQL to REST with GraphQL DSL, performant…. ⭐ 257
+- [**tu**](https://github.com/ad-si/tu) 🦀 — CLI tool to convert a natural language date/time string to UTC. ⭐ 255
+- [**trap**](https://github.com/buggregator/trap) 🐘 — A local debug server and utilities set for PHP projects. ⭐ 254
+- [**python-sploitkit**](https://github.com/dhondta/python-sploitkit) 🐍 — Devkit for building Metasploit-like consoles. ⭐ 253
+- [**etcd-client**](https://github.com/etcdv3/etcd-client) 🦀 — An etcd v3 API client. ⭐ 252
+- [**ttdl**](https://github.com/VladimirMarkelov/ttdl) 🦀 — TTDL - Terminal Todo List Manager. ⭐ 251
+- [**clipnotify**](https://github.com/cdown/clipnotify) ⚡ — Notify on new X clipboard events. ⭐ 249
+- [**git-igitt**](https://github.com/git-bahn/git-igitt) 🦀 — Interactive, cross-platform Git terminal application with clear git graphs arranged for your branching model. ⭐ 245
+- [**llm_client**](https://github.com/ShelbyJenkins/llm_client) 🦀 — The Easiest Rust Interface for Local LLMs and an Interface for Deterministic Signals from Probabilistic LLM Vibes. ⭐ 244
+- [**nmail**](https://github.com/d99kris/nmail) ⚡ — Terminal-based email client for Linux and macOS. ⭐ 243
+- [**clixon**](https://github.com/clicon/clixon) ⚡ — YANG-based toolchain including NETCONF and RESTCONF interfaces and an interactive CLI. ⭐ 242
+- [**ishare2-cli**](https://github.com/ishare2-org/ishare2-cli) 🐚 — A tool to automate the download of images from labhub.eu.org. ⭐ 241
+- [**php-console-spinner**](https://github.com/alecrabbit/php-console-spinner) 🐘 — Colorful extremely flexible spinner for [async] php cli applications. ⭐ 241
+- [**clobbr**](https://github.com/parsecph/clobbr) 📇 — ⚡️ A tool to check the speed and resilience of your API endpoints against multiple parallel or sequence requests. ⭐ 240
+- [**octocode**](https://github.com/Muvon/octocode) 🦀 — Semantic code searcher and codebase utility. ⭐ 238
+- [**kdam**](https://github.com/clitic/kdam) 🦀 — A console progress bar library for Rust. (inspired by tqdm & rich.progress). ⭐ 238
+- [**swoole-cli**](https://github.com/swoole/swoole-cli) ⚡ — SWOOLE-CLI is a php binary distribution composed swoole & php-core & cli & fpm and mostly of common extensions. ⭐ 235
+- [**sheetsui**](https://github.com/zaphar/sheetsui) 🦀 — Sheetui is a console based spreadsheet inspired by sc-im and vim. ⭐ 234
+- [**beaupy**](https://github.com/petereon/beaupy) 🐍 — A Python library of interactive CLI elements you have been looking for. ⭐ 233
+- [**Tess**](https://github.com/Squitch1/Tess) 📇 — Tess is a hackable, simple, rapid and beautiful terminal for the new era of technology. ⭐ 232
+- [**cli**](https://github.com/aplus-framework/cli) 🐘 — Aplus Framework CLI Library. ⭐ 230
+- [**Logging**](https://github.com/RootITUp/Logging)  — Powershell Logging Module. ⭐ 230
+- [**goread**](https://github.com/Ray-D-Song/goread) 🐹 — cli epub reader written in Go. ⭐ 229
+- [**console-parallelization**](https://github.com/webmozarts/console-parallelization) 🐘 — Enables the parallelization of Symfony Console commands. ⭐ 228
+- [**Godot-GDShell**](https://github.com/Kubulambula/Godot-GDShell)  — Light-weight, powerful, customizable and modular in-game console for Godot 4. ⭐ 227
+- [**jukebox-cli**](https://github.com/FedeCarollo/jukebox-cli) 🦀 — Jukebox MP3 CLI player in Rust. ⭐ 227
+- [**tarts**](https://github.com/oiwn/tarts) 🦀 — Screen savers and visual effects for your terminal!. ⭐ 225
+- [**command-validator**](https://github.com/cerbero90/command-validator) 🐘 — ✅ Laravel package to validate the input of console commands. ⭐ 225
+- [**gemini-cli**](https://github.com/reugn/gemini-cli) 🐹 — A command-line interface (CLI) for Google Gemini. ⭐ 222
+- [**dte**](https://github.com/craigbarnes/dte) ⚡ — A small, configurable terminal text editor (mirrored from https://gitlab.com/craigbarnes/dte). ⭐ 221
+- [**optee_client**](https://github.com/OP-TEE/optee_client) ⚡ — Normal World Client side of the TEE. ⭐ 221
+- [**lilka**](https://github.com/lilka-dev/lilka)  — Монорепо проєкту "Лілка". ⭐ 219
+- [**rabbitmq-stream-rust-client**](https://github.com/rabbitmq/rabbitmq-stream-rust-client) 🦀 — A client library for RabbitMQ streams. ⭐ 219
+- [**imagineer**](https://github.com/foresterre/imagineer) 🦀 — 🦜 Accessible image processing and conversion from the terminal. Front-end for image-rs/image. Formerly 'sic'. ⭐ 217
+- [**wl-clip-persist**](https://github.com/Linus789/wl-clip-persist) 🦀 — Keep Wayland clipboard even after programs close. ⭐ 217
+- [**Ark-Survival-Ascended-Server**](https://github.com/Acekorneya/Ark-Survival-Ascended-Server) 🐚 — Ark Survival Ascended Server Manager for running multiple server on Linux with API support. ⭐ 216
+- [**bling**](https://github.com/paintparty/bling)  — Rich text console printing for Clojure, ClojureScript, and Babashka. ⭐ 215
+- [**4jcraft**](https://github.com/4jcraft/4jcraft) ⚡ — Leaked version of Minecraft Legacy Console Edition. Not for commercial purposes. ⭐ 215
+- [**ESP-Mail-Client**](https://github.com/mobizt/ESP-Mail-Client) ⚡ — ⚠️ DEPRECATED ⚠️ The comprehensive Arduino Email Client Library. ⭐ 215
+- [**console-table-printer**](https://github.com/console-table-printer/console-table-printer) 📇 — 🖥️ 🍭 Printing Pretty Tables on your console. ⭐ 214
+- [**PowerPing**](https://github.com/Killeroo/PowerPing) #️⃣ — Advanced command-line ping tool. ⭐ 213
+- [**ceph-client**](https://github.com/ceph/ceph-client) ⚡ — Ceph kernel client (kernel modules). ⭐ 211
+- [**maintainer**](https://github.com/maintainer-org/maintainer) 🐹 — :octocat: :man_technologist: :whale: Generate personal daily reports or summary, AUTHORS, CONTRIBUTING, CHANGELOG and…. ⭐ 210
+- [**word-wrap**](https://github.com/jonschlinkert/word-wrap) 📇 — Wrap words to a specified length. ⭐ 208
+- [**ani-cli-ru**](https://github.com/vypivshiy/ani-cli-ru) 🐍 — Просмотр аниме с русской озвучкой в терминале. ⭐ 207
+- [**WebConsole**](https://github.com/mesacarlos/WebConsole) 📇 — Spigot plugin to manage your server remotely using a web interface. ⭐ 207
+- [**ai-cli-lib**](https://github.com/dspinellis/ai-cli-lib) ⚡ — Add AI capabilities to any readline-enabled command-line program. ⭐ 206
+- [**run-electron**](https://github.com/sindresorhus/run-electron) 📇 — Run Electron without all the junk terminal output. ⭐ 205
+- [**clippy**](https://github.com/0-don/clippy) 🦀 — privacy focused clipboard manager with sync & encryption. ⭐ 205
+- [**expectrl**](https://github.com/zhiburt/expectrl) 🦀 — A rust library for controlling interactive programs in a pseudo-terminal. ⭐ 204
+- [**d32xr**](https://github.com/viciious/d32xr) ⚡ — A modern port of Doom for the Sega 32X. ⭐ 204
+- [**LiveBudsCli**](https://github.com/JojiiOfficial/LiveBudsCli) 🦀 — A tool to control your Galaxy buds+, Live, Buds Pro and Buds 2 Pro. ⭐ 204
+- [**vgo**](https://github.com/vg006/vgo) 🐹 — A simple project scaffolder for Go, written in Go. ⭐ 202
+- [**mklicense**](https://github.com/cezaraugusto/mklicense) 📇 — CLI tool for generating Licenses. Easily. ⭐ 201
+- [**madonctl**](https://github.com/McKael/madonctl) 🐹 — CLI client for the Mastodon social network API. ⭐ 201
+- [**clicky**](https://github.com/daniel5151/clicky) 🦀 — A clickwheel iPod emulator (WIP). ⭐ 201
+- [**console-minecraft-launcher**](https://github.com/MrShieh-X/console-minecraft-launcher) ☕ — 一个在命令行上运行的 Minecraft Java 版启动器 A Minecraft Java Edition Launcher Running on the Command Line. ⭐ 200
+- [**Social-Media-Downloader**](https://github.com/nayandas69/Social-Media-Downloader) 🐍 — Uncool, but honest. ⭐ 198
+- [**Shadeup**](https://github.com/AskingQuestions/Shadeup) 📇 — A language for WebGPU that makes writing shaders easier. ⭐ 196
+- [**gomu**](https://github.com/raziman18/gomu) 🐹 — golang TUI music player. ⭐ 195
+- [**spider**](https://github.com/BirjuVachhani/spider) 🎯 — A small dart library to generate Assets dart code from assets folder. ⭐ 194
+- [**goca**](https://github.com/sazardev/goca) 🐹 — Goca is a powerful CLI code generator for Go that helps you create Clean Architecture projects following best practices. ⭐ 193
+- [**nafas**](https://github.com/sepandhaghighi/nafas) 🐍 — 🧘‍♂️ Breathing Gymnastics Application. ⭐ 193
+- [**fastchess**](https://github.com/Disservin/fastchess) ⚡ — fastchess is a chess cli tool to run engine vs engine matches. ⭐ 193
+- [**jenkins-cli**](https://github.com/kairyou/jenkins-cli) 🦀 — Cross-platform CLI tool for triggering Jenkins builds. Written in Rust for high performance. ⭐ 193
+- [**InstaCracker-CLI**](https://github.com/akhatkulov/InstaCracker-CLI) 🐍 — Instagram password cracker - CLI. ⭐ 192
+- [**clipboard-manager**](https://github.com/cosmic-utils/clipboard-manager) 🦀 — Clipboard manager for COSMIC™. ⭐ 191
+- [**glicol-cli**](https://github.com/glicol/glicol-cli) 🦀 — glicol cli: cross-platform music live coding in terminal. ⭐ 190
+- [**cvgen**](https://github.com/jobpare/cvgen) 📇 — Client-first tool for creating professional resumes from JSON data and HTML templates. Features web editor, CLI tool,…. ⭐ 189
+- [**solo2-cli**](https://github.com/solokeys/solo2-cli) 🦀 — Solo 2 library and CLI in Rust. ⭐ 189
+- [**hazelnut**](https://github.com/ricardodantas/hazelnut) 🦀 — 🌰 Terminal-based automated file organizer inspired by Hazel. Watch folders and organize files with rules. ⭐ 187
+- [**pg_clickhouse**](https://github.com/ClickHouse/pg_clickhouse) ⚡ — Interfaces to query ClickHouse databases from PostgreSQL. ⭐ 186
+- [**prometheus-client-c**](https://github.com/digitalocean/prometheus-client-c) ⚡ — A Prometheus Client in C. ⭐ 185
+- [**MapleStory-Client**](https://github.com/ryantpayton/MapleStory-Client) ⚡ — A custom client for HeavenMS. ⭐ 181
+- [**did-client-sdk-ios**](https://github.com/OmniOneID/did-client-sdk-ios) ⚡ — Provide an SDK for developing an iOS mobile wallet. ⭐ 180
+- [**wallpaper-cli**](https://github.com/sindresorhus/wallpaper-cli) 📇 — Get or set the desktop wallpaper. ⭐ 178
+- [**replace-in-files-cli**](https://github.com/sindresorhus/replace-in-files-cli) 📇 — Replace matching strings and regexes in files. ⭐ 178
+- [**Yatoro**](https://github.com/jayadamsmorgan/Yatoro) 🍎 — VIM-like Apple Music Player in Terminal. ⭐ 178
+- [**gel-cli**](https://github.com/geldata/gel-cli) 🦀 — The Gel CLI. ⭐ 174
+- [**claudine**](https://github.com/xemantic/claudine) ☕ — Claudine, the only AI assistant you will ever need. An AI agent, which is using your machine as a window to external…. ⭐ 167
+- [**ictree**](https://github.com/NikitaIvanovV/ictree) ⚡ — Like tree but interactive. ⭐ 166
+- [**goshot**](https://github.com/watzon/goshot) 🐹 — 🎨 Create beautiful code screenshots with customizable styles. ⭐ 165
+- [**MagiClick-esp32s3**](https://github.com/MakerM0/MagiClick-esp32s3) ⚡ — A Mechanical Macro Keyboard with Disp, based on ESP32-S3 Ver2.x. ⭐ 165
+- [**cli**](https://github.com/hedgedoc/cli) 🐚 — A tiny CLI for HedgeDoc. ⭐ 163
+- [**sshclick**](https://github.com/karlot/sshclick) 🐍 — SSH Config terminal manager based on Python and Click framework with Rich and Textual UI. ⭐ 163
+- [**Micro-XRCE-DDS-Client**](https://github.com/eProsima/Micro-XRCE-DDS-Client) ⚡ — Micro XRCE-DDS Client repository. Looking for commercial support? Contact info@eprosima.com. ⭐ 160
+- [**ggsrun**](https://github.com/tanaikech/ggsrun) 🐹 — This is a CLI tool to execute Google Apps Script (GAS) at own terminal on local PC. Also this CLI tool can be used for…. ⭐ 159
+- [**FastTableViewer**](https://github.com/codechenx/FastTableViewer) 🐹 — A fast, feature-rich CSV/TSV/delimited file viewer for the command line. ⭐ 159
+- [**mikrosdk_click_v2**](https://github.com/MikroElektronika/mikrosdk_click_v2) ⚡ — This repository contains all MIKROE Click Board™ libraries and appropriate examples. Libraries are developed for each…. ⭐ 159
+- [**yamusic-tui**](https://github.com/DECE2183/yamusic-tui) 🐹 — An unofficial Yandex Music terminal client. ⭐ 158
+- [**cli**](https://github.com/blue-build/cli) 🦀 — BlueBuild's command line program that builds custom Fedora Atomic images based on your recipe.yml. ⭐ 157
+- [**nerva**](https://github.com/praetorian-inc/nerva) 🐹 — Fast service fingerprinting CLI for 120+ protocols (TCP/UDP/SCTP) - built by Praetorian. ⭐ 156
+- [**AgentCrew**](https://github.com/saigontechnology/AgentCrew) 🐍 — Chat application with multi-agents system supports multi-models and MCP. ⭐ 156
+- [**BuildCLI**](https://github.com/BuildCLI/BuildCLI) ☕ — BuildCLI is a command-line interface (CLI) tool for managing and automating common tasks in Java project development. ⭐ 156
+- [**merklemap-cli**](https://github.com/Merklemap/merklemap-cli) 🦀 — Discover and enumerate all subdomains associated with a website, including those not publicly advertised. Use this…. ⭐ 155
+- [**wren-cli**](https://github.com/wren-lang/wren-cli) ⚡ — A command line tool for the Wren programming language. ⭐ 154
+- [**rust-oci-client**](https://github.com/oras-project/rust-oci-client) 🦀 — A Rust crate to interact with OCI registries. ⭐ 152
+- [**third-party-api-clients**](https://github.com/oxidecomputer/third-party-api-clients) 🦀 — A place for keeping all our generated third party API clients. ⭐ 152
+- [**clipboard-rs**](https://github.com/ChurchTao/clipboard-rs) 🦀 — Cross-platform clipboard API (text | image | rich text | html | files | monitoring changes) | 跨平台剪贴板…. ⭐ 152
+- [**claude-code-usage-bar**](https://github.com/leeguooooo/claude-code-usage-bar) 🐍 — Real‑time statusline for Claude Code: token usage, remaining budget, burn rate, and depletion time. ⭐ 151
+- [**denomander**](https://github.com/siokas/denomander) 📇 — Deno command-line interfaces made easy. ⭐ 151
+- [**try-cli**](https://github.com/tobi/try-cli) ⚡ — try - fresh directories for every vibe. Your experiments deserve a home. 🏠. ⭐ 151
+- [**Natrium**](https://github.com/UnlockAgency/Natrium) 🍎 — A pre-build (Swift) script to alter your Xcode project at pre-build-time per environment, build configuration and…. ⭐ 149
+- [**radio-cli**](https://github.com/margual56/radio-cli) 🦀 — A simple radio CLI written in rust. ⭐ 148
+- [**TUIkit**](https://github.com/phranck/TUIkit) 🍎 — A declarative, SwiftUI-like framework for building Terminal User Interfaces in Swift. ⭐ 147
+- [**aspect-cli**](https://github.com/aspect-build/aspect-cli) 🦀 — { Correct, Fast, Usable } -- Choose three. ⭐ 147
+- [**mytimer**](https://github.com/sepandhaghighi/mytimer) 🐍 — A Geeky Timer for Terminal Enthusiasts. ⭐ 146
+- [**perbase**](https://github.com/sstadick/perbase) 🦀 — Per-base per-nucleotide depth analysis. ⭐ 146
+- [**htb-cli**](https://github.com/GoToolSharing/htb-cli) 🐹 — Interact with Hackthebox using your terminal - Be faster and more competitive !. ⭐ 145
+- [**oidc-agent**](https://github.com/indigo-dc/oidc-agent) ⚡ — oidc-agent for managing OpenID Connect tokens on the command line. ⭐ 143
+- [**good-first-issues**](https://github.com/yankeexe/good-first-issues) 🐍 — Find good first issues from your commandline! 🚀. ⭐ 141
+- [**steamfetch**](https://github.com/unhappychoice/steamfetch) 🦀 — neofetch for Steam - Display your Steam stats in terminal. ⭐ 140
+- [**TGConvertor**](https://github.com/nazar220160/TGConvertor) 🐍 — Convert Telegram session files between Pyrogram, Kurigram, Telethon and TDATA formats. Simple, fast, and CLI-friendly. ⭐ 137
+- [**ms-nfs41-client**](https://github.com/kofemann/ms-nfs41-client) ⚡ — NFSv4.1/pNFS client for Windows 7 developed by CITI, UMICH. ⭐ 135
+- [**kalman-clib**](https://github.com/sunsided/kalman-clib) ⚡ — Microcontroller targeted C library for Kalman filtering. ⭐ 134
+- [**clippy**](https://github.com/EsotericSoftware/clippy) ⚡ — Multifunctional Windows productivity tool for programmers and other power users. ⭐ 134
+- [**flow**](https://github.com/flowexec/flow) 🐹 — Local developer automation platform that flows with you. ⭐ 132
+- [**esp-idf-ftpClient**](https://github.com/nopnop2002/esp-idf-ftpClient) ⚡ — ftp client for esp-idf. ⭐ 130
+- [**clean-modules**](https://github.com/duniul/clean-modules) 📇 — 🧹 Clean up/prune unnecessary files and reduce the size of your node_modules directory. ⭐ 129
+- [**trex**](https://github.com/samyakbardiya/trex) 🐹 — A Terminal app for RegEx visualization, :t-rex: roar!. ⭐ 127
+- [**google-reviews-scraper-pro**](https://github.com/georgekhananaev/google-reviews-scraper-pro) 🐍 — A powerful Google Maps review scraper that works in 2026. Extracts multi-language reviews with images, handles MongoDB…. ⭐ 126
+- [**fakesteak**](https://github.com/domsson/fakesteak) ⚡ — All I see is blonde, brunette, red head. — Matrix Rain for your terminal, CC0. ⭐ 125
+- [**goris**](https://github.com/tanaikech/goris) 🐹 — This is a CLI tool to search for images with Google Reverse Image Search (goris). ⭐ 123
+- [**JackalClient**](https://github.com/noexcept2005/JackalClient) ⚡ — a free Hacker Client for WINDOWS (Partial Source Code, esp. UI) [NOT MINECRAFT]. ⭐ 123
+- [**ProximityLockSystem**](https://github.com/Akarshjha03/ProximityLockSystem) 🐍 — Proximity Lock System is a CLI tool that automatically locks your system when your paired Bluetooth device (like your…. ⭐ 122
+- [**claude-oracle**](https://github.com/n1ira/claude-oracle) 🐍 — CLI that makes Google Gemini the lead architect for Claude Code. Multi-model AI pair programming. ⭐ 121
+- [**wait-for-localhost-cli**](https://github.com/sindresorhus/wait-for-localhost-cli) 📇 — Wait for localhost to be ready from the command-line. ⭐ 121
+- [**doh**](https://github.com/picatz/doh) 🐹 — 🍩 DNS over HTTPS command-line client. ⭐ 120
+- [**jiffy**](https://github.com/5hubham5ingh/jiffy) 📇 — A terminal based, app launcher, basic calculator, emoji picker, color picker, and extendable with custom command…. ⭐ 117
+- [**workspace-climate-control**](https://github.com/dmtrKovalenko/workspace-climate-control) ⚡ — Your own open-source CO2 sensor with ready to use TUI. ⭐ 116
+- [**pyreports**](https://github.com/MatteoGuadrini/pyreports) 🐍 — pyreports is a python library that allows you to create complex report from various sources. ⭐ 113
+- [**anvil**](https://github.com/0xjuanma/anvil) 🐹 — CLI to streamline config management and tool installation. Install your full dev tool-chain in one command and sync…. ⭐ 108
+- [**twitter-video-downloader**](https://github.com/z1nc0r3/twitter-video-downloader) 🐍 — A Twitter video downloader Python script. It takes a Twitter video URL as input, extracts the video ID, and downloads…. ⭐ 106
+- [**AnsiKit**](https://github.com/ajaxray/AnsiKit) 🐘 — Tiny, Zero-dependency ANSI escape helper for building terminal UIs in PHP. ⭐ 105
+- [**aerospike-client-c**](https://github.com/aerospike/aerospike-client-c) ⚡ — Aerospike C Client. ⭐ 105
+- [**clip_share_server**](https://github.com/thevindu-w/clip_share_server) ⚡ — Share Clipboard across devices. Share copied files and screenshots securely. Free and open-source tool that works on…. ⭐ 105
+- [**ClipboardStealBOF**](https://github.com/incursi0n/ClipboardStealBOF) ⚡ — An alternative to the builtin clipboard feature in Cobalt Strike that adds the capability to enable/disable and dump…. ⭐ 103
+- [**client-sdk-esp32**](https://github.com/livekit/client-sdk-esp32) ⚡ — LiveKit Client SDK for ESP32 series chips. Easily enable real-time audio, video, and data for embedded projects. ⭐ 101
+- [**usolitaire**](https://github.com/eliasdorneles/usolitaire) 🐍 — Solitaire in your terminal, powered by Unicode and https://textual.textualize.io/. ⭐ 100
+
+## 💻 Shell & Terminal
+
+> Shell utilities, prompts, multiplexers, and terminal apps
+
+- [**ohmyzsh**](https://github.com/ohmyzsh/ohmyzsh) 🐚 — 🙃 A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes…. ⭐ 185k
+- [**terminal**](https://github.com/microsoft/terminal) ⚡ — The new Windows Terminal and the original Windows console host, all in the same place!. ⭐ 102k
+- [**fzf**](https://github.com/junegunn/fzf) 🐹 — A command-line fuzzy finder — interactive Unix filter for any list. ⭐ 67k
+- [**PowerShell**](https://github.com/PowerShell/PowerShell) #️⃣ — PowerShell for every system!. ⭐ 52k
+- [**starship**](https://github.com/starship/starship) 🦀 — The minimal, blazing-fast, and infinitely customizable prompt for any shell. ⭐ 47k
+- [**zx**](https://github.com/google/zx) 📇 — A tool for writing better scripts. ⭐ 45k
+- [**cheat.sh**](https://github.com/chubin/cheat.sh) 🐍 — the only cheat sheet you need. ⭐ 41k
+- [**Mole**](https://github.com/tw93/Mole) 🐚 — 🐹 Deep clean and optimize your Mac. ⭐ 38k
+- [**awesome-shell**](https://github.com/alebcay/awesome-shell)  — A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. ⭐ 37k
+- [**linux-command**](https://github.com/jaywcjlove/linux-command)  — Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux. ⭐ 36k
+- [**textual**](https://github.com/Textualize/textual) 🐍 — The lean application framework for Python. Build sophisticated user interfaces with a simple Python API. Run your apps…. ⭐ 35k
+- [**modern-unix**](https://github.com/ibraheemdev/modern-unix)  — A collection of modern/faster/saner alternatives to common unix commands. ⭐ 33k
+- [**tqdm**](https://github.com/tqdm/tqdm) 🐍 — :zap: A Fast, Extensible Progress Bar for Python and CLI. ⭐ 31k
+- [**micro**](https://github.com/micro-editor/micro) 🐹 — A modern and intuitive terminal-based text editor. ⭐ 28k
+- [**cmder**](https://github.com/cmderdev/cmder)  — Lovely console emulator package for Windows. ⭐ 27k
+- [**asdf**](https://github.com/asdf-vm/asdf) 🐹 — Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more. ⭐ 25k
+- [**autocomplete**](https://github.com/withfig/autocomplete) 📇 — IDE-style autocomplete for your existing terminal & shell. ⭐ 25k
+- [**.tmux**](https://github.com/gpakosz/.tmux) 🐚 — Oh my tmux! My self-contained, pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍. ⭐ 24k
+- [**chalk**](https://github.com/chalk/chalk) 📇 — 🖍 Terminal string styling done right. ⭐ 23k
+- [**zoxide**](https://github.com/ajeetdsouza/zoxide) 🦀 — A smarter cd command — learns your habits and jumps instantly. ⭐ 23k
+- [**Inquirer.js**](https://github.com/SBoudrias/Inquirer.js) 📇 — A collection of common interactive command line user interfaces. ⭐ 21k
+- [**nnn**](https://github.com/jarun/nnn) ⚡ — n³ The unorthodox terminal file manager. ⭐ 21k
+- [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) ⚡ — A maintained, feature-rich and performance oriented, neofetch like system information tool. ⭐ 20k
+- [**goaccess**](https://github.com/allinurl/goaccess) ⚡ — GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through…. ⭐ 20k
+- [**spotify-tui**](https://github.com/Rigellute/spotify-tui) 🦀 — Spotify for the terminal written in Rust 🚀. ⭐ 19k
+- [**typer**](https://github.com/fastapi/typer) 🐍 — Typer, build great CLIs. Easy to code. Based on Python type hints. ⭐ 19k
+- [**ratatui**](https://github.com/ratatui/ratatui) 🦀 — A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs. ⭐ 19k
+- [**vhs**](https://github.com/charmbracelet/vhs) 🐹 — Your CLI home video recorder 📼. ⭐ 19k
+- [**waveterm**](https://github.com/wavetermdev/waveterm) 🐹 — An open-source, cross-platform terminal for seamless workflows. ⭐ 18k
+- [**asciinema**](https://github.com/asciinema/asciinema) 🦀 — Terminal session recorder, streamer and player 📹. ⭐ 17k
+- [**navi**](https://github.com/denisidoro/navi) 🦀 — An interactive cheatsheet tool for the command-line. ⭐ 17k
+- [**terminalizer**](https://github.com/faressoft/terminalizer) 📇 — 🦄 Record your terminal and generate animated gif images or share a web player. ⭐ 16k
+- [**plandex**](https://github.com/plandex-ai/plandex) 🐹 — Open source AI coding agent. Designed for large projects and real world tasks. ⭐ 15k
+- [**yq**](https://github.com/mikefarah/yq) 🐹 — yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor. ⭐ 15k
+- [**duf**](https://github.com/muesli/duf) 🐹 — Disk Usage/Free Utility - a better 'df' alternative. ⭐ 15k
+- [**prezto**](https://github.com/sorin-ionescu/prezto) 🐚 — The configuration framework for Zsh. ⭐ 14k
+- [**gping**](https://github.com/orf/gping) 🦀 — Ping, but with a graph. ⭐ 12k
+- [**distrobox**](https://github.com/89luca89/distrobox) 🐚 — Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and…. ⭐ 12k
+- [**shell_gpt**](https://github.com/TheR1D/shell_gpt) 🐍 — A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks…. ⭐ 12k
+- [**ani-cli**](https://github.com/pystardust/ani-cli) 🐚 — A cli tool to browse and play anime. ⭐ 12k
+- [**posting**](https://github.com/darrenburns/posting) 🐍 — The modern API client that lives in your terminal. ⭐ 11k
+- [**pipedream**](https://github.com/PipedreamHQ/pipedream) 📇 — Connect APIs, remarkably fast. Free for developers. ⭐ 11k
+- [**console**](https://github.com/symfony/console) 🐘 — Eases the creation of beautiful and testable command line interfaces. ⭐ 9.8k
+- [**prompts**](https://github.com/terkelg/prompts) 📇 — ❯ Lightweight, beautiful and user-friendly interactive prompts. ⭐ 9.3k
+- [**ConEmu**](https://github.com/ConEmu/ConEmu) ⚡ — ConEmu: Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more. ⭐ 9.1k
+- [**jc**](https://github.com/kellyjonbrazil/jc) 🐍 — CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to…. ⭐ 8.5k
+- [**nb**](https://github.com/xwmx/nb) 🐚 — CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git…. ⭐ 8.0k
+- [**enquirer**](https://github.com/enquirer/enquirer) 📇 — Stylish, intuitive and user-friendly prompts. Used by eslint, webpack, yarn, pm2, pnpm, RedwoodJS, FactorJS,…. ⭐ 7.9k
+- [**clack**](https://github.com/bombshell-dev/clack) 📇 — Effortlessly build beautiful command-line apps. ⭐ 7.5k
+- [**code2prompt**](https://github.com/mufeedvh/code2prompt) 🦀 — A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. ⭐ 7.2k
+- [**pastel**](https://github.com/sharkdp/pastel) 🦀 — A command-line tool to generate, analyze, convert and manipulate colors. ⭐ 6.3k
+- [**jnv**](https://github.com/ynqa/jnv) 🦀 — Interactive JSON filter using jq. ⭐ 5.9k
+- [**gsudo**](https://github.com/gerardog/gsudo) #️⃣ — Sudo for Windows. ⭐ 5.9k
+- [**Clipboard**](https://github.com/Slackadays/Clipboard) ⚡ — 😎🏖️🐬 Your new, 𝙧𝙞𝙙𝙤𝙣𝙠𝙪𝙡𝙞𝙘𝙞𝙤𝙪𝙨𝙡𝙮 smart clipboard manager. ⭐ 5.7k
+- [**go-prompt**](https://github.com/c-bata/go-prompt) 🐹 — Building powerful interactive prompts in Go, inspired by python-prompt-toolkit. ⭐ 5.5k
+- [**s-tui**](https://github.com/amanusk/s-tui) 🐍 — Terminal-based CPU stress and monitoring utility. ⭐ 4.9k
+- [**forgit**](https://github.com/wfxr/forgit) 🐚 — :zzz: A utility tool powered by fzf for using git interactively. ⭐ 4.9k
+- [**CliWrap**](https://github.com/Tyrrrz/CliWrap) #️⃣ — Library for interacting with command-line interfaces. ⭐ 4.9k
+- [**mpv.net**](https://github.com/mpvnet-player/mpv.net) #️⃣ — 🎞 mpv.net is a media player for Windows with a modern GUI. ⭐ 4.8k
+- [**YouPlot**](https://github.com/red-data-tools/YouPlot) 💎 — A command line tool that draw plots on the terminal. ⭐ 4.7k
+- [**xplr**](https://github.com/sayanarijit/xplr) 🦀 — A hackable, minimal, fast TUI file explorer. ⭐ 4.7k
+- [**superset**](https://github.com/superset-sh/superset) 📇 — IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine. ⭐ 4.6k
+- [**progressbar**](https://github.com/schollz/progressbar) 🐹 — A really basic thread-safe progress bar for Golang applications. ⭐ 4.6k
+- [**forge**](https://github.com/antinomyhq/forge) 🦀 — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models. ⭐ 4.6k
+- [**hstr**](https://github.com/dvorka/hstr) ⚡ — Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history. ⭐ 4.5k
+- [**tmuxp**](https://github.com/tmux-python/tmuxp) 🐍 — 🖥️ Session manager for tmux, built on libtmux. ⭐ 4.4k
+- [**parrot.live**](https://github.com/hugomd/parrot.live) 📇 — 🐦 Bringing animated parrots to terminals everywhere. ⭐ 4.4k
+- [**notcurses**](https://github.com/dankamongmen/notcurses) ⚡ — blingful character graphics/TUI library. definitely not curses. ⭐ 4.4k
+- [**chafa**](https://github.com/hpjansson/chafa) ⚡ — 📺🗿 Terminal graphics for the 21st century. ⭐ 4.4k
+- [**ccstatusline**](https://github.com/sirmalloc/ccstatusline) 📇 — 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. ⭐ 4.4k
+- [**television**](https://github.com/alexpasmantier/television) 🦀 — A very fast, portable and hackable fuzzy finder. ⭐ 4.3k
+- [**gitlogue**](https://github.com/unhappychoice/gitlogue) 🦀 — A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. ⭐ 4.3k
+- [**asciimatics**](https://github.com/peterbrittain/asciimatics) 🐍 — A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII…. ⭐ 4.3k
+- [**zsh-vi-mode**](https://github.com/jeffreytse/zsh-vi-mode) 🐚 — 💻 A better and friendly vi(vim) mode plugin for ZSH. ⭐ 4.2k
+- [**vibetunnel**](https://github.com/amantus-ai/vibetunnel) 📇 — Turn any browser into your terminal & command your agents on the go. ⭐ 4.2k
+- [**SocialBox-Termux**](https://github.com/samsesh/SocialBox-Termux) 🐚 — SocialBox is a Bruteforce Attack Framework [ Facebook , Gmail , Instagram ,Twitter ] , Coded By Belahsan Ouerghi Edit…. ⭐ 4.2k
+- [**lsix**](https://github.com/hackerb9/lsix) 🐚 — Like "ls", but for images. Shows thumbnails in terminal using sixel graphics. ⭐ 4.2k
+- [**x-cmd**](https://github.com/x-cmd/x-cmd) 🐚 — Best Buddy for AI Agents. Bootstrap 1000+ command line tools in seconds. ⭐ 4.1k
+- [**ytfzf**](https://github.com/pystardust/ytfzf) 🐚 — A posix script to find and watch youtube videos from the terminal. (Without API). ⭐ 4.1k
+- [**amp**](https://github.com/jmacdonald/amp) 🦀 — A complete text editor for your terminal. ⭐ 4.0k
+- [**ttygif**](https://github.com/icholy/ttygif) ⚡ — Convert terminal recordings to animated gifs. ⭐ 4.0k
+- [**binsider**](https://github.com/orhun/binsider) 🦀 — Analyze ELF binaries like a boss 😼🕵️‍♂️. ⭐ 4.0k
+- [**Linux-Bash-Commands**](https://github.com/trinib/Linux-Bash-Commands)  — :godmode: Ultimate list of Linux bash commands, cheatsheets and resources. ⭐ 4.0k
+- [**crossterm**](https://github.com/crossterm-rs/crossterm) 🦀 — Cross platform terminal library rust. ⭐ 4.0k
+- [**data-science-at-the-command-line**](https://github.com/jeroenjanssens/data-science-at-the-command-line)  — Data Science at the Command Line. ⭐ 3.9k
+- [**laravel-zero**](https://github.com/laravel-zero/laravel-zero) 🐘 — A PHP framework for console artisans. ⭐ 3.9k
+- [**toolong**](https://github.com/Textualize/toolong) 🐍 — A terminal application to view, tail, merge, and search log files (plus JSONL). ⭐ 3.9k
+- [**vfox**](https://github.com/version-fox/vfox) 🐹 — A cross-platform and extendable version manager with support for Java, Node.js, Golang, Python, Flutter, .NET & more. ⭐ 3.8k
+- [**cmux**](https://github.com/manaflow-ai/cmux) 🍎 — Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. ⭐ 3.8k
+- [**aura-theme**](https://github.com/daltonmenezes/aura-theme) 📇 — ✨ A beautiful dark theme for your favorite apps. ⭐ 3.7k
+- [**pb**](https://github.com/cheggaaa/pb) 🐹 — Console progress bar for Golang. ⭐ 3.7k
+- [**ox**](https://github.com/curlpipe/ox) 🦀 — The simple but flexible text editor. ⭐ 3.7k
+- [**command-line-api**](https://github.com/dotnet/command-line-api) #️⃣ — Command line parsing, invocation, and rendering of terminal output. ⭐ 3.6k
+- [**rich-cli**](https://github.com/Textualize/rich-cli) 🐍 — Rich-cli is a command line toolbox for fancy output in the terminal. ⭐ 3.6k
+- [**doxx**](https://github.com/bgreenwell/doxx)  — Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office required!. ⭐ 3.6k
+- [**curlie**](https://github.com/rs/curlie) 🐹 — The power of curl, the ease of use of httpie. ⭐ 3.6k
+- [**walk**](https://github.com/antonmedv/walk) 🐹 — Terminal file manager. ⭐ 3.6k
+- [**doitlive**](https://github.com/sloria/doitlive) 🐍 — Because sometimes you need to do it live. ⭐ 3.6k
+- [**EternalTerminal**](https://github.com/MisterTea/EternalTerminal) ⚡ — Re-Connectable secure remote shell. ⭐ 3.5k
+- [**Operit**](https://github.com/AAswordman/Operit) ☕ — The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大的AI Agent. ⭐ 3.5k
+- [**vtm**](https://github.com/directvt/vtm) ⚡ — Text-based desktop environment. ⭐ 3.2k
+- [**ddgr**](https://github.com/jarun/ddgr) 🐍 — :duck: DuckDuckGo from the terminal. ⭐ 3.2k
+- [**jquery.terminal**](https://github.com/jcubic/jquery.terminal) 📇 — jQuery Terminal Emulator - JavaScript library for creating web-based terminals with custom commands. ⭐ 3.2k
+- [**peon-ping**](https://github.com/PeonPing/peon-ping) 🐚 — Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your…. ⭐ 3.2k
+- [**ascii-image-converter**](https://github.com/TheZoraiz/ascii-image-converter) 🐹 — A cross-platform command-line tool to convert images into ascii art and print them on the console. Now supports…. ⭐ 3.2k
+- [**bacon**](https://github.com/Canop/bacon) 🦀 — background code checker. ⭐ 3.2k
+- [**xdg-ninja**](https://github.com/b3nj5m1n/xdg-ninja) λ — A shell script which checks your $HOME for unwanted files and directories. ⭐ 3.1k
+- [**pokete**](https://github.com/lxgr-linux/pokete) 🐍 — A terminal based Pokemon like game. ⭐ 3.1k
+- [**viu**](https://github.com/atanunq/viu) 🦀 — Terminal image viewer with native support for iTerm and Kitty. ⭐ 3.1k
+- [**tgpt**](https://github.com/aandrew-me/tgpt) 🐹 — AI Chatbots in terminal for free. ⭐ 3.1k
+- [**diskonaut**](https://github.com/imsnif/diskonaut) 🦀 — Terminal disk space navigator 🔭. ⭐ 3.0k
+- [**asciigraph**](https://github.com/guptarohit/asciigraph) 🐹 — Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies. ⭐ 3.0k
+- [**khal**](https://github.com/pimutils/khal) 🐍 — :calendar: CLI calendar application. ⭐ 2.9k
+- [**contour**](https://github.com/contour-terminal/contour) ⚡ — Modern C++ Terminal Emulator. ⭐ 2.9k
+- [**dircolors-solarized**](https://github.com/seebi/dircolors-solarized)  — This is a repository of themes for GNU ls (configured via GNU dircolors) that support Ethan Schoonover’s Solarized…. ⭐ 2.9k
+- [**asciinema-player**](https://github.com/asciinema/asciinema-player) 📇 — Web player for terminal session recordings and streams. ⭐ 2.9k
+- [**ghostty-config**](https://github.com/zerebos/ghostty-config) 📇 — A beautiful config generator for Ghostty terminal. ⭐ 2.8k
+- [**Terminal-Icons**](https://github.com/devblackops/Terminal-Icons)  — A PowerShell module to show file and folder icons in the terminal. ⭐ 2.8k
+- [**tio**](https://github.com/tio/tio) ⚡ — A serial device I/O tool. ⭐ 2.8k
+- [**termscp**](https://github.com/veeso/termscp) 🦀 — 🖥 A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB. ⭐ 2.8k
+- [**tvision**](https://github.com/magiblot/tvision) ⚡ — A modern port of Turbo Vision 2.0, the classical framework for text-based user interfaces. Now cross-platform and with…. ⭐ 2.8k
+- [**extraterm**](https://github.com/sedwards2009/extraterm) 📇 — The swiss army chainsaw of terminal emulators. ⭐ 2.8k
+- [**opencode.nvim**](https://github.com/nickjvandyke/opencode.nvim) 🌙 — Integrate the opencode AI assistant with Neovim — streamline editor-aware research, reviews, and requests. ⭐ 2.8k
+- [**pspg**](https://github.com/okbob/pspg) ⚡ — Unix pager (with very rich functionality) designed for work with tables. Designed for PostgreSQL, but MySQL is…. ⭐ 2.7k
+- [**hugo-theme-terminal**](https://github.com/panr/hugo-theme-terminal)  — A simple, retro theme for Hugo. ⭐ 2.7k
+- [**patat**](https://github.com/jaspervdj/patat) λ — Terminal-based presentations using Pandoc. ⭐ 2.7k
+- [**Bagels**](https://github.com/EnhancedJax/Bagels) 🐍 — Powerful expense tracker that lives in your terminal. ⭐ 2.7k
+- [**enhancd**](https://github.com/babarot/enhancd) 🐚 — :rocket: A next-generation cd command with your interactive filter. ⭐ 2.7k
+- [**tach**](https://github.com/tach-org/tach) 🦀 — A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧…. ⭐ 2.7k
+- [**pytermgui**](https://github.com/bczsalba/pytermgui) 🐍 — Python TUI framework with mouse support, modular widget system, customizable and rapid terminal markup language and…. ⭐ 2.6k
+- [**awesome-terminals**](https://github.com/cdleon/awesome-terminals)  — Terminal Emulators. ⭐ 2.6k
+- [**fzf.fish**](https://github.com/PatrickF1/fzf.fish) 🐚 — 🔍🐟 Fzf plugin for Fish. ⭐ 2.5k
+- [**s**](https://github.com/zquestz/s) 🐹 — Open a web search in your terminal. ⭐ 2.5k
+- [**inquire**](https://github.com/mikaelmello/inquire) 🦀 — A Rust library for building interactive prompts. ⭐ 2.5k
+- [**kew**](https://github.com/ravachol/kew) ⚡ — Music for the Shell. ⭐ 2.5k
+- [**smenu**](https://github.com/p-gen/smenu) ⚡ — smenu started as a lightweight and flexible terminal menu generator, but quickly evolved into a powerful and versatile…. ⭐ 2.5k
+- [**zsh-z**](https://github.com/agkozak/zsh-z) 🐚 — Jump quickly to directories that you have visited "frecently." A native Zsh port of z.sh with added features. ⭐ 2.3k
+- [**lookatme**](https://github.com/d0c-s4vage/lookatme) 🐍 — An interactive, terminal-based markdown presenter. ⭐ 2.3k
+- [**tv**](https://github.com/alexhallam/tv) 🦀 — 📺(tv) Tidy Viewer is a cross-platform CLI csv pretty printer that uses column styling to maximize viewer enjoyment. ⭐ 2.1k
+- [**FarManager**](https://github.com/FarGroup/FarManager) ⚡ — File and Archive Manager. ⭐ 2.1k
+- [**shpotify**](https://github.com/hnarayanan/shpotify) 🐚 — A command-line interface to Spotify. ⭐ 2.0k
+- [**sad**](https://github.com/ms-jpq/sad) 🦀 — CLI search and replace | Space Age seD. ⭐ 2.0k
+- [**hello-bash-shell**](https://github.com/mouredev/hello-bash-shell) 🐚 — Curso para aprender a trabajar con Bash (Bourne-again shell), línea de comandos, terminal y scripting desde cero…. ⭐ 1.9k
+- [**ov**](https://github.com/noborus/ov) 🐹 — 🎑Feature-rich terminal-based text viewer. It is a so-called terminal pager. ⭐ 1.9k
+- [**circumflex**](https://github.com/bensadeh/circumflex) 🐹 — 🌿 It's Hacker News in your terminal. ⭐ 1.9k
+- [**gita**](https://github.com/nosarthur/gita) 🐍 — Manage many git repos with sanity 从容管理多个git库. ⭐ 1.8k
+- [**rime-auto-deploy**](https://github.com/Mark24Code/rime-auto-deploy) 💎 — Rime输入法安装脚本，让一切更轻松。Make using Rime easy. ⭐ 1.8k
+- [**kube-prompt**](https://github.com/c-bata/kube-prompt) 🐹 — An interactive kubernetes client featuring auto-complete. ⭐ 1.8k
+- [**astroterm**](https://github.com/da-luce/astroterm) ⚡ — A planetarium for your terminal! Explore stars, planets, constellations, and more, all rendered right in the command…. ⭐ 1.8k
+- [**aws-toolbox**](https://github.com/towardsthecloud/aws-toolbox) 🐹 — Blazing fast aws cli tool that helps you automate routine tasks on AWS Cloud. ⭐ 1.7k
+- [**clifm**](https://github.com/leo-arch/clifm) ⚡ — 💾 The shell-like, command line terminal file manager. ⭐ 1.6k
+- [**httm**](https://github.com/kimono-koans/httm) 🦀 — Interactive, file-level Time Machine-like tool for ZFS/btrfs/nilfs2 (and even Time Machine and Restic backups!). ⭐ 1.6k
+- [**CliFx**](https://github.com/Tyrrrz/CliFx) #️⃣ — Class-first framework for building command-line interfaces. ⭐ 1.6k
+- [**rang**](https://github.com/agauniyal/rang) ⚡ — A Minimal, Header only Modern c++ library for terminal goodies 💄✨. ⭐ 1.6k
+- [**color**](https://github.com/gookit/color) 🐹 — 🎨 Terminal color rendering library, support 8/16 colors, 256 colors, RGB color rendering output, support…. ⭐ 1.6k
+- [**pyp**](https://github.com/hauntsaninja/pyp) 🐍 — Easily run Python at the shell! Magical, but never mysterious. ⭐ 1.5k
+- [**halp**](https://github.com/orhun/halp) 🦀 — A CLI tool to get help with CLI tools 🐙. ⭐ 754
+- [**Rezi**](https://github.com/RtlZeroMemory/Rezi) 📇 — Rezi — TypeScript TUI, Near-Native Performance. Powered by deterministic C engine. ⭐ 499
+- [**girok**](https://github.com/noisrucer/girok) 🐍 — A powerful and beautiful CLI scheduler. ⭐ 496
+- [**heh**](https://github.com/ndd7xv/heh) 🦀 — A terminal UI to edit bytes by the nibble. ⭐ 494
+- [**typer**](https://github.com/maaslalani/typer) 🐹 — Typing test in your terminal. ⭐ 491
+- [**ansis**](https://github.com/webdiscus/ansis) 📇 — CJS/ESM ANSI color library for terminals, CI and Chromium-based browser consoles. Compatible with Bun, Deno, Next.JS. ⭐ 475
+- [**facad**](https://github.com/yellow-footed-honeyguide/facad) ⚡ — A modern, colorful ls alternative for bringing clarity to the filesystem ☀️. ⭐ 465
+- [**r3bl-open-core**](https://github.com/r3bl-org/r3bl-open-core) 🦀 — TUI framework and developer productivity apps in Rust 🦀. ⭐ 462
+- [**gh-eco**](https://github.com/jrnxf/gh-eco) 🐹 — 🦎 gh cli extension to explore the ecosystem. ⭐ 461
+- [**hyper-site**](https://github.com/vercel/hyper-site) 📇 — The official website for the Hyper terminal. ⭐ 460
+- [**json.bash**](https://github.com/h4l/json.bash) 🐚 — Command-line tool and bash library that creates JSON. ⭐ 458
+- [**vscli**](https://github.com/michidk/vscli) 🦀 — A CLI/TUI that simplifies launching VSCode projects, with a focus on dev containers. ⭐ 455
+- [**adamant-console**](https://github.com/Adamant-im/adamant-console) 📇 — Command-line utilities to work with ADAMANT blockchain. ⭐ 451
+- [**promkit**](https://github.com/ynqa/promkit) 🦀 — Make interactive prompt in Rust. ⭐ 451
+- [**mentals-ai**](https://github.com/turing-machines/mentals-ai) ⚡ — No code AI agents. ⭐ 449
+- [**InquirerPy**](https://github.com/kazhala/InquirerPy) 🐍 — :snake: Python port of Inquirer.js (A collection of common interactive command-line user interfaces). ⭐ 449
+- [**projectable**](https://github.com/dzfrias/projectable) 🦀 — :dizzy: A TUI file manager built for projects. ⭐ 449
+- [**minttea**](https://github.com/leostera/minttea) 🐫 — A fun little TUI framework for OCaml. ⭐ 448
+- [**van-gonography**](https://github.com/JoshuaKasa/van-gonography) 🐍 — Hide 🕵️‍♂️ your files of any type inside a image of your choice using steganography. ⭐ 446
+- [**mitype**](https://github.com/Mithil467/mitype) 🐍 — Typing speed test in terminal. ⭐ 438
+- [**runprompt**](https://github.com/chr15m/runprompt) 🐍 — Run LLM prompts from your shell. ⭐ 421
+- [**konch**](https://github.com/sloria/konch) 🐍 — Configures your Python shell. ⭐ 413
+- [**pdd**](https://github.com/jarun/pdd) 🐍 — :date: Tiny date, time diff calculator with piggybacked timers. ⭐ 405
+- [**reader**](https://github.com/mrusme/reader) 🐹 — reader is for your command line what the “readability” view is for modern browsers: A lightweight tool offering better…. ⭐ 397
+- [**libgen-downloader**](https://github.com/obsfx/libgen-downloader) 📇 — A simple tool to search and download ebooks from libgen via terminal user interface. ⭐ 396
+- [**lowbar**](https://github.com/AnnikaV9/lowbar) 🐍 — The simplest no-nonsense progress bar for python. ⭐ 381
+- [**gh-f**](https://github.com/gennaro-tedesco/gh-f) 🐚 — 🔎 the ultimate compact fzf gh extension. ⭐ 378
+- [**codai**](https://github.com/meysamhadeli/codai) 🐹 — AI coding agent for your terminal. ⭐ 378
+- [**gcli**](https://github.com/gookit/gcli) 🐹 — 🖥 Go CLI application, tool library, running CLI commands, support console color, user interaction, progress display,…. ⭐ 375
+- [**imgcat**](https://github.com/danielgatis/imgcat) 🐹 — Display images and gifs in your terminal. ⭐ 373
+- [**claude-code-statusline**](https://github.com/rz1989s/claude-code-statusline) 🐚 — Transform your Claude Code terminal with atomic precision statusline. Features flexible layouts, real-time cost…. ⭐ 372
+- [**desktoppr**](https://github.com/scriptingosx/desktoppr) 🍎 — Simple command line tool to set the desktop picture on macOS. ⭐ 359
+- [**gdrive-downloader**](https://github.com/Akianonymus/gdrive-downloader) 🐚 — Download a gdrive folder or file easily, shell ftw. ⭐ 357
+- [**wifiqr**](https://github.com/reugn/wifiqr) 🐹 — Create a QR code with your Wi-Fi login details. ⭐ 280
+- [**quickpkg**](https://github.com/scriptingosx/quickpkg) 🍎 — wrapper for pkgbuild to quickly build simple packages from an installed app, a dmg or zip archive. ⭐ 270
+- [**qrtool**](https://github.com/sorairolake/qrtool) 🦀 — A command-line utility for encoding and decoding QR code. ⭐ 259
+- [**Typin**](https://github.com/adambajguz/Typin) #️⃣ — Declarative framework for interactive CLI applications. ⭐ 254
+- [**ggsrun**](https://github.com/tanaikech/ggsrun) 🐹 — This is a CLI tool to execute Google Apps Script (GAS) at own terminal on local PC. Also this CLI tool can be used for…. ⭐ 159
+- [**claude-code-usage-bar**](https://github.com/leeguooooo/claude-code-usage-bar) 🐍 — Real‑time statusline for Claude Code: token usage, remaining budget, burn rate, and depletion time. ⭐ 151
+- [**dns-switcher**](https://github.com/Linuxmaster14/dns-switcher) 🐚 — Quickly switch between popular DNS servers like Shecan, Radar, Electro, Google, and Cloudflare — ideal for reducing…. ⭐ 127
+
+## 📁 File Management
+
+> File search, navigation, viewers, and managers
+
+- [**fd**](https://github.com/sharkdp/fd) 🦀 — A simple, fast, and user-friendly alternative to find. ⭐ 35k
+- [**nnn**](https://github.com/jarun/nnn) ⚡ — n³ The unorthodox terminal file manager. ⭐ 21k
+- [**yazi**](https://github.com/sxyazi/yazi) 🦀 — Blazing fast terminal file manager written in Rust. ⭐ 18k
+- [**superfile**](https://github.com/yorukot/superfile) 🐹 — Pretty fancy and modern terminal file manager. ⭐ 17k
+- [**exa**](https://github.com/eza-community/eza) 🦀 — A modern replacement for ls — with colors, icons, and Git integration. ⭐ 14k
+- [**broot**](https://github.com/Canop/broot) 🦀 — A new way to see and navigate directory trees : https://dystroy.org/broot. ⭐ 12k
+- [**dust**](https://github.com/bootandy/dust) 🦀 — A more intuitive version of du — disk usage viewer. ⭐ 9.5k
+- [**xplr**](https://github.com/sayanarijit/xplr) 🦀 — A hackable, minimal, fast TUI file explorer. ⭐ 4.7k
+- [**walk**](https://github.com/antonmedv/walk) 🐹 — Terminal file manager. ⭐ 3.6k
+- [**fzf.fish**](https://github.com/PatrickF1/fzf.fish) 🐚 — 🔍🐟 Fzf plugin for Fish. ⭐ 2.5k
+- [**FarManager**](https://github.com/FarGroup/FarManager) ⚡ — File and Archive Manager. ⭐ 2.1k
+- [**clifm**](https://github.com/leo-arch/clifm) ⚡ — 💾 The shell-like, command line terminal file manager. ⭐ 1.6k
+- [**lstr**](https://github.com/bgreenwell/lstr) 🦀 — A fast, minimalist directory tree viewer, written in Rust. ⭐ 1.5k
+
+## 🔀 Git & Version Control
+
+> Git utilities, diff tools, and VCS helpers
+
+- [**lazygit**](https://github.com/jesseduffield/lazygit) 🐹 — Simple terminal UI for git commands — never memorize commands again. ⭐ 55k
+- [**gh**](https://github.com/cli/cli) 🐹 — GitHub's official command-line tool for pull requests, issues, and more. ⭐ 38k
+- [**jj**](https://github.com/jj-vcs/jj) 🦀 — A Git-compatible VCS that is both simple and powerful. ⭐ 26k
+- [**gitleaks**](https://github.com/gitleaks/gitleaks) 🐹 — Find secrets with Gitleaks 🔑. ⭐ 25k
+- [**delta**](https://github.com/dandavison/delta) 🦀 — A syntax-highlighting pager for git, diff, and grep output. ⭐ 24k
+- [**cz-cli**](https://github.com/commitizen/cz-cli) 📇 — The commitizen command line utility. #BlackLivesMatter. ⭐ 17k
+- [**git-history**](https://github.com/pomber/git-history) 📇 — Quickly browse the history of a file from any git repository. ⭐ 14k
+- [**onefetch**](https://github.com/o2sh/onefetch) 🦀 — Command-line Git information tool. ⭐ 12k
+- [**gitoxide**](https://github.com/GitoxideLabs/gitoxide) 🦀 — An idiomatic, lean, fast & safe pure Rust implementation of Git. ⭐ 11k
+- [**nb**](https://github.com/xwmx/nb) 🐚 — CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git…. ⭐ 8.0k
+- [**picocli**](https://github.com/remkop/picocli) ☕ — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It…. ⭐ 5.3k
+- [**forgit**](https://github.com/wfxr/forgit) 🐚 — :zzz: A utility tool powered by fzf for using git interactively. ⭐ 4.9k
+- [**gitmoji-cli**](https://github.com/carloscuesta/gitmoji-cli) 📇 — A gitmoji interactive cli tool for using emojis on commits. 💻. ⭐ 4.8k
+- [**ccstatusline**](https://github.com/sirmalloc/ccstatusline) 📇 — 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. ⭐ 4.4k
+- [**gitlogue**](https://github.com/unhappychoice/gitlogue) 🦀 — A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. ⭐ 4.3k
+- [**git-branchless**](https://github.com/arxanas/git-branchless) 🦀 — High-velocity, monorepo-scale workflow for Git. ⭐ 4.0k
+- [**mergestat-lite**](https://github.com/mergestat/mergestat-lite) 🐹 — Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊. ⭐ 3.5k
+- [**git-town**](https://github.com/git-town/git-town)  — Git branches made easy. ⭐ 3.1k
+- [**CommandlineConfig**](https://github.com/NaiboWang/CommandlineConfig) 🐍 — A library for users to write (experiment in research) configurations in Python Dict or JSON format, read and write…. ⭐ 1.9k
+- [**dotdrop**](https://github.com/deadc0de6/dotdrop) 🐍 — Save your dotfiles once, deploy them everywhere. ⭐ 1.9k
+- [**gita**](https://github.com/nosarthur/gita) 🐍 — Manage many git repos with sanity 从容管理多个git库. ⭐ 1.8k
+- [**mob**](https://github.com/remotemobprogramming/mob) 🐹 — Tool for smooth git handover. ⭐ 1.8k
+- [**lstr**](https://github.com/bgreenwell/lstr) 🦀 — A fast, minimalist directory tree viewer, written in Rust. ⭐ 1.5k
+- [**git-delete-merged-branches**](https://github.com/hartwork/git-delete-merged-branches) 🐍 — :fire: Command-line tool to delete merged Git branches. ⭐ 907
+- [**aicommit2**](https://github.com/tak-bro/aicommit2) 📇 — A Reactive CLI that generates commit messages for Git and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mistral and…. ⭐ 488
+- [**gh-eco**](https://github.com/jrnxf/gh-eco) 🐹 — 🦎 gh cli extension to explore the ecosystem. ⭐ 461
+- [**gitlabform**](https://github.com/gitlabform/gitlabform) 🐍 — 🏗 Specialized configuration as a code tool for GitLab. ⭐ 459
+- [**gh-f**](https://github.com/gennaro-tedesco/gh-f) 🐚 — 🔎 the ultimate compact fzf gh extension. ⭐ 378
+- [**svn2git**](https://github.com/svn-all-fast-export/svn2git) ⚡ — :octopus: A fast-import based converter for an svn repo to git repos. ⭐ 281
+- [**git-credential-keepassxc**](https://github.com/Frederick888/git-credential-keepassxc) 🦀 — Helper that allows Git (and shell scripts) to use KeePassXC as credential store. ⭐ 276
+
+## 📝 Text Processing
+
+> Search, replace, format, and transform text
+
+- [**bat**](https://github.com/sharkdp/bat) 🦀 — A cat clone with syntax highlighting and Git integration. ⭐ 51k
+- [**ripgrep**](https://github.com/BurntSushi/ripgrep) 🦀 — Recursively search directories for a regex pattern — blazingly fast. ⭐ 50k
+- [**linux-command**](https://github.com/jaywcjlove/linux-command)  — Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux. ⭐ 36k
+- [**jq**](https://github.com/jqlang/jq) ⚡ — Command-line JSON processor — sed for JSON data. ⭐ 31k
+- [**cli**](https://github.com/urfave/cli) 🐹 — A declarative, simple, fast, and fun package for building command line tools in Go. ⭐ 24k
+- [**fx**](https://github.com/antonmedv/fx) 🐹 — Terminal JSON viewer and processor — interactive exploration. ⭐ 19k
+- [**yq**](https://github.com/mikefarah/yq) 🐹 — yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor. ⭐ 15k
+- [**gron**](https://github.com/tomnomnom/gron) 🐹 — Make JSON greppable!. ⭐ 14k
+- [**MoneyPrinterV2**](https://github.com/FujiwaraChoki/MoneyPrinterV2) 🐍 — Automate the process of making money online. ⭐ 14k
+- [**ast-grep**](https://github.com/ast-grep/ast-grep) 🦀 — ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust. ⭐ 13k
+- [**q**](https://github.com/harelba/q) 🐍 — q - Run SQL directly on delimited files and multi-file sqlite databases. ⭐ 10k
+- [**miller**](https://github.com/johnkerl/miller) 🐹 — Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON. ⭐ 9.8k
+- [**jc**](https://github.com/kellyjonbrazil/jc) 🐍 — CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to…. ⭐ 8.5k
+- [**jnv**](https://github.com/ynqa/jnv) 🦀 — Interactive JSON filter using jq. ⭐ 5.9k
+- [**YouPlot**](https://github.com/red-data-tools/YouPlot) 💎 — A command line tool that draw plots on the terminal. ⭐ 4.7k
+- [**resume-cli**](https://github.com/jsonresume/resume-cli) 📇 — CLI tool to easily setup a new resume 📑. ⭐ 4.7k
+- [**tmuxp**](https://github.com/tmux-python/tmuxp) 🐍 — 🖥️ Session manager for tmux, built on libtmux. ⭐ 4.4k
+- [**television**](https://github.com/alexpasmantier/television) 🦀 — A very fast, portable and hackable fuzzy finder. ⭐ 4.3k
+- [**toolong**](https://github.com/Textualize/toolong) 🐍 — A terminal application to view, tail, merge, and search log files (plus JSONL). ⭐ 3.9k
+- [**xan**](https://github.com/medialab/xan) 🦀 — The CSV magician. ⭐ 3.8k
+- [**gojq**](https://github.com/itchyny/gojq) 🐹 — Pure Go implementation of jq. ⭐ 3.7k
+- [**fast-xml-parser**](https://github.com/NaturalIntelligence/fast-xml-parser) 📇 — Validate XML, Parse XML and Build XML rapidly without C/C++ based libraries and no callback. ⭐ 3.0k
+- [**hl**](https://github.com/pamburus/hl) 🦀 — A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format. ⭐ 3.0k
+- [**yq**](https://github.com/kislyuk/yq) 🐍 — Command-line YAML, XML, TOML processor - jq wrapper for YAML/XML/TOML documents. ⭐ 2.9k
+- [**pspg**](https://github.com/okbob/pspg) ⚡ — Unix pager (with very rich functionality) designed for work with tables. Designed for PostgreSQL, but MySQL is…. ⭐ 2.7k
+- [**s**](https://github.com/zquestz/s) 🐹 — Open a web search in your terminal. ⭐ 2.5k
+- [**graphtage**](https://github.com/trailofbits/graphtage) 🐍 — A semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV. ⭐ 2.5k
+- [**tv**](https://github.com/alexhallam/tv) 🦀 — 📺(tv) Tidy Viewer is a cross-platform CLI csv pretty printer that uses column styling to maximize viewer enjoyment. ⭐ 2.1k
+- [**sad**](https://github.com/ms-jpq/sad) 🦀 — CLI search and replace | Space Age seD. ⭐ 2.0k
+- [**CommandlineConfig**](https://github.com/NaiboWang/CommandlineConfig) 🐍 — A library for users to write (experiment in research) configurations in Python Dict or JSON format, read and write…. ⭐ 1.9k
+- [**fastmod**](https://github.com/facebookincubator/fastmod) 🦀 — A fast partial replacement for the codemod tool. Assists with large-scale codebase refactors via regex-based find and…. ⭐ 1.9k
+- [**csvq**](https://github.com/mithrandie/csvq) 🐹 — SQL-like query language for csv. ⭐ 1.6k
+- [**pyp**](https://github.com/hauntsaninja/pyp) 🐍 — Easily run Python at the shell! Magical, but never mysterious. ⭐ 1.5k
+- [**jwt-cli**](https://github.com/mike-engel/jwt-cli) 🦀 — A super fast CLI tool to decode and encode JWTs built in Rust. ⭐ 1.5k
+- [**sttr**](https://github.com/abhimanyu003/sttr) 🐹 — cross-platform, cli app to perform various operations on string. ⭐ 1.3k
+- [**config-file-validator**](https://github.com/Boeing/config-file-validator) 🐹 — Cross Platform tool to validate configuration files. ⭐ 498
+- [**search-engine-parser**](https://github.com/bisohns/search-engine-parser) 🐍 — Lightweight package to query popular search engines and scrape for result titles, links and descriptions. ⭐ 487
+- [**jaggr**](https://github.com/rs/jaggr) 🐹 — JSON Aggregation CLI. ⭐ 486
+- [**probe**](https://github.com/probelabs/probe) 🦀 — AI-friendly semantic code search engine for large codebases. Combines ripgrep speed with tree-sitter AST parsing.…. ⭐ 475
+- [**otree**](https://github.com/fioncat/otree) 🦀 — A command line tool to view objects (JSON/YAML/TOML/XML) in TUI tree widget. ⭐ 461
+- [**faq**](https://github.com/jzelinskie/faq) 🐹 — Format Agnostic jQ -- process various formats with libjq. ⭐ 461
+- [**json-2-csv**](https://github.com/mrodrig/json-2-csv) 📇 — Convert JSON to CSV *or* CSV to JSON!. ⭐ 459
+- [**gitlabform**](https://github.com/gitlabform/gitlabform) 🐍 — 🏗 Specialized configuration as a code tool for GitLab. ⭐ 459
+- [**json.bash**](https://github.com/h4l/json.bash) 🐚 — Command-line tool and bash library that creates JSON. ⭐ 458
+- [**krep**](https://github.com/davidesantangelo/krep) ⚡ — Fast text search tool with advanced algorithms, SIMD acceleration, multi-threading, and regex support. Designed for…. ⭐ 450
+- [**rsql**](https://github.com/theseus-rs/rsql) 🦀 — Command line SQL interface for relational databases and common data file formats. ⭐ 398
+
+## 🌐 Networking
+
+> HTTP clients, DNS tools, proxies, and network utilities
+
+- [**cheat.sh**](https://github.com/chubin/cheat.sh) 🐍 — the only cheat sheet you need. ⭐ 41k
+- [**httpie**](https://github.com/httpie/cli) 🐍 — A user-friendly command-line HTTP client for the API era. ⭐ 34k
+- [**hurl**](https://github.com/Orange-OpenSource/hurl) 🦀 — Hurl, run and test HTTP requests with plain text. ⭐ 19k
+- [**http-server**](https://github.com/http-party/http-server) 📇 — A simple, zero-configuration, command-line http server. ⭐ 14k
+- [**bandwhich**](https://github.com/imsnif/bandwhich) 🦀 — Terminal bandwidth utilization tool. ⭐ 12k
+- [**posting**](https://github.com/darrenburns/posting) 🐍 — The modern API client that lives in your terminal. ⭐ 11k
+- [**bore**](https://github.com/ekzhang/bore) 🦀 — 🕳 bore is a simple CLI tool for making tunnels to localhost. ⭐ 11k
+- [**oha**](https://github.com/hatoo/oha) 🦀 — Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation. ⭐ 10k
+- [**websocat**](https://github.com/vi/websocat) 🦀 — Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions. ⭐ 8.4k
+- [**hug**](https://github.com/hugapi/hug) 🐍 — Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. ⭐ 6.9k
+- [**dog**](https://github.com/ogham/dog) 🦀 — A command-line DNS client. ⭐ 6.6k
+- [**kyanos**](https://github.com/hengyoush/kyanos) ⚡ — Kyanos is a networking analysis tool using eBPF. It can visualize the time packets spend in the kernel, capture…. ⭐ 5.0k
+- [**parrot.live**](https://github.com/hugomd/parrot.live) 📇 — 🐦 Bringing animated parrots to terminals everywhere. ⭐ 4.4k
+- [**plow**](https://github.com/six-ddc/plow) 🐹 — A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal display. ⭐ 4.4k
+- [**data-science-at-the-command-line**](https://github.com/jeroenjanssens/data-science-at-the-command-line)  — Data Science at the Command Line. ⭐ 3.9k
+- [**curlie**](https://github.com/rs/curlie) 🐹 — The power of curl, the ease of use of httpie. ⭐ 3.6k
+- [**graphqurl**](https://github.com/hasura/graphqurl) 📇 — curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client. ⭐ 3.4k
+- [**wcurl**](https://github.com/curl/wcurl) 🐚 — a simple wrapper around curl to easily download files. ⭐ 493
+- [**httptap**](https://github.com/ozeranskii/httptap) 🐍 — Rich-powered CLI that breaks each HTTP request into DNS, connect, TLS, wait, and transfer phases with waterfall…. ⭐ 478
+- [**proxyfor**](https://github.com/sigoden/proxyfor) 🦀 — A powerful and flexible proxy CLI for capturing and inspecting HTTP(S) and WS(S) traffic, with TUI and WebUI. ⭐ 470
+- [**proxelar**](https://github.com/emanuele-em/proxelar) 🦀 — A programmable MITM proxy that intercepts HTTP/HTTPS traffic so you don't have to guess what your app is doing.…. ⭐ 457
+- [**dns-benchmark-tool**](https://github.com/frankovo/dns-benchmark-tool) 🐍 — Fast, comprehensive DNS performance testing with DNSSEC validation, DoH/DoT support, and enterprise features. ⭐ 352
+- [**better-curl-saul**](https://github.com/DeprecatedLuar/better-curl-saul) 🐹 — Did you know you have rights? The FOSS says you do... Better Curl Saul is my homemade CLI 'http client' to make api…. ⭐ 290
+- [**qcp**](https://github.com/crazyscot/qcp) 🦀 — Quick File Copy using QUIC. ⭐ 267
+- [**dns-switcher**](https://github.com/Linuxmaster14/dns-switcher) 🐚 — Quickly switch between popular DNS servers like Shecan, Radar, Electro, Google, and Cloudflare — ideal for reducing…. ⭐ 127
+
+## 📊 System Monitoring
+
+> Process viewers, resource monitors, and system info
+
+- [**pm2**](https://github.com/Unitech/pm2) 📇 — Node.js Production Process Manager with a built-in Load Balancer. ⭐ 43k
+- [**goaccess**](https://github.com/allinurl/goaccess) ⚡ — GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through…. ⭐ 20k
+- [**ctop**](https://github.com/bcicen/ctop) 🐹 — Top-like interface for container metrics. ⭐ 18k
+- [**bottom**](https://github.com/ClementTsang/bottom) 🦀 — Yet another cross-platform graphical process/system monitor. ⭐ 11k
+- [**gtop**](https://github.com/aksakalli/gtop) 📇 — System monitoring dashboard for terminal. ⭐ 9.9k
+- [**htop**](https://github.com/htop-dev/htop) ⚡ — An interactive process viewer for Unix systems. ⭐ 6.5k
+- [**procs**](https://github.com/dalance/procs) 🦀 — A modern replacement for ps — human-readable process viewer. ⭐ 5.2k
+- [**s-tui**](https://github.com/amanusk/s-tui) 🐍 — Terminal-based CPU stress and monitoring utility. ⭐ 4.9k
+- [**asitop**](https://github.com/tlkh/asitop) 🐍 — Perf monitoring CLI tool for Apple Silicon. ⭐ 4.5k
+- [**gpustat**](https://github.com/wookayin/gpustat) 🐍 — 📊 A simple command-line utility for querying and monitoring GPU status. ⭐ 4.3k
+- [**jaggr**](https://github.com/rs/jaggr) 🐹 — JSON Aggregation CLI. ⭐ 486
+- [**httptap**](https://github.com/ozeranskii/httptap) 🐍 — Rich-powered CLI that breaks each HTTP request into DNS, connect, TLS, wait, and transfer phases with waterfall…. ⭐ 478
+- [**claude-code-usage-bar**](https://github.com/leeguooooo/claude-code-usage-bar) 🐍 — Real‑time statusline for Claude Code: token usage, remaining budget, burn rate, and depletion time. ⭐ 151
+
+## 🗄️ Data & Databases
+
+> Database clients, data processing, and query tools
+
+- [**jq**](https://github.com/jqlang/jq) ⚡ — Command-line JSON processor — sed for JSON data. ⭐ 31k
+- [**infisical**](https://github.com/Infisical/infisical) 📇 — Infisical is the open-source platform for secrets, certificates, and privileged access management. ⭐ 25k
+- [**fx**](https://github.com/antonmedv/fx) 🐹 — Terminal JSON viewer and processor — interactive exploration. ⭐ 19k
+- [**q**](https://github.com/harelba/q) 🐍 — q - Run SQL directly on delimited files and multi-file sqlite databases. ⭐ 10k
+- [**usql**](https://github.com/xo/usql) 🐹 — Universal command-line interface for SQL databases. ⭐ 9.8k
+- [**fselect**](https://github.com/jhspetersson/fselect) 🦀 — Find files with SQL-like queries. ⭐ 4.4k
+- [**helix-db**](https://github.com/HelixDB/helix-db) 🦀 — HelixDB is an open-source graph-vector database built from scratch in Rust. ⭐ 3.9k
+- [**sqlit**](https://github.com/Maxteabag/sqlit) 🐍 — A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more. ⭐ 3.8k
+- [**mergestat-lite**](https://github.com/mergestat/mergestat-lite) 🐹 — Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊. ⭐ 3.5k
+- [**iredis**](https://github.com/laixintao/iredis) 🐍 — Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting. ⭐ 2.7k
+- [**pspg**](https://github.com/okbob/pspg) ⚡ — Unix pager (with very rich functionality) designed for work with tables. Designed for PostgreSQL, but MySQL is…. ⭐ 2.7k
+- [**CommandlineConfig**](https://github.com/NaiboWang/CommandlineConfig) 🐍 — A library for users to write (experiment in research) configurations in Python Dict or JSON format, read and write…. ⭐ 1.9k
+- [**csvq**](https://github.com/mithrandie/csvq) 🐹 — SQL-like query language for csv. ⭐ 1.6k
+- [**peepdb**](https://github.com/evangelosmeklis/peepdb) 🐍 — CLI tool and python library to inspect databases fast. ⭐ 495
+- [**redis-rdb-cli**](https://github.com/leonchen83/redis-rdb-cli) ☕ — Redis RDB CLI: A command-line tool to parse, filter, split, and merge Redis RDB files, and to analyze memory usage…. ⭐ 473
+- [**library**](https://github.com/chapmanjacobd/library) 🐍 — 99+ CLI tools to build, browse, and blend your media library. ⭐ 468
+- [**sqlite3-to-mysql**](https://github.com/techouse/sqlite3-to-mysql) 🐍 — Transfer data from SQLite to MySQL. ⭐ 455
+- [**rsql**](https://github.com/theseus-rs/rsql) 🦀 — Command line SQL interface for relational databases and common data file formats. ⭐ 398
+- [**dynein**](https://github.com/awslabs/dynein) 🦀 — DynamoDB CLI written in Rust. ⭐ 394
+- [**redli**](https://github.com/IBM-Cloud/redli) 🐹 — Redli - A humane alternative to the Redis-cli and TLS. ⭐ 290
+- [**sleek**](https://github.com/nrempel/sleek) 📇 — Sleek is a CLI tool for formatting SQL. It helps you maintain a consistent style across your SQL code, enhancing…. ⭐ 274
+
+## ☁️ Cloud & DevOps
+
+> Cloud CLI tools, containers, and infrastructure
+
+- [**dive**](https://github.com/wagoodman/dive) 🐹 — A tool for exploring each layer in a docker image. ⭐ 53k
+- [**terraform**](https://github.com/hashicorp/terraform) 🐹 — Infrastructure as Code — provision and manage cloud resources. ⭐ 43k
+- [**lazydocker**](https://github.com/jesseduffield/lazydocker) 🐹 — The lazier way to manage everything Docker — terminal UI. ⭐ 39k
+- [**gitleaks**](https://github.com/gitleaks/gitleaks) 🐹 — Find secrets with Gitleaks 🔑. ⭐ 25k
+- [**ctop**](https://github.com/bcicen/ctop) 🐹 — Top-like interface for container metrics. ⭐ 18k
+- [**yq**](https://github.com/mikefarah/yq) 🐹 — yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor. ⭐ 15k
+- [**vercel**](https://github.com/vercel/vercel) 📇 — Develop. Preview. Ship. ⭐ 15k
+- [**distrobox**](https://github.com/89luca89/distrobox) 🐚 — Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and…. ⭐ 12k
+- [**miller**](https://github.com/johnkerl/miller) 🐹 — Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON. ⭐ 9.8k
+- [**enquirer**](https://github.com/enquirer/enquirer) 📇 — Stylish, intuitive and user-friendly prompts. Used by eslint, webpack, yarn, pm2, pnpm, RedwoodJS, FactorJS,…. ⭐ 7.9k
+- [**jnv**](https://github.com/ynqa/jnv) 🦀 — Interactive JSON filter using jq. ⭐ 5.9k
+- [**docker**](https://github.com/docker/cli) 🐹 — Build, ship, and run containers from your terminal. ⭐ 5.0k
+- [**mirrord**](https://github.com/metalbear-co/mirrord) 🦀 — Connect your local process and your cloud environment, and run local code in cloud conditions. ⭐ 5.0k
+- [**devspace**](https://github.com/devspace-sh/devspace) 🐹 — DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop…. ⭐ 4.9k
+- [**arkade**](https://github.com/alexellis/arkade) 🐹 — Open Source Marketplace For Developer Tools. ⭐ 4.5k
+- [**cml**](https://github.com/iterative/cml) 📇 — ♾️ CML - Continuous Machine Learning | CI/CD for ML. ⭐ 4.2k
+- [**x-cmd**](https://github.com/x-cmd/x-cmd) 🐚 — Best Buddy for AI Agents. Bootstrap 1000+ command line tools in seconds. ⭐ 4.1k
+- [**dockly**](https://github.com/lirantal/dockly) 📇 — Immersive terminal interface for managing docker containers and services. ⭐ 4.0k
+- [**img**](https://github.com/genuinetools/img) 🐹 — Standalone, daemon-less, unprivileged Dockerfile and OCI compatible container image builder. ⭐ 4.0k
+- [**s5cmd**](https://github.com/peak/s5cmd) 🐹 — Parallel S3 and local filesystem execution tool. ⭐ 3.9k
+- [**nixpacks**](https://github.com/railwayapp/nixpacks) 🦀 — App source + Nix packages + Docker = Image. ⭐ 3.5k
+- [**doctl**](https://github.com/digitalocean/doctl) 🐹 — The official command line interface for the DigitalOcean API. ⭐ 3.4k
+- [**kubectl**](https://github.com/kubernetes/kubectl) 🐹 — Kubernetes command-line tool — manage clusters and deployments. ⭐ 2.9k
+- [**tach**](https://github.com/tach-org/tach) 🦀 — A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧…. ⭐ 2.7k
+- [**App-Store-Connect-CLI**](https://github.com/rudrankriyam/App-Store-Connect-CLI) 🐹 — Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics,…. ⭐ 2.6k
+- [**kube-prompt**](https://github.com/c-bata/kube-prompt) 🐹 — An interactive kubernetes client featuring auto-complete. ⭐ 1.8k
+- [**aws-toolbox**](https://github.com/towardsthecloud/aws-toolbox) 🐹 — Blazing fast aws cli tool that helps you automate routine tasks on AWS Cloud. ⭐ 1.7k
+- [**Episode-ReName**](https://github.com/Nriver/Episode-ReName) 🐍 — 电视剧/番剧自动化重命名工具, 一键批量改名. 可配合QBittorrent下载后自动重命名, 方便Emby自动刮削. 支持Windows, Linux, MacOS, Docker 和 群晖套件环境运行. ⭐ 1.5k
+- [**config-file-validator**](https://github.com/Boeing/config-file-validator) 🐹 — Cross Platform tool to validate configuration files. ⭐ 498
+- [**netfetch**](https://github.com/deggja/netfetch) 🐹 — Kubernetes tool for scanning clusters for network policies and identifying unprotected workloads. ⭐ 449
+- [**AWESOME-Azure-Bicep**](https://github.com/ElYusubov/AWESOME-Azure-Bicep)  — A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Bicep -…. ⭐ 420
+- [**dynein**](https://github.com/awslabs/dynein) 🦀 — DynamoDB CLI written in Rust. ⭐ 394
+- [**runpodctl**](https://github.com/runpod/runpodctl) 🐹 — 🧰 | Runpod CLI for pod management. ⭐ 364
+
+## 🤖 AI & LLM
+
+> AI assistants, LLM tools, and machine learning CLIs
+
+- [**n8n**](https://github.com/n8n-io/n8n) 📇 — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code,…. ⭐ 177k
+- [**gemini-cli**](https://github.com/google-gemini/gemini-cli) 📇 — An open-source AI agent that brings the power of Gemini directly into your terminal. ⭐ 96k
+- [**OpenHands**](https://github.com/OpenHands/OpenHands) 🐍 — 🙌 OpenHands: AI-Driven Development. ⭐ 69k
+- [**ultralytics**](https://github.com/ultralytics/ultralytics) 🐍 — Ultralytics YOLO 🚀. ⭐ 54k
+- [**aider**](https://github.com/Aider-AI/aider) 🐍 — aider is AI pair programming in your terminal. ⭐ 41k
+- [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🐍 — An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms. ⭐ 37k
+- [**continue**](https://github.com/continuedev/continue) 📇 — ⏩ Source-controlled AI checks, enforceable in CI. Powered by the open-source Continue CLI. ⭐ 32k
+- [**claude-code**](https://github.com/anthropics/claude-code) 📇 — Anthropic's agentic coding assistant — AI pair programming in your terminal. ⭐ 30k
+- [**aider**](https://github.com/paul-gauthier/aider) 🐍 — AI pair programming in your terminal — works with any LLM. ⭐ 25k
+- [**kilocode**](https://github.com/Kilo-Org/kilocode) 📇 — Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source…. ⭐ 16k
+- [**plandex**](https://github.com/plandex-ai/plandex) 🐹 — Open source AI coding agent. Designed for large projects and real world tasks. ⭐ 15k
+- [**obsidian-skills**](https://github.com/kepano/obsidian-skills)  — Agent skills for Obsidian. Teach your agent to use Markdown, Bases, JSON Canvas, and use the CLI. ⭐ 12k
+- [**shell_gpt**](https://github.com/TheR1D/shell_gpt) 🐍 — A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks…. ⭐ 12k
+- [**code2prompt**](https://github.com/mufeedvh/code2prompt) 🦀 — A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. ⭐ 7.2k
+- [**summarize**](https://github.com/steipete/summarize) 📇 — Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension. ⭐ 4.7k
+- [**superset**](https://github.com/superset-sh/superset) 📇 — IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine. ⭐ 4.6k
+- [**forge**](https://github.com/antinomyhq/forge) 🦀 — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models. ⭐ 4.6k
+- [**gptme**](https://github.com/gptme/gptme) 🐍 — Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own…. ⭐ 4.2k
+- [**cml**](https://github.com/iterative/cml) 📇 — ♾️ CML - Continuous Machine Learning | CI/CD for ML. ⭐ 4.2k
+- [**x-cmd**](https://github.com/x-cmd/x-cmd) 🐚 — Best Buddy for AI Agents. Bootstrap 1000+ command line tools in seconds. ⭐ 4.1k
+- [**claude-code-tips**](https://github.com/ykdojo/claude-code-tips) 📇 — 45 tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script,…. ⭐ 4.1k
+- [**claude-hud**](https://github.com/jarrodwatts/claude-hud) 📇 — A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress. ⭐ 4.0k
+- [**helix-db**](https://github.com/HelixDB/helix-db) 🦀 — HelixDB is an open-source graph-vector database built from scratch in Rust. ⭐ 3.9k
+- [**shimmy**](https://github.com/Michael-A-Kuykendall/shimmy) 🦀 — ⚡ Python-free Rust inference server — OpenAI-API compatible. GGUF + SafeTensors, hot model swap, auto-discovery,…. ⭐ 3.7k
+- [**Operit**](https://github.com/AAswordman/Operit) ☕ — The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大的AI Agent. ⭐ 3.5k
+- [**peon-ping**](https://github.com/PeonPing/peon-ping) 🐚 — Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your…. ⭐ 3.2k
+- [**tgpt**](https://github.com/aandrew-me/tgpt) 🐹 — AI Chatbots in terminal for free. ⭐ 3.1k
+- [**opencode.nvim**](https://github.com/nickjvandyke/opencode.nvim) 🌙 — Integrate the opencode AI assistant with Neovim — streamline editor-aware research, reviews, and requests. ⭐ 2.8k
+- [**buildwithclaude**](https://github.com/davepoon/buildwithclaude) 📇 — A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude…. ⭐ 2.5k
+- [**rtk**](https://github.com/rtk-ai/rtk) 🦀 — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies. ⭐ 2.4k
+- [**CodeMachine-CLI**](https://github.com/moazbuilds/CodeMachine-CLI) 📇 — CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️. ⭐ 2.3k
+- [**ai-renamer**](https://github.com/ozgrozer/ai-renamer) 📇 — A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their…. ⭐ 2.1k
+- [**ccs**](https://github.com/kaitranntt/ccs) 📇 — Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual…. ⭐ 1.2k
+- [**ai-trader**](https://github.com/whchien/ai-trader) 🐍 — Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI…. ⭐ 495
+- [**aicommit2**](https://github.com/tak-bro/aicommit2) 📇 — A Reactive CLI that generates commit messages for Git and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mistral and…. ⭐ 488
+- [**chatgpt-cli**](https://github.com/marcolardera/chatgpt-cli) 🐍 — Simple yet effective command line client for chatting with ChatGPT using the official API. ⭐ 478
+- [**probe**](https://github.com/probelabs/probe) 🦀 — AI-friendly semantic code search engine for large codebases. Combines ripgrep speed with tree-sitter AST parsing.…. ⭐ 475
+- [**claude-task-viewer**](https://github.com/L1AD/claude-task-viewer)  — A web-based Kanban board for viewing Claude Code tasks. ⭐ 471
+- [**kolosal-cli**](https://github.com/KolosalAI/kolosal-cli) 📇 — Super lightweight Ollama + Qwen Code alternative to run Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and…. ⭐ 466
+- [**claude-code-ultimate-guide**](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) 📇 — A tremendous feat of documentation, this guide covers Claude Code from beginner to power user, with production-ready…. ⭐ 463
+- [**catnip**](https://github.com/wandb/catnip) 🐹 — Like catnip, a highly addictive agentic coding tool. ⭐ 461
+- [**codemap**](https://github.com/JordanCoin/codemap) 🐹 — a project brain for your AI. Give LLMs instant architectural context without burning tokens. ⭐ 456
+- [**mentals-ai**](https://github.com/turing-machines/mentals-ai) ⚡ — No code AI agents. ⭐ 449
+- [**runprompt**](https://github.com/chr15m/runprompt) 🐍 — Run LLM prompts from your shell. ⭐ 421
+- [**codai**](https://github.com/meysamhadeli/codai) 🐹 — AI coding agent for your terminal. ⭐ 378
+- [**polymarket-ai-market-suggestor**](https://github.com/lorine93s/polymarket-ai-market-suggestor) 🐍 — Polymarket AI market suggestor that blends real-time news, social sentiment, and on-chain trends to propose new…. ⭐ 168
+- [**claude-oracle**](https://github.com/n1ira/claude-oracle) 🐍 — CLI that makes Google Gemini the lead architect for Claude Code. Multi-model AI pair programming. ⭐ 121
+
+## 🔒 Security
+
+> Security scanners, password managers, and crypto tools
+
+- [**infisical**](https://github.com/Infisical/infisical) 📇 — Infisical is the open-source platform for secrets, certificates, and privileged access management. ⭐ 25k
+- [**gitleaks**](https://github.com/gitleaks/gitleaks) 🐹 — Find secrets with Gitleaks 🔑. ⭐ 25k
+- [**social-analyzer**](https://github.com/qeeqbox/social-analyzer) 📇 — API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \ websites. ⭐ 22k
+- [**ipatool**](https://github.com/majd/ipatool) 🐹 — Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store. ⭐ 8.8k
+- [**rage**](https://github.com/str4d/rage) 🦀 — A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and…. ⭐ 3.3k
+- [**npq**](https://github.com/lirantal/npq) 📇 — safely install npm packages by auditing them pre-install stage. ⭐ 1.6k
+- [**Kryptor**](https://github.com/samuel-lucas6/Kryptor) #️⃣ — A simple, modern, and secure encryption and signing tool that aims to be a better version of age and Minisign. ⭐ 492
+- [**sandworm-audit**](https://github.com/sandworm-hq/sandworm-audit) 📇 — Security & License Compliance For Your App's Dependencies 🪱. ⭐ 477
+- [**actions-up**](https://github.com/azat-io/actions-up) 📇 — 🌊 Interactive CLI tool to update GitHub Actions to latest versions with SHA pinning. ⭐ 467
+- [**kimi**](https://github.com/alechilczenko/kimi) 🐍 — Attack Surface Discovery tool built on a microservice approach, utilizing multi-threading for fast, internet-scale…. ⭐ 255
+- [**NetShark**](https://github.com/kalachbeg/NetShark) 🐍 — All-in-one CLI security scanner: port scanning, web security, subdomain enumeration, network monitoring.…. ⭐ 105
+
+## ⚡ Productivity
+
+> Task managers, note-taking, and workflow tools
+
+- [**ohmyzsh**](https://github.com/ohmyzsh/ohmyzsh) 🐚 — 🙃 A delightful community-driven (with 2,400+ contributors) framework for managing your zsh configuration. Includes…. ⭐ 185k
+- [**waveterm**](https://github.com/wavetermdev/waveterm) 🐹 — An open-source, cross-platform terminal for seamless workflows. ⭐ 18k
+- [**shell_gpt**](https://github.com/TheR1D/shell_gpt) 🐍 — A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks…. ⭐ 12k
+- [**nb**](https://github.com/xwmx/nb) 🐚 — CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git…. ⭐ 8.0k
+- [**Clipboard**](https://github.com/Slackadays/Clipboard) ⚡ — 😎🏖️🐬 Your new, 𝙧𝙞𝙙𝙤𝙣𝙠𝙪𝙡𝙞𝙘𝙞𝙤𝙪𝙨𝙡𝙮 smart clipboard manager. ⭐ 5.7k
+- [**zsh-vi-mode**](https://github.com/jeffreytse/zsh-vi-mode) 🐚 — 💻 A better and friendly vi(vim) mode plugin for ZSH. ⭐ 4.2k
+- [**claude-code-tips**](https://github.com/ykdojo/claude-code-tips) 📇 — 45 tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script,…. ⭐ 4.1k
+- [**kb**](https://github.com/gnebbia/kb) 🐍 — A minimalist command line knowledge base manager. ⭐ 3.4k
+- [**git-town**](https://github.com/git-town/git-town)  — Git branches made easy. ⭐ 3.1k
+- [**rtk**](https://github.com/rtk-ai/rtk) 🦀 — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies. ⭐ 2.4k
+- [**instagram-cli**](https://github.com/supreme-gg-gg/instagram-cli) 📇 — Instagram's terminal UI app - The ultimate weapon against brainrot. ⭐ 1.6k
+- [**sttr**](https://github.com/abhimanyu003/sttr) 🐹 — cross-platform, cli app to perform various operations on string. ⭐ 1.3k
+- [**gittype**](https://github.com/unhappychoice/gittype) 🦀 — A CLI code-typing game that turns your source code into typing challenges. ⭐ 984
+- [**girok**](https://github.com/noisrucer/girok) 🐍 — A powerful and beautiful CLI scheduler. ⭐ 496
+- [**brotab**](https://github.com/balta2ar/brotab) 🐍 — Control your browser's tabs from the command line. ⭐ 484
+- [**moro**](https://github.com/getmoro/moro) 📇 — [DEPRECATED/DON'T USE] Simple CLI tool for tracking work hours. Note: Heavy changes are happening in this repository.…. ⭐ 465
+- [**r3bl-open-core**](https://github.com/r3bl-org/r3bl-open-core) 🦀 — TUI framework and developer productivity apps in Rust 🦀. ⭐ 462
+- [**projectable**](https://github.com/dzfrias/projectable) 🦀 — :dizzy: A TUI file manager built for projects. ⭐ 449
+- [**claude-code-statusline**](https://github.com/rz1989s/claude-code-statusline) 🐚 — Transform your Claude Code terminal with atomic precision statusline. Features flexible layouts, real-time cost…. ⭐ 372
+- [**tock**](https://github.com/kriuchkov/tock) 🐹 — Tock is a powerful time tracking tool for the command line. ⭐ 366
+- [**pdfmd**](https://github.com/M1ck4/pdfmd) 🐍 — Smart PDF to Markdown converter with intelligent heading detection, automatic header/footer removal, orphan fragment…. ⭐ 101
+
+## 🎨 Media & Images
+
+> Image processing, video tools, and media converters
+
+- [**yt-dlp**](https://github.com/yt-dlp/yt-dlp) 🐍 — A feature-rich command-line audio/video downloader. ⭐ 150k
+- [**vhs**](https://github.com/charmbracelet/vhs) 🐹 — Your CLI home video recorder 📼. ⭐ 19k
+- [**editly**](https://github.com/mifi/editly) 📇 — Slick, declarative command line video editing & API. ⭐ 5.3k
+- [**mpv.net**](https://github.com/mpvnet-player/mpv.net) #️⃣ — 🎞 mpv.net is a media player for Windows with a modern GUI. ⭐ 4.8k
+- [**lsix**](https://github.com/hackerb9/lsix) 🐚 — Like "ls", but for images. Shows thumbnails in terminal using sixel graphics. ⭐ 4.2k
+- [**ytmdl**](https://github.com/deepjyoti30/ytmdl) 🐍 — A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes,…. ⭐ 3.5k
+- [**ascii-image-converter**](https://github.com/TheZoraiz/ascii-image-converter) 🐹 — A cross-platform command-line tool to convert images into ascii art and print them on the console. Now supports…. ⭐ 3.2k
+- [**timg**](https://github.com/hzeller/timg) ⚡ — A terminal image and video viewer. ⭐ 2.5k
+- [**music-player**](https://github.com/tsirysndr/music-player) 🦀 — An extensible music server written in Rust 🚀🎵✨. ⭐ 496
+- [**Upscaler**](https://github.com/hollowaykeanho/Upscaler) 🐚 — A consolidation of various compiled open-source AI image/video upscaling product for a working CLI friendly image and…. ⭐ 475
+- [**library**](https://github.com/chapmanjacobd/library) 🐍 — 99+ CLI tools to build, browse, and blend your media library. ⭐ 468
+- [**palettum**](https://github.com/arrowpc/palettum) 🦀 — Web app and CLI tool that lets you recolor images, GIFs, and videos with any custom palette of your choosing. ⭐ 462
+- [**ytconverter**](https://github.com/kaifcodec/ytconverter) 🐍 — The ytconverter is a CLI tool for downloading YouTube videos in various format directly from the terminal. It…. ⭐ 446
+- [**imgcat**](https://github.com/danielgatis/imgcat) 🐹 — Display images and gifs in your terminal. ⭐ 373
+- [**pdfmd**](https://github.com/M1ck4/pdfmd) 🐍 — Smart PDF to Markdown converter with intelligent heading detection, automatic header/footer removal, orphan fragment…. ⭐ 101
+
+## 📦 Package Managers
+
+> Package managers, version managers, and installers
+
+- [**winget-cli**](https://github.com/microsoft/winget-cli) ⚡ — WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a…. ⭐ 25k
+- [**asdf**](https://github.com/asdf-vm/asdf) 🐹 — Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more. ⭐ 25k
+- [**UniGetUI**](https://github.com/marticliment/UniGetUI) #️⃣ — UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager…. ⭐ 21k
+- [**vfox**](https://github.com/version-fox/vfox) 🐹 — A cross-platform and extendable version manager with support for Java, Node.js, Golang, Python, Flutter, .NET & more. ⭐ 3.8k
+- [**topgrade**](https://github.com/topgrade-rs/topgrade) 🦀 — Upgrade all the things. ⭐ 3.5k
+- [**Mint**](https://github.com/yonaskolb/Mint) 🍎 — A package manager that installs and runs executable Swift packages. ⭐ 2.5k
+- [**bob**](https://github.com/MordechaiHadad/bob) 🦀 — A version manager for neovim. ⭐ 2.0k
+- [**macports-ports**](https://github.com/macports/macports-ports)  — The MacPorts ports tree. ⭐ 1.7k
+- [**npq**](https://github.com/lirantal/npq) 📇 — safely install npm packages by auditing them pre-install stage. ⭐ 1.6k
+- [**vltpkg**](https://github.com/vltpkg/vltpkg) 📇 — the vlt monorepo. ⭐ 488
+- [**pacaptr**](https://github.com/rami3l/pacaptr) 🦀 — Pacman-like syntax wrapper for many package managers. ⭐ 411
+
+## 📚 Documentation
+
+> Documentation generators, man pages, and help tools
+
+- [**tldr**](https://github.com/tldr-pages/tldr)  — Simplified and community-driven man pages — practical examples first. ⭐ 52k
+- [**cheat.sh**](https://github.com/chubin/cheat.sh) 🐍 — the only cheat sheet you need. ⭐ 41k
+- [**glow**](https://github.com/charmbracelet/glow) 🐹 — Render Markdown on the CLI with style and glamour. ⭐ 17k
+- [**go-recipes**](https://github.com/nikolaydubina/go-recipes) 🐹 — 🦩 Tools for Go projects. ⭐ 4.5k
+- [**Linux-Bash-Commands**](https://github.com/trinib/Linux-Bash-Commands)  — :godmode: Ultimate list of Linux bash commands, cheatsheets and resources. ⭐ 4.0k
+- [**claude-code-ultimate-guide**](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) 📇 — A tremendous feat of documentation, this guide covers Claude Code from beginner to power user, with production-ready…. ⭐ 463
+
+---
+
+## Contributing
+
+Found a great CLI tool that's missing? [Submit it here](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml).
+
+## About
+
+This list is auto-generated and updated daily by [CLIHUB](https://clihub.dev). Tools are discovered via the GitHub Search API, filtered for quality (100+ stars, actively maintained), and auto-categorized.
+
+Last updated: 2026-03-04
