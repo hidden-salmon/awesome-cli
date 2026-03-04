@@ -4,7 +4,6 @@
 
 A curated list of **1633** command-line tools, automatically discovered and updated daily.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [Submit a tool](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml)
 
