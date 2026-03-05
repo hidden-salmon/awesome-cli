@@ -4,6 +4,7 @@
 
 A curated list of **1633** command-line tools, automatically discovered and updated daily.
 
+[![Browse on clihub.ai](https://img.shields.io/badge/Browse_on-clihub.ai-00d4aa?style=for-the-badge)](https://clihub.ai)
 
 [Submit a tool](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml)
 
