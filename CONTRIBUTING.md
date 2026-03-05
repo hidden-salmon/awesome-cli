@@ -4,7 +4,12 @@ Thanks for wanting to add a CLI tool to the list!
 
 ## Submit a Tool
 
-The easiest way is to [open an issue](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml) with the GitHub repository URL. Our bot will automatically:
+You can submit tools in two ways:
+
+1. **[Submit on clihub.ai](https://clihub.ai/submit)** — browse, search, and submit tools through the web interface
+2. **[Open an issue](https://github.com/hidden-salmon/awesome-cli/issues/new?template=submit-tool.yml)** — submit via GitHub with the repository URL
+
+Our bot will automatically:
 
 1. Verify the repo meets quality standards (100+ stars, actively maintained, not archived)
 2. Extract install commands from the README
@@ -20,6 +25,10 @@ Tools must meet these criteria:
 - **Not archived**
 - **Not a fork**
 - **Updated within the last 2 years**
+
+## Browse the Collection
+
+Visit **[clihub.ai](https://clihub.ai)** to search, filter, and discover CLI tools with install commands, categories, and more.
 
 ## Questions?
 
